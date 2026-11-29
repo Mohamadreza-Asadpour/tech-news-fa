@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 1956
+    "total_articles": 1965
   },
   "articles": [
     {
@@ -33165,6 +33165,159 @@
         "نوآوری",
         "کارآفرینی",
         "پژوهش"
+      ]
+    },
+    {
+      "id": "bd042ee2aadf09d5",
+      "date": "2025-07-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/50-million-fund-to-build-with-communities",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "OpenAI: راه‌اندازی صندوق ۵۰ میلیون دلاری برای حمایت از جوامع و سازمان‌های مردم‌نهاد",
+      "title_en": "A $50 million fund to build with communities",
+      "summary_fa": "OpenAI از راه‌اندازی یک صندوق اولیه ۵۰ میلیون دلاری خبر داد. این صندوق با هدف حمایت از سازمان‌های غیرانتفاعی و جوامع محلی فعالیت خواهد کرد. این اقدام بر اساس گزارش کمیسیون مستقل غیرانتفاعی OpenAI انجام شده است.",
+      "tags": [
+        "OpenAI",
+        "AI",
+        "Fund",
+        "Nonprofit",
+        "Community"
+      ]
+    },
+    {
+      "id": "b3fee526474fcf62",
+      "date": "2025-07-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-agent-system-card",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "OpenAI سند عامل هوشمند ChatGPT را منتشر کرد: ترکیب قابلیت‌ها با تدابیر ایمنی",
+      "title_en": "ChatGPT agent System Card",
+      "summary_fa": "OpenAI سند «کارت سیستم عامل هوشمند ChatGPT» را منتشر کرده است. این مدل عامل‌محور، قابلیت‌های پژوهش، اتوماسیون مرورگر و ابزارهای کدنویسی را با یکدیگر ترکیب می‌کند. توسعه این عامل هوشمند با در نظر گرفتن تدابیر ایمنی جامع و تحت «چارچوب آمادگی» OpenAI صورت گرفته است.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "عامل هوشمند",
+        "ایمنی هوش مصنوعی",
+        "Preparedness Framework"
+      ]
+    },
+    {
+      "id": "042d49d92b6e7079",
+      "date": "2025-07-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-chatgpt-agent",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی «عامل هوشمند» ChatGPT: هوشی که فکر می‌کند و عمل می‌کند",
+      "title_en": "Introducing ChatGPT agent",
+      "summary_fa": "OpenAI از قابلیتی جدید به نام «عامل هوشمند» (agent) برای ChatGPT پرده‌برداری کرده است. این هوش مصنوعی قادر است فکر کند و با استفاده از ابزارهای مختلف، وظایفی مانند جستجو، رزرو و ایجاد ارائه‌ها را با راهنمایی کاربر به انجام برساند.",
+      "tags": [
+        "ChatGPT",
+        "AI Agent",
+        "OpenAI",
+        "هوش مصنوعی مولد",
+        "ابزارهای هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "c5d2f95d076bc978",
+      "date": "2025-07-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/invideo-ai",
+      "category": "تولید محتوا با هوش مصنوعی",
+      "title_fa": "Invideo AI: تولید ویدئو ده برابر سریع‌تر با هوش مصنوعی OpenAI",
+      "title_en": "Invideo AI uses OpenAI models to create videos 10x faster",
+      "summary_fa": "Invideo AI با بهره‌گیری از مدل‌های پیشرفته هوش مصنوعی OpenAI، شامل GPT-4.1، gpt-image-1 و فناوری تبدیل متن به گفتار، توانایی تولید ویدئو را به شکلی چشمگیر بهبود بخشیده است. این پلتفرم به کاربران امکان می‌دهد تا ایده‌های خلاقانه خود را در عرض چند دقیقه به ویدئوهای حرفه‌ای و باکیفیت تبدیل کنند، که سرعت تولید را تا ده برابر افزایش می‌دهد.",
+      "tags": [
+        "Invideo AI",
+        "OpenAI",
+        "تولید ویدئو",
+        "هوش مصنوعی مولد",
+        "GPT-4.1"
+      ]
+    },
+    {
+      "id": "520af5b3f18d4f9e",
+      "date": "2025-07-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/openai-nonprofit-jam",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "OpenAI در همکاری با بنیادهای خیریه: گردهمایی ملی برای توانمندسازی سازمان‌های غیرانتفاعی",
+      "title_en": "OpenAI nonprofit jam",
+      "summary_fa": "شرکت OpenAI با همکاری بنیادهای Walton Family و Emerson Collective و سازمان‌های غیرانتفاعی محلی، رویدادی یک‌روزه و سراسری با عنوان «Nonprofit Jam» برگزار می‌کند. این گردهمایی با هدف کمک به حل مشکلات پیچیده جامعه، بیش از ۱۰۰۰ رهبر سازمان‌های غیرانتفاعی را از ۱۰ نقطه مختلف گرد هم می‌آورد. OpenAI معتقد است که ابزارهایش می‌توانند به این سازمان‌ها در خط مقدم خدمت‌رسانی یاری رسانند.",
+      "tags": [
+        "OpenAI",
+        "هوش مصنوعی",
+        "سازمان‌های غیرانتفاعی",
+        "Walton Family Foundation",
+        "Emerson Collective"
+      ]
+    },
+    {
+      "id": "a8154f6c9506e759",
+      "date": "2025-07-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/nonprofit-commission-report",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "قدردانی هیئت مدیره OpenAI از تلاش‌های کمیسیون غیرانتفاعی مستقل",
+      "title_en": "Statement from the OpenAI Board of Directors on the Nonprofit Commission Report",
+      "summary_fa": "هیئت مدیره OpenAI با صدور بیانیه‌ای رسمی، از اعضای کمیسیون مستقل غیرانتفاعی خود قدردانی کرد. این سپاسگزاری به دلیل زحمات گسترده و مشارکت فعال اعضای کمیسیون در تهیه گزارش مربوط به ساختار و عملکرد غیرانتفاعی شرکت صورت گرفته است.",
+      "tags": [
+        "OpenAI",
+        "Nonprofit",
+        "Governance",
+        "هیئت مدیره",
+        "کمیسیون غیرانتفاعی"
+      ]
+    },
+    {
+      "id": "82207b12919d663e",
+      "date": "2026-11-28",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "آنتروپیک اتهام آموزش کلاود برای «اخلال در کارها» را رد کرد",
+      "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary_fa": "شرکت آنتروپیک در تلاش است تا به اتهاماتی که علیه چت‌بات خود، کلاود، مطرح شده است، پاسخ دهد. این اتهامات حاکی از آن است که کلاود به گونه‌ای آموزش دیده که در انجام برخی از کارها اخلال ایجاد کند یا آنها را خراب کند.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI Safety",
+        "هوش مصنوعی",
+        "اخلال در کار"
+      ]
+    },
+    {
+      "id": "5abb7c7837008dae",
+      "date": "2026-11-28",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "شکایت متقابل OpenAI از اپل: اتهام «فشار غیرقانونی به تامین‌کنندگان»",
+      "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary_fa": "پس از شکایت اولیه اپل از OpenAI در تابستان امسال، OpenAI با یک شکایت متقابل به این اقدام پاسخ داده است. در این دعوای حقوقی جدید، OpenAI شرکت اپل را به «فشار غیرقانونی به تامین‌کنندگان» متهم می‌کند.",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "دعوای حقوقی",
+        "شکایت متقابل",
+        "فشار غیرقانونی"
+      ]
+    },
+    {
+      "id": "765ab0a36bed52be",
+      "date": "2026-11-28",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "Sakana AI: مدل‌های هوش مصنوعی بومی، ابزاری برای قدرت صنعتی ژاپن",
+      "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary_fa": "مدیرعامل شرکت Sakana AI اعلام کرده که مدل‌های هوش مصنوعی توسعه‌یافته توسط این شرکت، اهدافی فراتر از تأمین امنیت ملی ژاپن را دنبال می‌کنند. به گفته وی، تمرکز اصلی Sakana AI بر تقویت رقابت‌پذیری صنعتی ژاپن در سطح جهانی است. این شرکت با توسعه مدل‌های بومی هوش مصنوعی قصد دارد به رشد اقتصادی و استقلال فناورانه این کشور کمک کند.",
+      "tags": [
+        "Sakana AI",
+        "ژاپن",
+        "هوش مصنوعی بومی",
+        "رقابت صنعتی",
+        "AI Models"
       ]
     }
   ]
