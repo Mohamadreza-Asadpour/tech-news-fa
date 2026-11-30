@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 1965
+    "total_articles": 1970
   },
   "articles": [
     {
@@ -33318,6 +33318,91 @@
         "هوش مصنوعی بومی",
         "رقابت صنعتی",
         "AI Models"
+      ]
+    },
+    {
+      "id": "feaffe4451179806",
+      "date": "2025-06-24",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/unify",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "Unify: رشد مقیاس‌پذیر در بازاریابی و فروش با بهره‌گیری از هوش مصنوعی OpenAI",
+      "title_en": "Driving scalable growth with OpenAI o3, GPT-4.1, and CUA",
+      "summary_fa": "پلتفرم Unify، یک ابزار مبتنی بر هوش مصنوعی برای استراتژی‌های Go-To-Market (GTM)، از فناوری‌های پیشرفته OpenAI از جمله o3، GPT-4.1 و CUA بهره می‌برد. این پلتفرم فرآیندهای یافتن مشتریان بالقوه، تحقیق و تعامل اولیه را به صورت خودکار انجام می‌دهد و پیام‌رسانی فوق‌العاده شخصی‌سازی‌شده را در یک جریان کاری پیوسته ارائه می‌دهد. هدف Unify کمک به تیم‌ها برای تولید پایپ‌لاین فروش در مقیاس وسیع و تمرکز بر تعاملات مشتری با ارزش بالا است، که منجر به رشد مقیاس‌پذیر کسب‌وکار می‌شود.",
+      "tags": [
+        "Unify",
+        "OpenAI",
+        "GPT-4.1",
+        "اتوماسیون بازاریابی",
+        "رشد کسب‌وکار"
+      ]
+    },
+    {
+      "id": "cc89761acfdce885",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "فناوری در آستانه ورود به بدن انسان: از لنزهای هوشمند تا بانداژهای پیشرفته",
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary_fa": "دو استارتاپ پیشگام در حال کاوش مرزهای جدید فناوری‌های پوشیدنی هستند. این شرکت‌ها با هدف ادغام الکترونیک مستقیماً بر روی چشم و پوست انسان، گام‌های بزرگی برداشته‌اند. رویکرد آن‌ها نسل بعدی دستگاه‌های هوشمند را نوید می‌دهد که ارتباطی عمیق‌تر با بدن انسان خواهند داشت.",
+      "tags": [
+        "Wearable Technology",
+        "Smart Contact Lenses",
+        "Smart Bandages",
+        "Startup",
+        "Health Tech"
+      ]
+    },
+    {
+      "id": "bffeba8e8f5bd0a8",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "category": "حریم خصوصی",
+      "title_fa": "هوش مصنوعی و حریم خصوصی: هشداری درباره ضبط پنهانی قرار ملاقات‌ها",
+      "title_en": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary_fa": "یک مدیر صندوق پوشش ریسک به دلیل استفاده پنهانی از هوش مصنوعی برای ضبط قرار ملاقات‌های خود خبرساز شد. وی با هدف بهینه‌سازی روند آشنایی و معاشرت خود دست به این اقدام زده بود. این رویداد بار دیگر بحث‌های جدی را در مورد مرزهای اخلاقی استفاده از فناوری و نقض حریم خصوصی افراد دامن زده است.",
+      "tags": [
+        "هوش مصنوعی",
+        "حریم خصوصی",
+        "اخلاق هوش مصنوعی",
+        "سوءاستفاده از فناوری",
+        "ضبط پنهانی"
+      ]
+    },
+    {
+      "id": "ab5e1d380a43a759",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "پایان کار Rocket؛ استارتاپ هندی رقیب Lovable و Replit تعطیل شد",
+      "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary_fa": "استارتاپ هندی Rocket، که به عنوان رقیبی برای پلتفرم‌های Lovable و Replit فعالیت می‌کرد، به دلیل مشکلات مالی تعطیل شده است. این شرکت با وجود برخورداری از حمایت سرمایه‌گذاران بزرگی چون Accel و Salesforce Ventures، پس از لغو ناگهانی یک دور جذب سرمایه توسط سرمایه‌گذاران، تنها چند ماه سرمایه‌ی عملیاتی برایش باقی مانده بود و مجبور به توقف فعالیت شد.",
+      "tags": [
+        "Rocket",
+        "startup",
+        "سرمایه‌گذاری",
+        "Accel",
+        "Salesforce Ventures"
+      ]
+    },
+    {
+      "id": "764b97b04e88b895",
+      "date": "2026-11-30",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "ما از هوش مصنوعی چه می‌آموزیم؟ «انقلاب پیش‌بینی» تحول علم با AI را بررسی می‌کند",
+      "title_en": "AI learns from us. How can we learn from AI?",
+      "summary_fa": "کتاب «انقلاب پیش‌بینی: هوش مصنوعی و آینده علم»، اثر گریس هاکینز، خبرنگار و نویسنده حوزه AI، به زودی در تاریخ ۳ دسامبر در آمریکا منتشر می‌شود. این اثر برنده جایزه، چگونگی دگرگونی بنیادین علم توسط هوش مصنوعی را کاوش می‌کند. هاکینز در این کتاب به این پرسش می‌پردازد که چگونه می‌توانیم از پیشرفت‌های هوش مصنوعی برای پیشبرد دانش بهره ببریم.",
+      "tags": [
+        "Grace Huckins",
+        "The Prediction Revolution",
+        "AI",
+        "علم",
+        "آینده علم"
       ]
     }
   ]
