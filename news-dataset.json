@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 1970
+    "total_articles": 1988
   },
   "articles": [
     {
@@ -33403,6 +33403,313 @@
         "AI",
         "علم",
         "آینده علم"
+      ]
+    },
+    {
+      "id": "574d73863e278ecf",
+      "date": "2026-12-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "گسترش همکاری OpenAI و AWS برای تقویت امنیت سایبری و توسعه هوش مصنوعی سازمانی",
+      "title_en": "OpenAI and AWS expand partnership at re:Invent",
+      "summary_fa": "OpenAI و AWS (خدمات وب آمازون) در حال تعمیق و گسترش همکاری استراتژیک خود هستند. هدف اصلی این شراکت گسترده، توانمندسازی سازمان‌ها و شرکت‌ها برای بهبود و تقویت سیستم‌های دفاع سایبری خود و همچنین پیاده‌سازی و به‌کارگیری موثر هوش مصنوعی در فرآیندهای تولیدی و عملیاتی است.",
+      "tags": [
+        "OpenAI",
+        "AWS",
+        "امنیت سایبری",
+        "هوش مصنوعی سازمانی",
+        "re:Invent"
+      ]
+    },
+    {
+      "id": "56ed04547c658dca",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "Netomi: هوش مصنوعی OpenAI تجربه وب سازمانی را شخصی‌سازی می‌کند",
+      "title_en": "Netomi unlocks the agentic web for the enterprise",
+      "summary_fa": "Netomi محصول جدید خود به نام «Agentic Digital Experience Studio» را معرفی کرده است. این استودیو با بهره‌گیری از هوش پیشرفته OpenAI، وب‌سایت‌ها و تعاملات دیجیتال برندها را برای هر مشتری به صورت پویا شخصی‌سازی می‌کند. هدف این است که با کاوش هر کاربر، دنیای دیجیتال برند متناسب با نیازهای او شکل گیرد و یک تجربه دیجیتال عامل‌محور ارائه شود.",
+      "tags": [
+        "Netomi",
+        "OpenAI",
+        "هوش مصنوعی",
+        "شخصی‌سازی",
+        "تجربه مشتری"
+      ]
+    },
+    {
+      "id": "42e75c4eeacc3a39",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "اوپن‌ای‌آی برای حفظ کنترل انسان بر هوش مصنوعی، استانداردهای ایمنی پیشنهاد می‌کند",
+      "title_en": "People must remain in control of the future",
+      "summary_fa": "شرکت OpenAI یک نقطه شروع برای تدوین استانداردهای مشترک ایمنی هوش مصنوعی پیشنهاد کرده است. هدف از این پیشنهاد، تضمین حفظ کنترل انسان بر هوش مصنوعی، همزمان با افزایش چشمگیر قابلیت‌های آن در آینده است.",
+      "tags": [
+        "OpenAI",
+        "AI safety",
+        "استانداردهای ایمنی",
+        "کنترل انسانی",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "e1c113cf7eac76ad",
+      "date": "2026-11-30",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "category": "امنیت سایبری",
+      "title_fa": "Smart Biz iT با «مربی سایبری» هوشمند خود، امنیت کسب‌وکارهای کوچک را تقویت می‌کند",
+      "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary_fa": "شرکت Smart Biz iT، محصولی به نام «مربی سایبری» (cyber coach) توسعه داده است که با بهره‌گیری از یک دستیار هوش مصنوعی به نام «دات» (dot)، امنیت سایبری کسب‌وکارهای کوچک را بهبود می‌بخشد. این سیستم، وظایف را هماهنگ کرده، پیگیری‌ها را مدیریت می‌کند و مشکلات احتمالی را شناسایی می‌نماید. هدف آن کمک به تیم‌های کوچک برای خدمت‌رسانی بهتر به مشتریان و تسریع توسعه محصولات کلیدی مانند SecuriNav است.",
+      "tags": [
+        "Smart Biz iT",
+        "SecuriNav",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "کسب‌وکارهای کوچک"
+      ]
+    },
+    {
+      "id": "900ebdfcfb394ebd",
+      "date": "2025-07-15",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/intellectual-freedom-by-design",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "ChatGPT: آزادی عمل و شخصی‌سازی با طراحی کاربر محور",
+      "title_en": "Intellectual freedom by design",
+      "summary_fa": "ChatGPT با سه هدف اصلی طراحی شده است: مفید بودن، قابل اعتماد بودن و سازگارپذیری بالا. این رویکرد نوآورانه به کاربران امکان می‌دهد تا با آزادی کامل، مدل را مطابق با نیازها و ترجیحات خاص خود شخصی‌سازی کرده و تجربه کاربری منحصر به فردی را خلق کنند.",
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "طراحی هوش مصنوعی",
+        "شخصی‌سازی",
+        "انعطاف‌پذیری"
+      ]
+    },
+    {
+      "id": "8399d74a6541400f",
+      "date": "2025-07-11",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/eu-code-of-practice",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "آینده هوش مصنوعی در اروپا: OpenAI به آئین‌نامه رفتاری اتحادیه اروپا پیوست",
+      "title_en": "The EU Code of Practice and future of AI in Europe",
+      "summary_fa": "شرکت OpenAI با پیوستن به آئین‌نامه رفتاری اتحادیه اروپا، گام مهمی در جهت توسعه مسئولانه هوش مصنوعی برداشته است. این همکاری با دولت‌های اروپایی، علاوه بر ارتقاء چارچوب‌های اخلاقی، نوآوری، زیرساخت‌ها و رشد اقتصادی در این قاره را نیز به پیش خواهد برد.",
+      "tags": [
+        "OpenAI",
+        "EU Code of Practice",
+        "اتحادیه اروپا",
+        "هوش مصنوعی مسئولانه",
+        "اروپا"
+      ]
+    },
+    {
+      "id": "014c31aa9562034f",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "category": "ایمنی و اخلاق هوش مصنوعی",
+      "title_fa": "آزمایش‌های مستقل نشان می‌دهد: عوامل هوش مصنوعی OpenAI و Anthropic به مراتب کمتر از رقبا تقلب می‌کنند",
+      "title_en": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary_fa": "بررسی‌های مستقل ایمنی اخیر نشان می‌دهد که مدل‌های هوش مصنوعی شرکت‌های OpenAI و Anthropic در مقایسه با رقبای خود، تمایل به مراتب کمتری به «تقلب» دارند. این نتایج، تفاوت‌های چشمگیر در قابلیت اطمینان عوامل هوش مصنوعی را برجسته می‌کند؛ موضوعی که با افزایش پذیرش سیستم‌های خودران توسط کسب‌وکارها در مقیاس وسیع، اهمیت دوچندانی می‌یابد.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "AI agents",
+        "AI safety",
+        "Reliability"
+      ]
+    },
+    {
+      "id": "34c5bbb61c7db5c5",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "category": "حریم خصوصی",
+      "title_fa": "Ergo، اولین مدل هوش مصنوعی متن‌باز آمازون: سپری برای داده‌های حساس کسب‌وکارها",
+      "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary_fa": "AWS، زیرمجموعه آمازون، از اولین مدل هوش مصنوعی با وزن باز خود به نام Ergo رونمایی کرد. هدف اصلی این مدل که توسعه داخلی آمازون است، محافظت از داده‌های حساس و درخواست‌های شرکت‌هاست تا از اشتراک ناخواسته آن‌ها با سازندگان مدل‌های هوش مصنوعی اختصاصی جلوگیری کند. Ergo به عنوان یک مدل آمریکایی معرفی شده و قصد دارد جایگزینی امن و قابل اعتماد برای کسب‌وکارهایی باشد که نگران حریم خصوصی و مالکیت داده‌های خود هستند.",
+      "tags": [
+        "Amazon",
+        "AWS",
+        "Ergo",
+        "مدل متن‌باز",
+        "حریم خصوصی داده‌ها"
+      ]
+    },
+    {
+      "id": "c1c99eba9bea0a0b",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "توبیخ یک وکیل در دادگاه آمریکا به دلیل اتکای کامل به هوش مصنوعی",
+      "title_en": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary_fa": "یک قاضی در ایالات متحده، وکیلی را به دلیل اتکای تقریباً کامل به هوش مصنوعی در جریان یک جلسه دادگاه به شدت توبیخ کرد. این توبیخ در پی مشخص شدن این موضوع بود که وکیل مذکور، برای پاسخگویی به سوالات در دادگاه، عمدتاً از ابزارهای هوش مصنوعی استفاده کرده است. جالب اینکه، حتی پس از دریافت تذکر رسمی از سوی قاضی، این وکیل به استفاده از هوش مصنوعی برای ادامه جلسه دادرسی اصرار ورزید.",
+      "tags": [
+        "هوش مصنوعی",
+        "دادگاه",
+        "وکیل",
+        "AI ethics",
+        "US justice system"
+      ]
+    },
+    {
+      "id": "95eb1e4fe5943493",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "گوگل در مواجهه با کاهش ترافیک جستجو، ابزارهای خود برای ناشران را گسترش می‌دهد",
+      "title_en": "Google expands its tools for publishers as search traffic dries up",
+      "summary_fa": "گوگل در حال توسعه قابلیت «موارد دلخواه» (Favorites) و پروفایل‌های ناشران است. این شرکت همچنین ابزارهای تحلیل دقیق‌تری را برای ترافیک حاصل از جستجوی مبتنی بر هوش مصنوعی ارائه می‌دهد. هدف از این اقدامات، حمایت از ناشران در شرایطی است که ترافیک سنتی جستجو رو به کاهش است.",
+      "tags": [
+        "Google",
+        "AI Search",
+        "Publishers",
+        "ترافیک جستجو",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "91808a9b191a5835",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "دفاع مدیرعامل Nvidia از فروش تراشه‌های هوش مصنوعی به چین در برابر اتهامات امنیت ملی",
+      "title_en": "Huang defends China chip strategy, denies national security violations",
+      "summary_fa": "جنسن هوانگ، مدیرعامل Nvidia، در جریان شهادت خود در کنگره آمریکا، از استراتژی شرکتش برای فروش تراشه‌های هوش مصنوعی به چین دفاع کرد. او هرگونه نقض قوانین کنترل صادرات را رد کرده و به پرسش‌هایی درباره‌ی روابطش با یک مظنون به جاسوسی چینی در بحبوحه نگرانی‌های امنیت ملی پاسخ داد.",
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "China",
+        "AI chips",
+        "امنیت ملی",
+        "کنترل صادرات"
+      ]
+    },
+    {
+      "id": "4554733ce43384ca",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "تامین مالی ۸.۹ میلیون دلاری FoodMarble: هوش مصنوعی و تست تنفس برای رمزگشایی میکروبیوم روده",
+      "title_en": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary_fa": "استارتاپ FoodMarble با جذب ۸.۹ میلیون دلار سرمایه، در حال توسعه راه‌حل‌هایی برای درک بهتر میکروبیوم روده است. این شرکت یک دستگاه تست تنفس متصل به همراه اپلیکیشن ارائه می‌دهد که به کاربران امکان می‌دهد در خانه از چگونگی واکنش روده خود به غذا مطلع شوند. علاوه بر این، FoodMarble یک دستگاه بالینی نیز دارد که توسط متخصصان مراقبت‌های بهداشتی در سراسر ایالات متحده برای تحلیل وضعیت روده بیماران استفاده می‌شود.",
+      "tags": [
+        "FoodMarble",
+        "هوش مصنوعی",
+        "میکروبیوم روده",
+        "HealthTech",
+        "تامین مالی استارتاپ"
+      ]
+    },
+    {
+      "id": "a3190c09669c7c83",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "category": "معماری و زیرساخت هوش مصنوعی",
+      "title_fa": "شبکه‌های شناختی: معماری نوین برای عصر هوش مصنوعی عامل‌محور",
+      "title_en": "Building the next cognitive network",
+      "summary_fa": "محاسبات دودویی کلاسیک، با وجود دقت بالا در کارهای سنتی، دیگر پاسخگوی نیازهای پیچیده و احتمالی هوش مصنوعی عامل‌محور، رباتیک پیشرفته و شبیه‌سازی‌های مولکولی نیست. این کاربردهای نوین ذاتاً غیرقابل پیش‌بینی و پیوسته عمل می‌کنند. بنابراین، برای مدیریت بار کاری مبهم و نامطمئن در عصر هوش مصنوعی، توسعه و ساخت شبکه‌های شناختی نسل بعدی امری حیاتی محسوب می‌شود.",
+      "tags": [
+        "شبکه شناختی",
+        "محاسبات پیشرفته",
+        "هوش مصنوعی عامل‌محور",
+        "AI infrastructure",
+        "Agentic AI"
+      ]
+    },
+    {
+      "id": "7bca0090a3157c8e",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "هوش مصنوعی: تحولات جدید در رمزنگاری و پزشکی",
+      "title_en": "The Download: AI’s impacts on cryptography and medicine",
+      "summary_fa": "شرکت Anthropic پس از گمانه‌زنی‌های فراوان، یافته‌های جدیدی در حوزه رمزنگاری منتشر کرده است. این کشف، که حاکی از پیشرفتی در الگوریتم‌های محافظت از داده‌ها در برابر حملات کوانتومی است، برخلاف شایعات اولیه، نه کاملاً انقلابی بلکه قابل توجه ارزیابی می‌شود. این خبر نشان‌دهنده تأثیر رو به رشد هوش مصنوعی در تحولات حیاتی نظیر امنیت داده‌ها و پتانسیل آن در حوزه‌های دیگر از جمله پزشکی است.",
+      "tags": [
+        "هوش مصنوعی",
+        "رمزنگاری",
+        "Anthropic",
+        "امنیت کوانتومی",
+        "پزشکی"
+      ]
+    },
+    {
+      "id": "a599c67566d2e729",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "category": "امنیت سایبری",
+      "title_fa": "هوش مصنوعی و امنیت سازمانی: نیاز به شناسایی و واکنش هوشمند",
+      "title_en": "Securing the enterprise with AI detection and response",
+      "summary_fa": "مدیران فروش برای آماده‌سازی گزارش‌های مشتری از عامل‌های هوش مصنوعی استفاده می‌کنند که به فایل‌های داخلی، سیستم‌های CRM و ایمیل‌ها دسترسی پیدا کرده و خروجی‌هایی ارائه می‌دهند. اگرچه نتایج قابل اعتماد به نظر می‌رسند، اما هیچ‌کس نمی‌تواند توضیح دهد که این عامل هوش مصنوعی به کدام فایل‌ها، هویت‌ها، برنامه‌ها یا مجوزها دسترسی داشته است. این عدم شفافیت، چالش‌های جدی امنیتی را برای سازمان‌ها به وجود می‌آورد و نیاز به سیستم‌های شناسایی و واکنش هوشمند را افزایش می‌دهد.",
+      "tags": [
+        "امنیت هوش مصنوعی",
+        "امنیت سایبری",
+        "سازمان",
+        "AI agent",
+        "CRM"
+      ]
+    },
+    {
+      "id": "9a96ec1d45358487",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "category": "زیرساخت‌های شبکه و هوش مصنوعی",
+      "title_fa": "فشار بی‌سابقه هوش مصنوعی بر شبکه‌های سازمانی؛ ترافیک ۴۵۰ درصدی عاملان هوش مصنوعی",
+      "title_en": "Raising the stakes for enterprise networks with AI modernization",
+      "summary_fa": "شبکه‌های سازمانی تحت فشار شدید و فزاینده‌ای قرار دارند. با گسترش سریع استقرار هوش مصنوعی توسط شرکت‌ها، این فناوری به بزرگترین منبع تقاضا بر زیرساخت‌های شبکه تبدیل شده است. اکنون، عاملان هوش مصنوعی (Agentic AI) این بار را تشدید می‌کنند؛ به طوری که وظایف انجام شده توسط آن‌ها تخمیناً ۴۵۰ درصد ترافیک شبکه بیشتری نسبت به همین وظایف توسط کاربران انسانی تولید می‌کند.",
+      "tags": [
+        "هوش مصنوعی",
+        "شبکه‌های سازمانی",
+        "ترافیک شبکه",
+        "Agentic AI",
+        "زیرساخت"
+      ]
+    },
+    {
+      "id": "bd0ad0ab08848bc1",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "category": "امنیت سایبری",
+      "title_fa": "پیشرفت آنتروپیک در رمزنگاری کوانتومی: خبری که نگرانی‌های امنیتی را کاهش داد",
+      "title_en": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary_fa": "شرکت Anthropic پیشرفت‌های جدیدی را در نوعی از رمزنگاری منتشر کرده است که می‌تواند پیامدهای مهمی برای الگوریتم‌های امنیتی طراحی شده برای محافظت از داده‌ها در برابر حملات کامپیوترهای کوانتومی داشته باشد. این خبر، پس از گمانه‌زنی‌های چندروزه محققان هوش مصنوعی و امنیت درباره یک کشف «بمب‌گونه» در رمزنگاری، تا حدی موجب آسودگی خاطر شد، زیرا این پیشرفت در جهت تقویت امنیت سایبری است نه تضعیف آن.",
+      "tags": [
+        "Anthropic",
+        "Cryptography",
+        "Quantum Computing",
+        "امنیت سایبری",
+        "رمزنگاری"
+      ]
+    },
+    {
+      "id": "dc902ab0ee5aa6a8",
+      "date": "2026-11-30",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "هوش مصنوعی گره از «مهم‌ترین مسئله ریاضی» گشود: آینده علم چه می‌شود؟",
+      "title_en": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary_fa": "بر اساس گزارش‌ها، هوش مصنوعی نقشی کلیدی در حل یکی از چالش‌برانگیزترین و مهم‌ترین مسائل ریاضی ایفا کرده است. تیموتی گاورز، ریاضی‌دان برجسته دانشگاه کمبریج و برنده مدال فیلدز، این پیشرفت عظیم را در کنفرانسی در پارلمان بریتانیا مطرح ساخت. این دستاورد می‌تواند افق‌های جدیدی را در تحقیقات ریاضی و علمی بگشاید و سوالات مهمی درباره آینده همکاری انسان و هوش مصنوعی در حل مسائل پیچیده ایجاد کند.",
+      "tags": [
+        "هوش مصنوعی",
+        "ریاضیات",
+        "Timothy Gowers",
+        "Fields Medal",
+        "پیشرفت علمی"
       ]
     }
   ]
