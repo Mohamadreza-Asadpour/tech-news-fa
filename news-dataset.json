@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 1988
+    "total_articles": 2004
   },
   "articles": [
     {
@@ -33710,6 +33710,274 @@
         "Timothy Gowers",
         "Fields Medal",
         "پیشرفت علمی"
+      ]
+    },
+    {
+      "id": "f2921a4160401be4",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "رشد فزاینده تقاضا برای مدل‌های پیشرفته هوش مصنوعی در کسب‌وکارها",
+      "title_en": "The demand for frontier intelligence",
+      "summary_fa": "پژوهش‌های اقتصادی OpenAI نشان می‌دهد که استفاده از مدل‌های استدلال پیشرفته در تجارت‌ها با سرعت در حال رشد است. این گزارش بررسی می‌کند که چگونه الگوهای استفاده از این فناوری در نقش‌ها و قابلیت‌های مختلف سازمانی تفاوت دارد. این روند نشان‌دهنده تغییر عمیق در نحوه به‌کارگیری هوش مصنوعی در محیط‌های کاری است.",
+      "tags": [
+        "OpenAI",
+        "هوش مصنوعی",
+        "مدل‌های استدلال",
+        "اقتصاد هوش مصنوعی",
+        "کسب‌وکار"
+      ]
+    },
+    {
+      "id": "94e1925493f4c6d4",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "چگونه ابزار «دات» به مدیر فناوری Leave a Nest در به‌روزرسانی اسلایدها و مدیریت درخواست‌ها کمک کرد",
+      "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary_fa": "یک روز پیش از برگزاری یک سمینار، ابزار هوشمند «دات» توانست یک اسلاید منسوخ‌شده را در میان فایل‌های جورج یوشیدا، مدیر ارشد فناوری Leave a Nest، شناسایی کند. یوشیدا همچنین توضیح می‌دهد که این ابزار چگونه در پاسخ‌دهی به درخواست‌های فناوری اطلاعات در پیام‌رسان اسلک به او یاری می‌رساند.",
+      "tags": [
+        "Leave a Nest",
+        "George Yoshida",
+        "هوش مصنوعی",
+        "ابزار سازمانی",
+        "مدیریت فناوری"
+      ]
+    },
+    {
+      "id": "a7ba952ed867e5a7",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "گسترش همکاری اوپن‌ای‌آی و سالزفورس؛ ورود ابزارهای مدیریت کسب‌وکار به چت‌جی‌پی‌تی",
+      "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary_fa": "شرکت‌های اوپن‌ای‌آی و سالزفورس همکاری خود را با هدف یکپارچه‌سازی فرآیندهای فروش، بازاریابی و عملیات درآمدی با چت‌جی‌پی‌تی و پلتفرم dots گسترش دادند. این اقدام از طریق به‌روزرسانی افزونه‌های اختصاصی انجام شده تا کاربران بتوانند جریان‌های کاری سالزفورس را مستقیماً در هوش مصنوعی مدیریت کنند.",
+      "tags": [
+        "OpenAI",
+        "Salesforce",
+        "ChatGPT",
+        "dots",
+        "هوش مصنوعی مولد"
+      ]
+    },
+    {
+      "id": "472e764eb88a464d",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "دستیار هوشمند Dots برای کاربران چت‌جی‌پتی پلاس در سراسر جهان عرضه شد",
+      "title_en": "Bringing dots to more people in ChatGPT",
+      "summary_fa": "قابلیت Dots اکنون برای تمامی مشترکان سرویس چت‌جی‌پتی پلاس در سراسر جهان فعال شده است. این دستیار فعال و هوشمند طراحی شده است تا کارهای روزمره را مدیریت کند، با اپلیکیشن‌های مختلف هماهنگ شود و در محیط خانه و کار به یاری کاربران بشود.",
+      "tags": [
+        "ChatGPT Plus",
+        "OpenAI",
+        "Dots",
+        "هوش مصنوعی",
+        "دستیار هوشمند"
+      ]
+    },
+    {
+      "id": "e4d54c0adef75179",
+      "date": "2025-07-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/aft",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "همکاری اپن‌ای‌آر‌چی با معلمان آمریکایی برای ورود هوش مصنوعی به مدارس",
+      "title_en": "Working with 400,000 teachers to shape the future of AI in schools",
+      "summary_fa": "شرکت اپن‌ای‌آی با فدراسیون معلمان آمریکا وارد همکاری شده است تا طی یک ابتکار عمل ۵ ساله، ۴۰۰ هزار معلم مقطع پیش‌دانشگاهی را به ابزارها و دانش لازم برای هدایت نوآوری‌های هوش مصنوعی در کلاس‌های درس مجهز کند. این طرح با هدف شکل‌دهی مسئولانه به آینده‌ی آموزش و توانمندسازی کادر آموزشی تدوین شده است.",
+      "tags": [
+        "OpenAI",
+        "آموزش و هوش مصنوعی",
+        "هوش مصنوعی در مدارس"
+      ]
+    },
+    {
+      "id": "bfd4ad490a6492c8",
+      "date": "2025-07-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/genspark",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "ساخت یک محصول ۳۶ میلیون دلاری با عامل‌های هوش مصنوعی بدون کد",
+      "title_en": "No-code personal agents, powered by GPT-4.1 and Realtime API",
+      "summary_fa": "استارتاپ Genspark توانست تنها در عرض ۴۵ روز، یک محصول هوش مصنوعی با درآمد سالانه ۳۶ میلیون دلار خلق کند. این شرکت برای ساخت عامل‌های شخصی بدون کد خود از مدل GPT-4.1 و رابط برنامه‌نویسی Realtime شرکت OpenAI بهره برده است. این دستاورد نشان‌دهنده سرعت بالای توسعه و پتانسیل تجاری‌سازی ابزارهای پیشرفته هوش مصنوعی است.",
+      "tags": [
+        "Genspark",
+        "GPT-4.1",
+        "OpenAI Realtime API",
+        "No-Code",
+        "AI Agents"
+      ]
+    },
+    {
+      "id": "757b7357537d45c8",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "برنی سندرز: هوش مصنوعی یک «اضطرار ملی» است و کنگره باید جلوی فاجعه را بگیرد",
+      "title_en": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary_fa": "برنی سندرز، سناتور آمریکایی، با هشدار درباره خطرات فناوری‌های نوین، هوش مصنوعی را یک «اضطرار ملی» خواند و از کنگره خواست برای جلوگیری از فاجعه‌ای برای بشریت اقدام کند. این هشدار در حالی مطرح می‌شود که بحث درباره چارچوب‌های هوش مصنوعی در کنگره داغ است و مدیرعامل انویدیا نیز اخیراً در برابر قانون‌گذاران شهادت داده است.",
+      "tags": [
+        "Bernie Sanders",
+        "Nvidia",
+        "Jensen Huang",
+        "هوش مصنوعی",
+        "ایمنی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "4dbdfaaab6ef7f34",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "category": "امنیت سایبری",
+      "title_fa": "حمله هکر خودکار هوش مصنوعی به پرپلکسیتی ناکام ماند",
+      "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary_fa": "شرکت پرپلکسیتی هدف یک حمله سایبری توسط یک هکر خودکار هوش مصنوعی قرار گرفت که تلاش می‌کرد توکن‌ها را به سرقت ببرد. این حمله با استفاده از ابزار منبع‌باز Cairn که مشابه ابزار هک Artex است، انجام شد. سیستم‌های امنیتی توانستند این تهدید را شناسایی و مهار کنند.",
+      "tags": [
+        "Perplexity",
+        "هک هوش مصنوعی",
+        "Cairn",
+        "امنیت سایبری",
+        "Artex"
+      ]
+    },
+    {
+      "id": "63473067b9999551",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "مدیرعامل Sonar: کارخانه‌های نرم‌افزاری هوش مصنوعی همچنان به نیروی انسانی نیازمندند",
+      "title_en": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary_fa": "طارق شوکت، مدیرعامل شرکت Sonar، تأکید کرد که حداقل در آینده قابل پیش‌بینی، انسان‌ها نقش بسیار حیاتی در ارائه اطلاعات و بستر مناسب به عامل‌های برنامه‌نویسی هوش مصنوعی دارند. به گفته وی، با وجود پیشرفت ابزارهای خودکار تولید کد، نظارت و هدایت انسانی همچنان برای موفقیت این سیستم‌ها ضروری است.",
+      "tags": [
+        "Sonar",
+        "Tariq Shaukat",
+        "هوش مصنوعی",
+        "برنامه‌نویسی",
+        "توسعه نرم‌افزار"
+      ]
+    },
+    {
+      "id": "28c6317fa2443555",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "اعترافات جنجالی مدیرعامل انویدیا پشت درهای بسته؛ از انحراف تراشه‌ها تا فشار سیاسی",
+      "title_en": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در جریان یک شهادت ۱۲ ساعته و پشت درهای بسته اعتراف کرد که تراشه‌های این شرکت به چین منحرف شده‌اند. او همچنین فاش کرد که جی دی ونس هیئت‌مدیره انویدیا را برای بازگرداندن او تحت فشار قرار داده است. این جلسه‌ی پرسش‌پاسخ با حواشی و چالش‌های زیادی برای مدیرعامل غول تراشه‌سازی همراه بوده است.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "JD Vance",
+        "سخت‌افزار و تراشه",
+        "چین"
+      ]
+    },
+    {
+      "id": "757639fcc2116ba2",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "category": "امنیت سایبری",
+      "title_fa": "اینستاگرام برچسب‌گذاری محتوای واقع‌گرایانه هوش مصنوعی را اجباری کرد",
+      "title_en": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary_fa": "پلتفرم اینستاگرام اعلام کرد محتواهای تولید شده با هوش مصنوعی که ممکن است با تصاویر واقعی اشتباه گرفته شوند، باید به برچسب مشخص‌کننده مجهز شوند. هدف از این اقدام، افزایش شفافیت و مقابله با انتشار محتوای فریبنده در این شبکه اجتماعی است. سازندگان این نوع محتواها موظفند پیش از انتشار، ابعاد مصنوعی بودن اثر را به کاربران اطلاع دهند.",
+      "tags": [
+        "Instagram",
+        "هوش مصنوعی",
+        "AI-generated content",
+        "محتوای فریبنده",
+        "شبکه‌های اجتماعی"
+      ]
+    },
+    {
+      "id": "073df83ef7825057",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "اپن‌ای‌آر ایجنت Dots را برای کاربران ChatGPT Plus عرضه کرد",
+      "title_en": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary_fa": "شرکت اپن‌ای‌آر‌ال دستار هوشمند جدید خود به نام Dots را به همراه بازطراحی اپلیکیشن موبایل ChatGPT و افزودن تب اختصاصی برای آن، در دسترس کاربران نسخه پلاس قرار داد. این به‌روزرسانی تجربه کاربری تعامل با هوش مصنوعی را در دستگاه‌های همراه بهبود می‌بخشد.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "ChatGPT Plus",
+        "Dots"
+      ]
+    },
+    {
+      "id": "052f92aff83058d7",
+      "date": "2026-12-02",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "category": "انرژی پاک و فناوری‌های پایدار",
+      "title_fa": "هم‌افزایی انرژی خورشیدی و بادی؛ کلید تولید برق ارزان‌تر و پایدارتر",
+      "title_en": "How renewables can work together for cheaper power",
+      "summary_fa": "انرژی خورشیدی و بادی به تنهایی تولید ناپایداری دارند زیرا خورشید همیشه نمی‌تابد و باد همیشه نمی‌وزد. با این حال، ترکیب و هم‌افزایی این دو منبع تجدیدپذیر می‌تواند نقاط ضعف یکدیگر را پوشش دهد. این همکاری هوشمندانه راه را برای تامین برق ارزان‌تر و قابل‌اعتمادتر هموار می‌کند.",
+      "tags": [
+        "انرژی تجدیدپذیر",
+        "انرژی خورشیدی",
+        "انرژی بادی",
+        "پایداری انرژی"
+      ]
+    },
+    {
+      "id": "b3051b6e76305106",
+      "date": "2026-12-02",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "اعتراف مدیرعامل انویدیا به قاچاق تراشه‌های هوش مصنوعی به چین",
+      "title_en": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary_fa": "برای نخستین بار، جنسن هوانگ، مدیرعامل انویدیا، تأیید کرد که تراشه‌های این شرکت به صورت غیرقانونی به چین قاچاق شده‌اند. این اعتراف در حالی انجام می‌شود که انویدیا پیش‌تر بارها ادعای انتقال و انحراف مسیر تراشه‌های خود به بازار چین را رد کرده بود. این خبر بخشی از اخبار روزانه دنیای فناوری است که به تحولات مهم صنعت پردازنده می‌پردازد.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "China",
+        "AI chips",
+        "سخت‌افزار"
+      ]
+    },
+    {
+      "id": "22c7385d541d3f45",
+      "date": "2026-12-02",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "نشریه ام‌آی‌تی تکنولوژی ریویو؛ مروری بر رویدادهای کلیدی هوش مصنوعی و فناوری آب‌وهوا در سال ۲۰۲۶ و چشم‌انداز ۲۰۲۷",
+      "title_en": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary_fa": "در آستانه پایان سال ۲۰۲۶، ویراستاران ارشد نشریه ام‌آی‌تی تکنولوژی ریویو در نشستی تخصصی به تحلیل مهم‌ترین رویدادها و دستاوردهای حوزه هوش مصنوعی و فناوری‌های اقلیمی پرداختند. این پنل همچنین روندهای پیش‌رو و تغییرات احتمالی این صنعت در سال ۲۰۲۷ را مورد بحث و بررسی قرار داد.",
+      "tags": [
+        "MIT Technology Review",
+        "هوش مصنوعی",
+        "فناوری آب‌وهوا",
+        "روندشناسی",
+        "۲۰۲۷"
+      ]
+    },
+    {
+      "id": "707585796694a31e",
+      "date": "2026-11-30",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "category": "امنیت سایبری",
+      "title_fa": "آیا رمزنگاری مدرن در خطر است؟ شایعه‌ی یک پیشرفت ریاضی بزرگ در هوش مصنوعی",
+      "title_en": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary_fa": "نشریه MIT Technology Review در گزارشی به بررسی شایعات پیرامون یک پیشرفت ریاضی در یکی از آزمایشگاه‌های پیشرو پرداخته است. بر اساس این شایعات، دستیابی به روشی جدید برای تجزیه اعداد بزرگ می‌تواند امنیت سیستم‌های رمزنگاری فعلی را به طور جدی تهدید کند. این تحول، در صورت اثبات، یکی از چالش‌های بزرگ امنیتی عصر فناوری خواهد بود.",
+      "tags": [
+        "رمزنگاری",
+        "هوش مصنوعی",
+        "MIT Technology Review",
+        "امنیت سایبری",
+        "ریاضیات"
       ]
     }
   ]
