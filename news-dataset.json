@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2004
+    "total_articles": 2017
   },
   "articles": [
     {
@@ -33978,6 +33978,224 @@
         "MIT Technology Review",
         "امنیت سایبری",
         "ریاضیات"
+      ]
+    },
+    {
+      "id": "cf4c73d79350a6db",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "category": "امنیت سایبری",
+      "title_fa": "همکاری اینتویت و OpenAI برای توسعه «نایت‌فالکن» جهت ایمن‌سازی جریان‌های کاری پیچیده",
+      "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary_fa": "شرکت‌های Intuit و OpenAI با همکاری یکدیگر ابزاری به نام «نایت‌فالکن» (NightFalcon) را توسعه داده‌اند. این سیستم با تلفیق دانش تجاری اینتویت و قابلیت‌های سایبری OpenAI، فرآیند بررسی تهدیدات را خودکار کرده و راهنمایی‌های لازم برای اصلاح و رفع مشکلات امنیتی را ارائه می‌دهد.",
+      "tags": [
+        "Intuit",
+        "OpenAI",
+        "NightFalcon",
+        "هوش مصنوعی",
+        "امنیت سایبری"
+      ]
+    },
+    {
+      "id": "66a22631f3539625",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/pillsbury",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "بازنگری شرکت حقوقی Pillsbury در نحوه دسترسی به دانش حقوقی با کمک هوش مصنوعی",
+      "title_en": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary_fa": "مدیر ارشد هوش مصنوعی شرکت Pillsbury توضیح می‌دهد که چگونه ابزارهای هوش مصنوعی می‌توانند به وکلا در استفاده از سوابق و تجربیات پیشین شرکت یاری رسانند. این فناوری به گونه‌ای طراحی شده که ضمن تسریع روند کار، تصمیم‌گیری حقوقی را کاملاً در دستان وکلا حفظ کند. این رویکرد جدید نشان‌دهنده تغییر در مدیریت دانش در موسسات حقوقی بزرگ است.",
+      "tags": [
+        "Pillsbury",
+        "Oz Benamram",
+        "Legal AI",
+        "هوش مصنوعی حقوقی",
+        "مدیریت دانش"
+      ]
+    },
+    {
+      "id": "97eeb16efc6f3bb5",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "امنیت سایبری",
+      "title_fa": "غول‌های فناوری جهان برای گذر سریع‌تر به رمزنگاری پساکوانتومی هم‌پیمان شدند",
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "summary_fa": "شرکت‌های بزرگ فناوری از جمله آمازون، اپل، گوگل و مایکروسافت با انتشار بیانیه‌ای مشترک، حمایت خود را از فراخوان ایالات متحده برای سرعت بخشیدن به پذیرش استانداردهای رمزنگاری پساکوانتومی موسسه ملی فناوری و استانداردها (NIST) اعلام کردند. این اقدام با هدف ایمن‌سازی زیرساخت‌های دیجیتال در برابر تهدیدات احتمالی رایانه‌های کوانتومی آینده صورت گرفته است. این هم‌پیمانی نشان‌دهنده حس ضرورت صنعت تکنولوژی برای ارتقای امنیت سایبری در مقیاس جهانی است.",
+      "tags": [
+        "Amazon",
+        "Apple",
+        "Google",
+        "Microsoft",
+        "OpenAI",
+        "NIST",
+        "رمزنگاری پساکوانتومی"
+      ]
+    },
+    {
+      "id": "f9f78bf750281d1a",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/momentic",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "مومنتیک؛ نسل جدید ابزارهای تست نرم‌افزار با قابلیت انطباق خودکار با تغییرات محصول",
+      "title_en": "Momentic builds software tests that adapt as products change",
+      "summary_fa": "استارتاپ مومنتیک با بهره‌گیری از مدل‌های پیشرفته هوش مصنوعی مانند GPT-6.2 Sol و GPT-6 Luna، ایجنت‌هایی را توسعه داده که فرآیند تست نرم‌افزار، عیب‌یابی و تحلیل خرابی‌ها را به صورت خودکار انجام می‌دهند. این فناوری نوین به مهندسان نرم‌افزار اجازه می‌دهد بدون نگرانی از فرآیندهای تست زمان‌بر، تمرکز خود را بر توسعه محصول معطوف کنند.",
+      "tags": [
+        "Momentic",
+        "GPT-6",
+        "تست نرم‌افزار",
+        "هوش مصنوعی",
+        "توسعه نرم‌افزار"
+      ]
+    },
+    {
+      "id": "8b6fa013cae634e7",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "چالش اعتبار مدیرعامل انویدیا در سنای آمریکا؛ از قاچاق تراشه به چین تا روابط سیاسی و شخصی",
+      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary_fa": "سناتورهای آمریکایی از هر دو حزب در جلسه اخیر سنا، جنسن هوانگ، مدیرعامل انویدیا، را به چالش کشیدند. در این نشست، پرسش‌های جدی درباره اتهامات مربوط به قاچاق تراشه به چین، روابط او با دونالد ترامپ و مسائل شخصی‌اش مطرح شد که اعتبار او را زیر سوال برد.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "سنای آمریکا",
+        "سخت‌افزار و تراشه",
+        "هوآوی"
+      ]
+    },
+    {
+      "id": "65c68bfa98c8500e",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "سناتور وارن: جنسن هوانگ به کنگره دروغ گفته و باید تحت پیگرد قانونی قرار گیرد",
+      "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary_fa": "سناتور ارشد دمکرات در کمیته بانکی سنا اعلام کرد که قصد دارد با همکاران خود درباره ارجاع پرونده مدیرعامل انویدیا به وزارت دادگستری برای پیگرد کیفری احتمالی گفتگو کند. این ادعا پس از آن مطرح شد که او معتقد است هوانگ در جریان شهادت خود به کنگره اطلاعات نادرست ارائه داده است. این تنش جدید می‌تواند دردسرهای حقوقی جدی برای یکی از قدرتمندترین چهره‌های صنعت تراشه ایجاد کند.",
+      "tags": [
+        "Jensen Huang",
+        "NVIDIA",
+        "US Congress",
+        "Elizabeth Warren",
+        "وزارت دادگستری آمریکا"
+      ]
+    },
+    {
+      "id": "7b3f4e64074c14d4",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "کدنویسی با هوش مصنوعی و چالش تبلیغات؛ استارتاپ‌ها به دنبال درآمد هستند اما خطر هرزنامه تهدیدشان می‌کند",
+      "title_en": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary_fa": "استارتاپ Emergent با حمایت گوگل و شرکت سیلیکونی Replit قصد دارند گوگل ادز را با پلتفرم‌های کدنویسی هوش مصنوعی خود ادغام کنند. این اقدام با هدف کمک به کاربران برای جذب مشتری انجام می‌شود، اما نگرانی‌ها را درباره افزایش خطرات هرزنامه افزایش داده است.",
+      "tags": [
+        "Replit",
+        "Emergent",
+        "Google Ads",
+        "هوش مصنوعی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "7f7949af0e25d08c",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "شاخص حیاتی بازار هوش مصنوعی همچنان آرام است؛ ثبات قیمت اجاره پردازنده‌های گرافیکی",
+      "title_en": "The most important indicator in AI hasn’t turned red yet",
+      "summary_fa": "در حالی که بازار پردازش ابری وضعیت انویدیا را زیر ذره‌بین قرار داده است، قیمت‌های اجاره پردازنده‌های گرافیکی (GPU) که به دقت رصد می‌شوند، همچنان ثبات خود را حفظ کرده‌اند. این شاخص کلیدی نشان می‌دهد که تب و تاب تقاضا در بازار سخت‌افزارهای هوش مصنوعی هنوز فروکش نکرده است.",
+      "tags": [
+        "Nvidia",
+        "GPU",
+        "AI Compute",
+        "سخت‌افزار هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "03329e0b5db78d06",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "مدیرعامل انویدیا: نشت زنجیره تأمین عامل قاچاق تراشه‌هاست",
+      "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنا اعلام کرد که این شرکت نمی‌تواند ردیابی مطمئنی روی تراشه‌های خود داشته باشد اگر مشتریان آن‌ها را به فروش برسانند. او مسئولیت این موضوع را متوجه نشت در زنجیره تأمین دانست. این اظهارات چالش‌های نظارت بر صادرات فناوری‌های پیشرفته را بیش از پیش نمایان کرد.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "تراشه هوش مصنوعی",
+        "زنجیره تامین",
+        "قوانین صادرات"
+      ]
+    },
+    {
+      "id": "1c806ea541cdf09a",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "توضیحات جنسن هوانگ درباره استعفایش: هیئت مدیره از من نخواست بروم",
+      "title_en": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در اظهاراتی توضیح داد که استعفای او از این شرکت به دلیل نقض قوانین رفتار حرفه‌ای و داشتن رابطه با یکی از کارمندان ارشد بوده است. او تأکید کرد که این تصمیم با درخواست هیئت‌مدیره انجام نشده است. این خبر ابعاد تازه‌ای از تحولات مدیریتی این غول تراشه‌سازی را روشن می‌کند.",
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "مدیریت",
+        "حوزه تکنولوژی"
+      ]
+    },
+    {
+      "id": "67e1399c1f67df60",
+      "date": "2026-12-03",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "بازنگری در حاکمیت و تنظیم‌گری هوش مصنوعی در مقیاس وسیع",
+      "title_en": "Rethinking governance for AI at scale",
+      "summary_fa": "اصل طلایی طراحی خوب این است که پیچیده‌ترین راه‌حل‌ها تقریباً نامرئی باشند؛ درست مانند یک سیستم حمل‌ونقل روان یا دستگاهی که کنترل‌های آن دقیقاً در محل شهودی مورد انتظار کاربر قرار دارند. این تجربه بدون اصطکاک از طرح اولیه و پایه‌گذاری درست آغاز می‌شود و رویکرد ما به هوش مصنوعی نیز باید چنین مسیری را طی کند.",
+      "tags": [
+        "AI Governance",
+        "هوش مصنوعی",
+        "تنظیم‌گری",
+        "طراحی سیستم"
+      ]
+    },
+    {
+      "id": "9f8537e6809ccea1",
+      "date": "2026-12-03",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "مرز میان خودمختاری و همکاری؛ چگونه سطح دسترسی سیستم‌های هوش مصنوعی را تعیین کنیم؟",
+      "title_en": "Building for two complementary modes of AI work",
+      "summary_fa": "با پیش‌بینی گارتنر مبنی بر اینکه هوش مصنوعی تا سال ۲۰۲۹ هشتاد درصد از مشکلات خدمات مشتریان را حل خواهد کرد، شرکت‌ها باید مرز میان کمک‌رسانی هوش مصنوعی و خودمختاری کامل آن را مشخص کنند. تصمیم‌گیری درباره میزان اختیارات یک سیستم هوش مصنوعی به این بستگی دارد که آیا حضور انسان در چرخه واقعاً به بهبود نتیجه کمک می‌کند یا خیر. سازمان‌ها در حال بررسی الگوهای مختلفی برای بهینه‌سازی نحوه تعامل نیروی انسانی و هوش مصنوعی هستند.",
+      "tags": [
+        "Gartner",
+        "هوش مصنوعی",
+        "خدمات مشتریان",
+        "اتوماسیون"
+      ]
+    },
+    {
+      "id": "68c196859e8fd7ea",
+      "date": "2026-12-03",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "خبرنامه دانلود: ترکیب هوشمند انرژی‌های تجدیدپذیر و زنگ خطر رمزنگاری",
+      "title_en": "The Download: A renewables power couple and encryption alarm bells",
+      "summary_fa": "شماره‌ی امروز خبرنامه دانلود به بررسی این موضوع می‌پردازد که چگونه ترکیب هوشمندانه‌ی منابع مختلف انرژی تجدیدپذیر می‌تواند به تولید برق ارزان‌تر منجر شود. این خبرنامه همچنین نگاهی به تازه‌ترین رویدادها و دغدغه‌های دنیای فناوری دارد.",
+      "tags": [
+        "انرژی تجدیدپذیر",
+        "رمزنگاری",
+        "فناوری",
+        "خبرنامه"
       ]
     }
   ]
