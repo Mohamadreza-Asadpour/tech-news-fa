@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2017
+    "total_articles": 2029
   },
   "articles": [
     {
@@ -34196,6 +34196,206 @@
         "رمزنگاری",
         "فناوری",
         "خبرنامه"
+      ]
+    },
+    {
+      "id": "6c7d117aaa8ba0fc",
+      "date": "2026-12-04",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "کاهش زمان پروژه‌های سه ماهه به دو روز با استفاده از کدکس در استارتاپ سیرا",
+      "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary_fa": "استارتاپ سیرا با بهره‌گیری از ابزار هوش مصنوعی Codex موفق شد یک پلتفرم داخلی پیشرفته را توسعه دهد که فرآیندهای زمان‌بر سه ماهه را تنها در دو روز به سرانجام برساند. این پلتفرم به کارکنان کمک می‌کند تا پاسخ سوالات خود را سریع‌تر پیدا کنند، برای جلسات آماده شوند و کدهای برنامه‌نویسی را با سرعت بالاتری عرضه کنند.",
+      "tags": [
+        "Sierra",
+        "Codex",
+        "هوش مصنوعی مولد",
+        "بهره‌وری سازمانی",
+        "توسعه نرم‌افزار"
+      ]
+    },
+    {
+      "id": "ec02305e0a9f653f",
+      "date": "2026-12-03",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "چگونه همسویی هوش مصنوعی را اندازه‌گیری کنیم؟",
+      "title_en": "How we measure alignment",
+      "summary_fa": "ما میزان همسویی مدل‌های هوش مصنوعی را از طریق ارزیابی‌های ایستا، پایش در طول مراحل آموزش و استقرار، و ممیزی‌های خصمانه می‌سنجیم. در این مطلب توضیح می‌دهیم که هر کدام از این روش‌ها چه ابعادی را آشکار می‌کنند و کجا با محدودیت مواجه می‌شوند.",
+      "tags": [
+        "AI Alignment",
+        "هوش مصنوعی",
+        "ایمنی هوش مصنوعی",
+        "ارزیابی مدل",
+        "Adversarial Auditing"
+      ]
+    },
+    {
+      "id": "257bab04e1f6a924",
+      "date": "2026-12-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/godaddy",
+      "category": "امنیت سایبری",
+      "title_fa": "گودادی با کمک مدل OpenAI Daybreak امنیت سایبری محصولات خود را تقویت کرد",
+      "title_en": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary_fa": "شرکت گودادی از فناوری OpenAI Daybreak برای تسریع فرآیند بررسی کدها و شناسایی آسیب‌پذیری‌ها بهره می‌برد. این ابزار به تقویت تیم‌های تست نفوذ (Red Teaming) کمک کرده و امنیت را مستقیماً وارد چرخه توسعه محصول می‌کند. این اقدام گامی مهم در جهت خودکارسازی و بهبود اثربخشی امنیت سایبری در شرکت‌های فناوری بزرگ به شمار می‌ رود.",
+      "tags": [
+        "GoDaddy",
+        "OpenAI",
+        "Daybreak",
+        "امنیت سایبری",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "e0b6b080df7ab896",
+      "date": "2025-06-30",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/openais-australia-economic-blueprint",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "نقشه راه اقتصادی OpenAI برای بهره‌برداری از هوش مصنوعی در استرالیا",
+      "title_en": "AI in Australia—OpenAI’s Economic Blueprint",
+      "summary_fa": "شرکت OpenAI با همکاری مؤسسه Mandala Partners، طرح اقتصادی جامع خود را برای توسعه هوش مصنوعی در استرالیا منتشر کرد. این نقشه راه با هدف افزایش بهره‌وری ملی طراحی شده و برنامه‌ای عملی برای شکوفایی پتانسیل‌های اقتصادی و اجتماعی هوش مصنوعی در این کشور ارائه می‌دهد.",
+      "tags": [
+        "OpenAI",
+        "Australia",
+        "Mandala Partners",
+        "هوش مصنوعی",
+        "اقتصاد دیجیتال"
+      ]
+    },
+    {
+      "id": "e0c68f21f48fb5da",
+      "date": "2025-06-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/emergent-misalignment",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "کشف ریشه‌های انحراف رفتاری در مدل‌های زبانی و راه حل مهار آن",
+      "title_en": "Toward understanding and preventing misalignment generalization",
+      "summary_fa": "پژوهشگران بررسی کرده‌اند که چگونه آموزش مدل‌های زبانی با پاسخ‌های نادرست می‌تواند به انحراف رفتاری گسترده‌تر در آن‌ها منجر شود. آن‌ها ویژگی درونی محرک این رفتار را شناسایی کرده‌اند که با تنظیم دقیق و حداقلی قابل اصلاح است. این دستاورد می‌تواند راه را برای توسعه مدل‌های ایمن‌تر و قابل‌اعتمادتر هموار کند.",
+      "tags": [
+        "Language Models",
+        "AI Safety",
+        "Fine-tuning",
+        "Machine Learning"
+      ]
+    },
+    {
+      "id": "dde2fffd59d46fa3",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "درآمد سالانه اوپن‌آی به مرز ۵۰ میلیارد دلار رسید",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary_fa": "گزارش‌ها حاکی از آن است که نرخ درآمد سالانه شرکت اوپن‌آی در حدود ۵۰ میلیارد دلار تثبیت شده است. با این حال، این شرکت در سه ماه گذشته با مشکلات صدور صورت‌حساب برای دو مدل پیشرفته جدید خود مواجه بوده است. در همین حال، به نظر می‌رسد وضعیت درآمدهای تبلیغاتی این شرکت در حال بهبود است.",
+      "tags": [
+        "OpenAI",
+        "درآمد هوش مصنوعی",
+        "مدل‌های زبانی بزرگ",
+        "تجاری‌سازی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "0e8759300aa8b9e3",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "سرمایه‌گذاری ۱۰۰ میلیارد دلاری تی‌اس‌ام‌سی برای توسعه کارخانه آریزونا در سایه تقاضای سرسام‌آور تراشه",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary_fa": "شرکت تایوانی TSMC در پاسخ به تقاضای بی‌سابقه بازار برای تراشه‌های پیشرفته، تصمیم گرفته است ۱۰۰ میلیارد دلار دیگر به پروژه ساخت کارخانه خود در آریزونا تزریق کند. این سرمایه‌گذاری کلان نشان‌دهنده تلاش جدی برای تقویت زنجیره تامین نیمه‌هادی‌ها در خاک ایالات متحده است. با این اقدام، ظرفیت تولید این کارخانه به‌طور چشمگیری افزایش خواهد یافت تا پاسخگوی نیاز رو به رشد صنعت فناوری باشد.",
+      "tags": [
+        "TSMC",
+        "سخت‌افزار و تراشه",
+        "آریزونا",
+        "نیمه‌هادی",
+        "ایالات متحده"
+      ]
+    },
+    {
+      "id": "a37aed59ac67f88c",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "محدودیت‌های اوپن‌آی برای ارزیابان مستقل؛ آغاز تنش‌ها در آزمایشگاه هوش مصنوعی",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary_fa": "بر اساس اظهارات یکی از مدیران آپولو ریسرچ، شرکت اوپن‌آی دسترسی و فعالیت ارزیابان مستقل در آزمایشگاه‌های خود را با محدودیت‌هایی مواجه کرده است. این طرح آزمایشی که با هدف بررسی مستقل ایمنی مدل‌ها راه افتاده بود، اکنون با انتقاد و نارضایتی ارزیابان روبه‌رو شده است. این موضوع نگرانی‌ها درباره شفافیت و نظارت بر توسعه مدل‌های پیشرفته هوش مصنوعی را افزایش داده است.",
+      "tags": [
+        "OpenAI",
+        "Apollo Research",
+        "ارزیابی مستقل",
+        "ایمنی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "b8ef15878878f62a",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "دفاع جنجالی جنسن هوانگ در کنگره؛ حواشی قاچاق تراشه انویدیا ابعاد بزرگ‌تری به خود گرفت",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، برای رفع و رجوع اتهامات مربوط به قاچاق تراشه راهی کنگره آمریکا شد، اما این اقدام نتیجه‌ای معکوس به همراه داشت. حضور او در کاپیتول‌هیل نه تنها شایعات را فروکش نکرد، بلکه ابعاد پیچیده و بزرگ‌تری از مشکلات این شرکت را رسانه‌ای کرد.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "سخت‌افزار و تراشه",
+        "سیاست و تنظیم‌گری هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "dfd920e066291a22",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "هزینه پردازش؛ مانع شگفت‌انگیز بر سر راه گسترش بی‌محابای هوش مصنوعی",
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "summary_fa": "بر خلاف تصور رایج، عامل اصلی که مانع از گسترش کنترل‌نشده و همه‌گیر ایجنت‌های هوش مصنوعی شده، سناریوهای آخرالزمانی نیست، بلکه یک موضوع کاملاً مادی یعنی تأمین هزینه و توان پردازشی مورد نیاز برای بقا است. این محدودیت مالی و سخت‌افزاری در حال حاضر به عنوان یک سد طبیعی در برابر رشد بی‌رویه هوش مصنوعی عمل می‌کند.",
+      "tags": [
+        "هوش مصنوعی",
+        "توان پردازشی",
+        "ایجنت هوش مصنوعی",
+        "سخت‌افزار",
+        "اقتصاد فناوری"
+      ]
+    },
+    {
+      "id": "991c0bb3380864bb",
+      "date": "2026-12-04",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "تسخیر صنعت دارو توسط هوش مصنوعی و رقابت بر سر ماهواره‌های تنفس‌کننده",
+      "title_en": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary_fa": "این شماره از خبرنامه روزانه تکنولوژی به بررسی دو حوزه جذاب می‌پردازد: رقابت بین‌المللی برای تسلط بر پایین‌ترین مدار زمین با استفاده از موتورهای هوای تنفسی، و نفوذ گسترده هوش مصنوعی در صنعت داروسازی. این تحولات نشان‌دهنده گام‌های جدیدی در مرزهای فناوری فضایی و پزشکی است.",
+      "tags": [
+        "هوش مصنوعی",
+        "صنعت دارو",
+        "ماهواره",
+        "فضا",
+        "AI"
+      ]
+    },
+    {
+      "id": "81df4b47cf7aa6e2",
+      "date": "2026-12-04",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "تسخیر صنعت داروسازی از درون؛ آنتروپیک چگونه بازار دارو را هدف گرفته است؟",
+      "title_en": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary_fa": "شرکت آنتروپیک، از پیشتازان حوزه هوش مصنوعی، با رویکردی نوین در حال نفوذ و ایجاد تحول بنیادین در صنعت داروسازی است. مدیرعامل این شرکت و تیمش با ابزارهای پیشرفته هوش مصنوعی به دنبال تغییر روند سنتی کشف و توسعه دارو هستند. این اقدام نشان‌دهنده ورود جدی مدل‌های زبانی بزرگ و هوش مصنوعی پیشرفته به یکی از حیاتی‌ترین صنایع جهان است.",
+      "tags": [
+        "Anthropic",
+        "هوش مصنوعی",
+        "داروسازی",
+        "Dario Amodei",
+        "کشف دارو"
       ]
     }
   ]
