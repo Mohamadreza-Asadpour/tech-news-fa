@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2029
+    "total_articles": 2040
   },
   "articles": [
     {
@@ -34396,6 +34396,191 @@
         "داروسازی",
         "Dario Amodei",
         "کشف دارو"
+      ]
+    },
+    {
+      "id": "819f28e69b8a52d5",
+      "date": "2026-12-05",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "امنیت سایبری",
+      "title_fa": "هشدار مشترک OpenAI و Anthropic درباره آسیب‌پذیری‌های رمزنگاری اینترنت",
+      "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary_fa": "شرکت‌های OpenAI و Anthropic در بیانیه‌ای مشترک از وجود ضعف در برخی سیستم‌های رمزنگاری آنلاین خبر دادند. آن‌ها بر لزوم گذار سریع‌تر به استانداردهای رمزنگاری پساکوانتومی موسسه ملی فناوری و استانداردها (NIST) تأکید کردند که در برابر این تهدیدها ایمن هستند.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "NIST",
+        "امنیت سایبری",
+        "رمزنگاری"
+      ]
+    },
+    {
+      "id": "9d20888656615720",
+      "date": "2026-12-04",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "دسترسی آسان‌تر و ارزان‌تر کارمندان دولت کالیفرنیا به هوش مصنوعی چت‌جی‌پی‌تی",
+      "title_en": "Expanding AI access for California’s public servants",
+      "summary_fa": "دولت کالیفرنیا شرایطی را فراهم کرده است تا نهادهای واجد شرایط دولتی و محلی بتوانند به نسخه‌ی سازمانی چت‌جی‌پی‌تی دسترسی پیدا کنند. بر اساس این طرح، هزینه‌ی ماهانه به ازای هر کاربر حذف شده و تخفیف ۵۰ درصدی برای میزان استفاده در نظر گرفته شده است. این اقدام با هدف توانمندسازی کارکنان بخش عمومی و بهره‌گیری از فناوری‌های نوین انجام می‌شود.",
+      "tags": [
+        "ChatGPT Enterprise",
+        "OpenAI",
+        "کالیفرنیا",
+        "هوش مصنوعی دولتی"
+      ]
+    },
+    {
+      "id": "0962d4aa67a98c13",
+      "date": "2025-06-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "آمادگی برای مقابله با خطرات احتمالی هوش مصنوعی در حوزه زیست‌شناسی",
+      "title_en": "Preparing for future AI risks in biology",
+      "summary_fa": "پیشرفت‌های هوش مصنوعی می‌تواند تحول عظیمی در پزشکی و زیست‌شناسی ایجاد کند، اما در عین حال نگرانی‌هایی را درباره امنیت زیستی به همراه دارد. به همین دلیل، متخصصان در حال ارزیابی پیشگیرانه قابلیت‌های این فناوری و پیاده‌سازی راهکارهای ایمنی برای جلوگیری از سوءاستفاده‌های احتمالی هستند.",
+      "tags": [
+        "هوش مصنوعی",
+        "امنیت زیستی",
+        "پزشکی",
+        "AI safety",
+        "biosecurity"
+      ]
+    },
+    {
+      "id": "0c778567339aa07e",
+      "date": "2025-06-16",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/introducing-openai-for-government",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "ورود رسمی اوپن‌آی‌اس به بخش دولتی ایالات متحده با ابتکار جدید OpenAI for Government",
+      "title_en": "Introducing OpenAI for Government",
+      "summary_fa": "شرکت اوپن‌آی‌اس ابتکار جدیدی به نام «OpenAI for Government» را برای ارائه پیشرفته‌ترین ابزارهای هوش مصنوعی به کارمندان بخش دولتی در ایالات متحده راه‌اندازی کرد. این برنامه با هدف حمایت از دولت آمریکا در به‌کارگیری فناوری‌های پیشرو و استفاده از هوش مصنوعی در راستای منافع عمومی طراحی شده است. این اقدام گامی مهم در جهت پذیرش سازمانی هوش مصنوعی در نهادهای دولتی محسوب می‌شود.",
+      "tags": [
+        "OpenAI",
+        "OpenAI for Government",
+        "هوش مصنوعی دولتی",
+        "ایالات متحده",
+        "پذیرش سازمانی"
+      ]
+    },
+    {
+      "id": "c0a6c0b2e87568d0",
+      "date": "2025-06-12",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/mattels-iconic-brands",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "همکاری متل و OpenAI؛ از باربی تا هات‌ویلز با چاشنی هوش مصنوعی",
+      "title_en": "Bringing the magic of AI to Mattel’s iconic brands",
+      "summary_fa": "شرکت اسباب‌بازی‌سازی متل برای ادغام هوش مصنوعی در برندهای محبوب خود مانند باربی و هات‌ویلز با OpenAI وارد شراکت شد. این همکاری با هدف بهبود روند خلاقیت، بهینه‌سازی جریان‌های کاری و خلق روش‌های نوین برای تعامل طرفداران با این محصولات صورت گرفته است. این اقدام نشان‌دهنده ورود فناوری‌های نوین به صنعت سرگرمی و اسباب‌بازی است.",
+      "tags": [
+        "OpenAI",
+        "Mattel",
+        "Barbie",
+        "Hot Wheels",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "03ab832ce1952ba7",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "category": "امنیت سایبری",
+      "title_fa": "واکنش اوپن‌آی‌اس و آنتروپیک به آسیب‌پذیری‌های رمزنگاری جدید: تهدید فوری وجود ندارد",
+      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary_fa": "شرکت‌های اوپن‌آی و آنتروپیک در بیانیه‌ای مشترک به پژوهش‌های اخیر درباره آسیب‌پذیری‌های رمزنگاری واکنش نشان دادند. این تحقیقات جدید که باعث نگرانی نهادهای امنیتی فدرال شده بود، از نظر این دو شرکت خطری فوری ایجاد نمی‌کند. با این حال، بررسی دقیق ابعاد این مسئله همچنان در دستور کار قرار دارد.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "رمزنگاری",
+        "امنیت سایبری",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "ad0bab3d154fde9c",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "یوتیوب پرداخت درآمد اشتراک به آهنگ‌های کاملاً هوش مصنوعی را متوقف می‌کند",
+      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary_fa": "یوتیوب اعلام کرده است که پرداخت‌های مربوط به درآمد اشتراک را برای آهنگ‌هایی که به طور کامل توسط هوش مصنوعی تولید شده‌اند، قطع می‌کند. با این حال، این پلتفرم فعلاً از حذف کامل یا غیرفعال کردن کامل درآمدزایی این نوع موسیقی‌ها خودداری کرده است. این اقدام بخشی از تلاش یوتیوب برای مدیریت محتواهای تولید شده با هوش مصنوعی و حمایت از هنرمندان انسانی است.",
+      "tags": [
+        "YouTube",
+        "هوش مصنوعی",
+        "موسیقی",
+        "کپی‌رایت"
+      ]
+    },
+    {
+      "id": "8925283b2a21f1ae",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "پاسخ‌های مبهم مدیرعامل انویدیا در جلسه محرمانه کنگره: یادم نمی‌آید و نمی‌دانم!",
+      "title_en": "Jensen Huang does not recall",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در جریان شهادت پشت درهای بسته در برابر کنگره ایالات متحده، بارها از پاسخ صریح به سؤالات طفره رفت. او طی این جلسه ۱۳۸ بار عبارت «یادم نمی‌آید» و ۱۲۲ بار عبارت «نمی‌دانم» را تکرار کرد. این رویکرد انویدیا در پاسخگویی به مقامات رسمی، توجه رسانه‌های حوزه تکنولوژی را به خود جلب کرده است.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "کنگره آمریکا",
+        "هوش مصنوعی",
+        "تنظیم‌گری"
+      ]
+    },
+    {
+      "id": "f87e4b7932376405",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "دلیل ممانعت انویدیا از فروش تراشه به مگاسپید چه بود؟",
+      "title_en": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary_fa": "مدیرعامل انویدیا به قانون‌گذاران اعلام کرد که این شرکت در ژوئن ۲۰۲۵ ارسال تراشه‌های هوش مصنوعی به اپراتور مرکز داده مالزیایی «مگاسپید» را متوقف کرد. این تصمیم پس از آن اتخاذ شد که مگاسپید از بازرسی تجهیزات خود، با وجود نگرانی‌ها درباره قاچاق تراشه به چین، سر باز زد.",
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Jensen Huang",
+        "تراشه هوش مصنوعی",
+        "چین"
+      ]
+    },
+    {
+      "id": "6f8cabe9a17b983b",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "جهش ارزش آیکیدو به ۴ میلیارد دلار؛ این استارتاپ به ارزشمندترین نام امنیت سایبری اروپا تبدیل شد",
+      "title_en": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary_fa": "استارتاپ امنیت سایبری آیکیدو موفق شد با رشد ۴۰۰ درصدی درآمد خود طی ۱۰ ماه گذشته به حدود ۱۰۰ میلیون دلار، ارزش خود را چهار برابر کرده و به رقم ۴ میلیارد دلار برساند. این دستاورد چشمگیر، آیکیدو را به ارزشمندترین استارتاپ حوزه امنیت سایبری در قاره اروپا تبدیل کرده است. این رشد سریع نشان‌دهنده افزایش تقاضا برای راهکارهای نوین امنیتی در بازار است.",
+      "tags": [
+        "Aikido",
+        "امنیت سایبری",
+        "استارتاپ",
+        "اروپا",
+        "سرمایه‌گذاری"
+      ]
+    },
+    {
+      "id": "1d07813138834644",
+      "date": "2026-12-04",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "رقابت فضایی برای تسخير مدار پايين زمين با موتورهای هوازی",
+      "title_en": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary_fa": "مسابقه‌ای بین‌المللی برای تسلط بر مدار بسیار پایین زمین شکل گرفته است که به زمین جوی سیاره نزدیک‌تر است. تیم‌های متعددی روی فناوری نوآورانه‌ای کار می‌کنند که به ماهواره‌ها اجازه می‌دهد با استفاده از پیشرانه‌های هوازی، از گازهای رقیق جو زمین به عنوان سوخت استفاده کرده و مدت بیشتری در این مدار باقی بمانند.",
+      "tags": [
+        "فضایی",
+        "ماهواره",
+        "موتور هوازی",
+        "مدار پایین زمین",
+        "فناوری فضایی"
       ]
     }
   ]
