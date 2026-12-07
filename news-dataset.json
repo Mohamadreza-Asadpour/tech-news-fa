@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2040
+    "total_articles": 2048
   },
   "articles": [
     {
@@ -34581,6 +34581,139 @@
         "موتور هوازی",
         "مدار پایین زمین",
         "فناوری فضایی"
+      ]
+    },
+    {
+      "id": "01654d4b5caeb532",
+      "date": "2025-06-09",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/scaling-coordinated-vulnerability-disclosure",
+      "category": "امنیت سایبری",
+      "title_fa": "استراتژی جدید OpenAI برای افشای مسئولانه آسیب‌پذیری‌ها در نرم‌افزارهای شخص ثالث",
+      "title_en": "Scaling security with responsible disclosure",
+      "summary_fa": "شرکت OpenAI از سیاست جدیدی با عنوان «افشای هماهنگ برون‌مرزی» رونمایی کرد تا نحوه گزارش‌دهی مسئولانه آسیب‌پذیری‌ها در نرم‌افزارهای شخص ثالث را نظام‌مند کند. این خط‌مشی بر اصول یکپارچگی، همکاری و امنیت پیشگیرانه در مقیاس وسیع تأکید دارد. با این اقدام، OpenAI تلاش می‌کند تا امنیت زنجیره تأمین نرم‌افزار را در اکوسیستم فناوری بهبود بخشد.",
+      "tags": [
+        "OpenAI",
+        "امنیت سایبری",
+        "افشای آسیب‌پذیری",
+        "امنیت نرم‌افزار"
+      ]
+    },
+    {
+      "id": "3a99acbf664254fa",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
+      "category": "امنیت سایبری",
+      "title_fa": "عملیات «عمو اسپم»: مسدودسازی حساب‌های چینی سازنده محتوای سیاسی در آمریکا توسط OpenAI",
+      "title_en": "Operation “Uncle Spam”: US polarization influence activity",
+      "summary_fa": "شرکت OpenAI مجموعه‌ای از حساب‌های کاربری با منشأ چین را مسدود کرد که از هوش مصنوعی برای تولید محتوای سیاسی ایالات متحده استفاده می‌کردند. این شبکه همچنین به دنبال تحقیق و رصد افراد، جنبش‌ها and جوامع آنلاین آمریکایی بود. این اقدام در راستای مقابله با فعالیت‌های نفوذ و اثرگذاری بر قطبی‌سازی سیاسی آمریکا صورت گرفته است.",
+      "tags": [
+        "OpenAI",
+        "محتوای سیاسی",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "چین"
+      ]
+    },
+    {
+      "id": "0b8561ecadcf7479",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
+      "category": "امنیت سایبری",
+      "title_fa": "مسدودسازی حساب‌های مرتبط با چین در اوپن‌آی‌سی؛ سوءاستفاده سایبری از هوش مصنوعی",
+      "title_en": "Vixen and Keyhole Panda: China-linked cyber operations",
+      "summary_fa": "شرکت اوپن‌آی‌سی حساب‌های کاربری مرتبط با گروه‌های هکری منتسب به چین را مسدود کرد. این گروه‌ها از ابزارهای هوش مصنوعی برای تحقیق درباره آسیب‌پذیری‌ها، اسکریپت‌نویسی، ترجمه و رفع مشکلات عملیاتی خود استفاده می‌کردند. این اقدام بخشی از تلاش‌های شرکت برای مقابله با سوءاستفاده‌های سایبری از فناوری‌های هوش مصنوعی است.",
+      "tags": [
+        "OpenAI",
+        "Vixen Panda",
+        "Keyhole Panda",
+        "امنیت سایبری",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "f336363ab7e2cf44",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "پایان راه استارتاپ Anything؛ تعطیلی اپلیکیشن هوش مصنوعی یک سال پس از ارزش‌گذاری ۱۰۰ میلیون دلاری",
+      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary_fa": "استارتاپ Anything، توسعه‌دهنده ابزارهای اپلیکیشن‌سازی با هوش مصنوعی، تنها یک سال پس از رسیدن به ارزش ۱۰۰ میلیون دلاری فعالیت خود را متوقف کرد. این شرکت اکنون به کاربران خود پیشنهاد می‌کند که برای پروژه‌های خود به پلتفرم رقیب، یعنی Replit، مهاجرت کنند.",
+      "tags": [
+        "Anything",
+        "Replit",
+        "هوش مصنوعی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "1280a6591c246337",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "کنایه برنامه «شنبه‌شب زنده» به حضور جنجالی جنسن هوانگ در سنای آمریکا",
+      "title_en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary_fa": "برنامه طنز تلویزیونی مشهور «شنبه‌شب زنده» (SNL) در نمایشی کمدی به حضور پر سر و صدای جنسن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنای ایالات متحده واکنش نشان داد. این طنز تلویزیونی به شکلی کنایه‌آمیز به تعاملات چهره‌های فناوری با سیاستمداران آمریکایی پرداخته است. این اتفاق نشان‌دهنده ورود نفوذ و چهره‌های صنعت هوش مصنوعی به فرهنگ عامه و طنز سیاسی است.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "SNL",
+        "هوش مصنوعی",
+        "سیاست"
+      ]
+    },
+    {
+      "id": "ab3860f6a0d5d819",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "دفاع دادستان کل آمریکا از انویدیا؛ اتهام ارتکاب جرم رد شد",
+      "title_en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary_fa": "دادستان کل ایالات متحده در برنامه‌های خبری روز یکشنبه ظاهر شد تا از انویدیا دفاع کند. او اعلام کرد که معتقد نیست این شرکت بزرگ تولیدکننده تراشه مرتکب هیچ‌گونه جرمی شده باشد. این اظهارات در حالی مطرح می‌شود که بررسی‌های نظارتی بر روی غول‌های فناوری ادامه دارد.",
+      "tags": [
+        "Nvidia",
+        "Todd Blanche",
+        "آمریکا",
+        "تنظیم‌گری"
+      ]
+    },
+    {
+      "id": "e6b718ed38596bed",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "مدیرعامل پنگرام: نباید وانمود کنیم ابزار تشخیص هوش مصنوعی ما بی‌خطاست",
+      "title_en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary_fa": "مکس اسپرو، مدیرعامل استارتاپ پنگرام، اذعان کرد که اشتباه است اگر ابزار تشخیص هوش مصنوعی این شرکت را کاملاً بی‌خطا و قطعی بدانیم. او بر لزوم واقع‌بینی درباره عملکرد این فناوری و محدودیت‌های آن تأکید کرد. این اظهارات در حالی مطرح می‌شود که چالش تشخیص محتوای تولید شده توسط هوش مصنوعی همچنان پابرجا ست.",
+      "tags": [
+        "Pangram",
+        "Max Spero",
+        "هوش مصنوعی",
+        "تشخیص هوش مصنوعی",
+        "AI Detector"
+      ]
+    },
+    {
+      "id": "c3e2f9fc7676d657",
+      "date": "2026-12-07",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "هشدار دانشمند ارشد OpenAI درباره خطر ورود به مسابقه تسلیحاتی هوش مصنوعی",
+      "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary_fa": "یاکوب پاچوکی، دانشمند ارشد OpenAI، در اظهاراتی تازه ابراز نگرانی کرد که توسعه‌ بدون کنترل و شتاب‌زده‌ی هوش مصنوعی می‌تواند بشر را وارد یک مسابقه تسلیحاتی خطرناک کند. او بر این باور است که صنعت فناوری باید پیش از رسیدن به نقاط بحرانی، حد توقفی مشخص برای این روند تعیین کند. نگرانی‌های او حول محور خطرات احتمالی سیستم‌های پیشرفته‌ی آینده دور می‌زند.",
+      "tags": [
+        "OpenAI",
+        "Jakub Pachocki",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "مسابقه تسلیحاتی AI"
       ]
     }
   ]
