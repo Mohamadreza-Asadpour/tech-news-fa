@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2048
+    "total_articles": 2061
   },
   "articles": [
     {
@@ -34714,6 +34714,220 @@
         "هوش مصنوعی",
         "امنیت هوش مصنوعی",
         "مسابقه تسلیحاتی AI"
+      ]
+    },
+    {
+      "id": "cbcb201cb2d9a4b7",
+      "date": "2025-06-05",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/response-to-nyt-data-demands",
+      "category": "حریم خصوصی",
+      "title_fa": "مقاومت اوپن‌آی‌سی در برابر دستور دادگاه نیویورک تایمز برای حفظ نامحدود داده‌های کاربران",
+      "title_en": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+      "summary_fa": "شرکت اوپن‌آی‌سی در حال مبارزه با دستور قضایی ناشی از شکایات نیویورک تایمز است که این شرکت را ملزم به نگهداری نامحدود داده‌های کاربران چت‌جی‌پی‌تی و API می‌کند. اوپن‌آی‌سی تأکید دارد که تمام تلاش خود را برای حفظ حریم خصوصی کاربران، رعایت الزامات قانونی و پایبندی به تعهدات حفاظت از داده‌ها به کار خواهد گرفت.",
+      "tags": [
+        "OpenAI",
+        "The New York Times",
+        "ChatGPT",
+        "حریم خصوصی داده‌ها",
+        "امنیت اطلاعات"
+      ]
+    },
+    {
+      "id": "7905ffba8fb14a24",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025",
+      "category": "امنیت سایبری",
+      "title_fa": "مسدودسازی حساب‌های مرتبط با عملیات نفوذ سایبری منتسب به ایران توسط OpenAI",
+      "title_en": "STORM-2035: Recidivist influence activity",
+      "summary_fa": "شرکت OpenAI حساب‌های کاربری مرتبط با شبکه سایبری «STORM-2035» را که احتمال می‌رود با ایران در ارتباط باشد، مسدود کرد. این گروه از ابزارهای هوش مصنوعی برای تولید محتوای نفوذ و اثرگذاری پیرامون مسائل سیاسی کشورهای ایالات متحده، بریتانیا، ایرلند و ونزوئلا استفاده می‌کرده است. این اقدام بخشی از تلاش‌های مستمر شرکت‌های فناوری برای مقابله با عملیات‌های نفوذ پوششی مبتنی بر هوش مصنوعی است.",
+      "tags": [
+        "OpenAI",
+        "STORM-2035",
+        "هوش مصنوعی",
+        "امنیت سایبری",
+        "عملیات نفوذ"
+      ]
+    },
+    {
+      "id": "8b71360e58637c94",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
+      "category": "امنیت سایبری",
+      "title_fa": "مسدودسازی حساب‌های مرتبط با چین در اوپن‌آی‌سی؛ مهار کارزار نفوذ هوش مصنوعی",
+      "title_en": "Operation “Sneer Review”: China-origin influence activity",
+      "summary_fa": "شرکت اوپن‌آی‌سی از مسدودسازی چندین حساب کاربری خبر داد که از ابزارهای هوش مصنوعی برای تولید پست‌های انتقادی علیه یک اینفلوئنسر تایوانی و مسائل مرتبط با ایالات متحده استفاده می‌کردند. این اقدام در راستای مبارزه با عملیات‌های نفوذ هماهنگ و سوءاستفاده از مدل‌های زبانی صورت گرفته است. این شبکه با نام عملیاتی «Sneer Review» شناخته می‌شد.",
+      "tags": [
+        "OpenAI",
+        "هوش مصنوعی",
+        "امنیت سایبری",
+        "عملیات نفوذ"
+      ]
+    },
+    {
+      "id": "e8926a6e9f91a807",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
+      "category": "امنیت سایبری",
+      "title_fa": "عملیات «شماره اشتباه»: مسدودسازی حساب‌های کامبوجی با کمک هوش مصنوعی",
+      "title_en": "Operation “Wrong Number”: AI-assisted task scam",
+      "summary_fa": "شرکت OpenAI مجموعه‌ای از حساب‌های کاربری مرتبط با کامبوج را مسدود کرد که با استفاده از ابزارهای هوش مصنوعی، کلاهبرداری‌های سازمان‌یافته‌ای را علیه شهروندان بریتانیا هدایت می‌کردند. این اقدام بخشی از تلاش‌های مستمر شرکت‌های فناوری برای مقابله با سوءاستفاده‌های سایبری مبتنی بر هوش مصنوعی است.",
+      "tags": [
+        "OpenAI",
+        "کلاهبرداری سایبری",
+        "امنیت هوش مصنوعی",
+        "کامبوج"
+      ]
+    },
+    {
+      "id": "d225005933e13ff5",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "استارتاپ Inco AI با کمک عامل‌های هوش مصنوعی، پردازش مدل‌ها را سریع‌تر و ارزان‌تر می‌کند",
+      "title_en": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary_fa": "استارتاپ نوپای Inco که به تازگی موفق به جذب ۴۵ میلیون دلار سرمایه شده، قصد دارد با استفاده از عامل‌های هوش مصنوعی، سرعت اجرای مدل‌های هوش مصنوعی را افزایش و هزینه‌های آن را کاهش دهد. با وجود هزینه‌های سنگین سخت‌افزاری و رایگان بودن نتایج تحقیقات این شرکت، آن‌ها روی دانش فنی مهندسی خود حساب کرده‌اند تا مزیت رقابتی‌شان را حفظ کنند.",
+      "tags": [
+        "Inco AI",
+        "هوش مصنوعی",
+        "عامل هوش مصنوعی",
+        "سخت‌افزار",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "9b4ea3bd6d90950a",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "توافق پنهان انویدیا با پکن؛ چگونه آزمایشگاه‌های هوش مصنوعی چین جهش کردند؟",
+      "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary_fa": "گزارش‌ها حاکی از آن است که شرکت دیپ‌سیک توانسته در سال ۲۰۲۴ با استفاده از فناوری‌های مرتبط با یک توافق محرمانه میان انویدیا و دولت چین، مدل زبانی بزرگ و پیشرفته خود را آموزش دهد. این توافق پنهان نقش مهمی در پیشرفت سریع و غافلگیرکننده آزمایشگاه‌های هوش مصنوعی چین داشته است. این افشاگری ابعاد تازه‌ای از چالش‌های نظارتی و رقابت فناوری میان ایالات متحده و چین را روشن می‌کند.",
+      "tags": [
+        "Nvidia",
+        "DeepSeek",
+        "چین",
+        "هوش مصنوعی",
+        "تراشه"
+      ]
+    },
+    {
+      "id": "9c635c989ec3f529",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "سونو با برچسب جدید خود تعریف موسیقی هوش مصنوعی را تغییر می‌دهد",
+      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary_fa": "استارتاپ سونو (Suno) با معرفی یک برچسب جدید قصد دارد تعریف آثار تولیدشده با هوش مصنوعی را بازنویسی کند. با این حال، این برچسب جدید به این معنا نیست که در فرآیند تولید اثر از هوش مصنوعی استفاده نشده یا استفاده از آن به حداقل رسیده است. این اقدام گامی تازه در جهت شفاف‌سازی و دسته‌بندی آثار موسیقایی خلق‌شده با فناوری‌های نوین محسوب می‌شود.",
+      "tags": [
+        "Suno",
+        "هوش مصنوعی",
+        "تولید موسیقی",
+        "صنعت موسیقی"
+      ]
+    },
+    {
+      "id": "01fef3f40621ebba",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "درخواست اوپن‌آی‌دی برای رد دعاوی تیراندازی مدرسه هم‌زمان با افشای مکالمات چت‌جی‌پی‌تی",
+      "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary_fa": "شرکت اوپن‌آی (OpenAI) درخواست رد پرونده‌های حقوقی مربوط به تیراندازی در مدرسه Tumbler Ridge را مطرح کرد و مسئولیت قانونی این حادثه را نپذیرید. این اقدام تنها چند روز پس از آن صورت گرفت که یک قاضی فدرال با درخواست این شرکت برای محرمانه نگه داشتن گزیده‌هایی از مکالمات چت‌جی‌پی‌تی مخالفت کرده بود.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "امنیت هوش مصنوعی",
+        "مسئولیت حقوقی",
+        "پرونده قضایی"
+      ]
+    },
+    {
+      "id": "f2ab25699fe3d61a",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "منتفی شدن ادغام تسلا و اسپیس‌ایکس بر سر اختلاف ارزش‌گذاری",
+      "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary_fa": "شرکت تسلا اعلام کرد که به دلیل اختلاف نظر بر سر ارزش‌گذاری، برنامه‌های مربوط به ادغام با اسپیس‌ایکس لغو شده است. همچنین، تسلا کمیته‌ی ویژه‌ای را که برای پیگیری این ادغام تشکیل شده بود، منحل کرد.",
+      "tags": [
+        "Tesla",
+        "SpaceX",
+        "تسلا",
+        "اسپیس‌ایکس"
+      ]
+    },
+    {
+      "id": "4b27d7573cfc89e0",
+      "date": "2026-12-08",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "بازگشت تکنولوژی‌های قدیمی به جریان اصلی و چالش ارتباطی هوش مصنوعی",
+      "title_en": "The Download: The retro tech revival and AI’s communication problem",
+      "summary_fa": "شماره‌ی امروز خبرنامه‌ی «د داونلود» به بررسی پدیده‌ی بازگشت ابزارها و تکنولوژی‌های رترو و نوستالژیک به زندگی روزمره می‌پردازد. این گرایش که تا پیش از این حرکتی حاشیه‌ای محسوب می‌شد، طی سال گذشته به یک روند فراگیر تبدیل شده است. همچنین در این شماره به چالش‌های ارتباطی هوش مصنوعی اشاره می‌شود.",
+      "tags": [
+        "Retro Tech",
+        "AI",
+        "نوستالژی",
+        "تکنولوژی قدیمی",
+        "The Download"
+      ]
+    },
+    {
+      "id": "fdeace86b7779831",
+      "date": "2026-12-08",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "چرا تکنولوژی‌های قدیمی و حس نوستالژی امسال ترند شدند؟",
+      "title_en": "Why nostalgia and retro tech went mainstream this year",
+      "summary_fa": "کاری لولر، یوتیوبر بیست و چند ساله‌ای است که با کار کردن روی کامپیوترهای قدیمی مثل Commodore Amiga A500 و دستگاه‌های کلاسیک دیگر، توانسته صد هزار دنبال‌کننده جذب کند. علاقه‌مندان به تکنولوژی در سال جاری توجه ویژه‌ای به ابزارهای رترو نشان داده‌اند که نشان‌دهنده جذابیت دوباره فناوری‌های قدیمی است.",
+      "tags": [
+        "Commodore Amiga A500",
+        "Game Boy",
+        "رترو تک",
+        "نوستالژی"
+      ]
+    },
+    {
+      "id": "7c6e87c8ffebf590",
+      "date": "2026-12-07",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "category": "امنیت سایبری",
+      "title_fa": "زنگ خطر هوش مصنوعی برای رمزنگاری؛ بحرانی که ارتباطات صنعت فناوری را به چالش کشید",
+      "title_en": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary_fa": "علم رمزنگاری که از اطلاعات حساس در پشت فرمول‌های پیچیده ریاضی محافظت می‌کند، معمولاً زمانی که به درستی کار می‌کند بهیچ وجه به چشم نمی‌آید. با این حال، رویدادهای هفته گذشته نشان داد که حوزه هوش مصنوعی و رمزنگاری با مشکلات جدی ارتباطی روبرو هستند. این چالش‌ها نشان می‌دهند که شکاف میان توسعه‌دهندگان هوش مصنوعی و متخصصان امنیت سایبری به راحتی از بین نخواهد رفت.",
+      "tags": [
+        "هوش مصنوعی",
+        "رمزنگاری",
+        "امنیت سایبری",
+        "The Algorithm"
+      ]
+    },
+    {
+      "id": "c9bec826510e85a9",
+      "date": "2026-12-07",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "دانشمند ارشد OpenAI خواستار تعیین نقاط توقف برای کند کردن روند پیشرفت هوش مصنوعی شد",
+      "title_en": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "summary_fa": "در جدیدترین شماره خبرنامه دیلی‌داون‌لود، نگرانی‌های ژاکوب پاچوکی، دانشمند ارشد OpenAI، درباره آینده هوش مصنوعی بررسی شده است. او معتقد است که توسعه‌دهندگان باید نقاط توقف مشخصی را ایجاد کنند تا سرعت رشد هوش مصنوعی کنترل شود. این موضع‌گیری نشان‌دهنده دغدغه‌های فزاینده رهبران صنعت درباره پیامدهای سرعت بالای پیشرفت فناوری است.",
+      "tags": [
+        "OpenAI",
+        "Jakub Pachocki",
+        "هوش مصنوعی",
+        "ایمنی هوش مصنوعی"
       ]
     }
   ]
