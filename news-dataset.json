@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-10",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2073
+    "total_articles": 2082
   },
   "articles": [
     {
@@ -35128,6 +35128,157 @@
         "مراکز داده",
         "پایداری",
         "Energy Systems"
+      ]
+    },
+    {
+      "id": "26704865ba4f1c54",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "category": "امنیت سایبری",
+      "title_fa": "اوپن‌آی‌ال به مناسبت روز حقوق بشر، راهنمای ایمنی هوش مصنوعی منتشر کرد",
+      "title_en": "Honoring human rights defenders",
+      "summary_fa": "به مناسبت روز حقوق بشر، شرکت اوپن‌آی‌ال منابع و ابزارهای آموزشی ویژه‌ای را برای مدافعان حقوق بشر که از هوش مصنوعی استفاده می‌کنند، ارائه داد. این راهنما به کاربران کمک می‌کند تا حساب‌های خود را ایمن کنند، داده‌هایشان را مدیریت کنند و گزارش‌های امنیتی خود را به راحتی ثبت نمایند.",
+      "tags": [
+        "OpenAI",
+        "حقوق بشر",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "حریم خصوصی"
+      ]
+    },
+    {
+      "id": "550e879ddd76b94f",
+      "date": "2026-12-09",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "همکاری اوپن‌ای‌آی و Moonshot برای پیشگیری از خشونت در چت‌جی‌پی‌تی",
+      "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary_fa": "شرکت‌های اوپن‌ای‌آی و Moonshot با هدف پیشگیری از آسیب‌های ناشی از خشونت، قابلیت‌های حفاظتی جدیدی را به چت‌جی‌پی‌تی اضافه کرده‌اند. این سیستم‌های جدید شامل هشدارهای درون‌برنامه‌ای و تعلیق موقت حساب‌های کاربری در مواقع خطر هستند. این اقدام گامی مهم در جهت افزایش ایمنی کاربران و مقابله با رفتارهای خشونت‌آمیز در بستر هوش مصنوعی محسوب می‌شود.",
+      "tags": [
+        "OpenAI",
+        "Moonshot",
+        "ChatGPT",
+        "ایمنی هوش مصنوعی",
+        "حفاظت از کاربر"
+      ]
+    },
+    {
+      "id": "cc87b25e86111816",
+      "date": "2026-12-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "پرپلکسیتی با اتکا به ابزارهای پیشرفته، موتور جستجوی هوش مصنوعی خود را توسعه می‌دهد",
+      "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary_fa": "شرکت پرپلکسیتی از ابزارهای پیشرفته‌ای مانند Codex و Daybreak برای توسعه و امنیت موتور جستجوی هوش مصنوعی خود استفاده می‌کند. در همین حال، کاربران این پلتفرم می‌توانند کارهای پیچیده خود را با کمک مدل‌های قدرتمند انجام دهند. این رویکرد نشان‌دهنده تلاش پرپلکسیتی برای بهبود هم‌زمان زیرساخت‌های مهندسی و تجربه کاربری است.",
+      "tags": [
+        "Perplexity",
+        "Codex",
+        "Daybreak",
+        "GPT-6",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "b8e631073d925bcb",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "دستیار هوش مصنوعی Instinct از طریق پیام‌رسان گوگل و فناوری RCS در دسترس کاربران قرار گرفت",
+      "title_en": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary_fa": "دستیار هوش مصنوعی Instinct با همکاری گوگل و پشتیبانی از فناوری RCS، راه خود را به گوگل مسیجز باز کرد. کاربران از این پس می‌توانند بدون نیاز به دانلود اپلیکیشن جدید، به‌طور مستقیم با این هوش مصنوعی تعامل داشته باشند. این اقدام با هدف گسترش دسترسی و تسهیل استفاده از قابلیت‌های هوش مصنوعی انجام شده است.",
+      "tags": [
+        "Instinct",
+        "Google Messages",
+        "RCS",
+        "هوش مصنوعی",
+        "پیام‌رسان گوگل"
+      ]
+    },
+    {
+      "id": "df4c6874f5362530",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "کارل پی: ناتینگ در گجت‌های هوش مصنوعی تنها یک رقیب باقی خواهد ماند",
+      "title_en": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary_fa": "کارل پی، مدیرعامل ناتینگ، اعتراف کرد که این شرکت هنوز در فرآیندهای داخلی خود به طور کامل با هوش مصنوعی عجین نشده است. او تأکید کرد که قصد دارد سرعت حرکت شرکت را در این حوزه افزایش دهد. با این حال، ناتینگ قصد دارد همچنان به عنوان یک رقیب جدی در بازار پوشیدنی‌های هوش مصنوعی باقی بماند.",
+      "tags": [
+        "Nothing",
+        "Carl Pei",
+        "هوش مصنوعی",
+        "گجت پوشیدنی"
+      ]
+    },
+    {
+      "id": "3452a9fe6f703a14",
+      "date": "2026-12-10",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "پیش‌بینی آخرالزمان هوش مصنوعی تا سال ۲۰۳۰ و بررسی روند فعلی آن",
+      "title_en": "The Download: An AI doomsday forecast and the end of gas stations",
+      "summary_fa": "خبرنامه روزانه «The Download» در شماره جدید خود به بررسی یک گزارش جنجالی درباره خطرات آخرالزمانی هوش مصنوعی پرداخته است. این گزارش پیش‌بینی می‌کند که پیامدهای بحرانی هوش مصنوعی ممکن است تا سال ۲۰۳۰ نمایان شود. کارشناسان در این مطلب به بررسی این موضوع پرداخته‌اند که آیا این پیش‌بینی‌ها طبق برنامه در حال تحقق هستند یا خیر.",
+      "tags": [
+        "AI Futures Project",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "پیش‌بینی تکنولوژی"
+      ]
+    },
+    {
+      "id": "4f368fedcb3954d9",
+      "date": "2026-12-10",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "سرنوشت پمپ‌بنزین‌ها در عصر خودروهای برقی؛ آینده جایگاه‌های سوخت چه می‌شود؟",
+      "title_en": "The EV transition is coming. What happens to gas stations?",
+      "summary_fa": "با گذار فزاینده جهانی به سمت خودروهای الکتریکی، این پرسش مطرح می‌شود که با از رده خارج شدن خودروهای بنزینی، چه بر سر تعداد زیاد پمپ‌بنزین‌های فعلی خواهد آمد. پژوهش‌های جدید نشان می‌دهند که با کاهش چشمگیر تقاضا، زیرساخت‌های سوخت‌رسانی شهری نیاز به دگرگونی و کاهش شدید ظرفیت خواهند داشت. این روند چالش‌ها و فرصت‌های تازه‌ای را برای کاربری اراضی شهری ایجاد خواهد کرد.",
+      "tags": [
+        "خودروی برقی",
+        "EV",
+        "انرژی",
+        "حمل و نقل پایدار",
+        "زیرساخت شهری"
+      ]
+    },
+    {
+      "id": "b098f669c844c1f5",
+      "date": "2026-12-09",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "بررسی صحت‌وسقم گزارش جنجالی؛ آیا هوش مصنوعی تا سال ۲۰۳۰ به فاجعه منجر می‌شود؟",
+      "title_en": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary_fa": "در آوریل ۲۰۲۵، گروه پژوهشی «پروژه آینده‌های هوش مصنوعی» گزارشی جنجالی به نام «هوش مصنوعی ۲۰۲۷» منتشر کرد که پیش‌بینی‌های دقیقی درباره روند توسعه فناوری ارائه می‌داد. نویسنده ارشد این گزارش، دنیل کوکوتاجلو، از پژوهشگران پیشین OpenAI است که پیش‌تر نیز تلاش کرده بود آینده این صنعت را ترسیم کند. اکنون کارشناسان در حال بررسی این موضوع هستند که آیا سناریوهای فاجعه‌بار پیش‌بینی‌شده در مسیر وقوع قرار دارند یا خیر.",
+      "tags": [
+        "AI Futures Project",
+        "OpenAI",
+        "دنیل کوکوتاجلو",
+        "امنیت هوش مصنوعی",
+        "آینده‌پژوهی"
+      ]
+    },
+    {
+      "id": "aba798d2b850f203",
+      "date": "2026-12-08",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "سازنده پوکمون گو از مدل هوش مصنوعی نقشه‌برداری سه‌بعدی رونمایی کرد",
+      "title_en": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary_fa": "شرکت Niantic Spatial مدل هوش مصنوعی جدیدی به نام «وگا» (Vega) را معرفی کرده است که می‌تواند با استفاده از عکس‌ها و داده‌های حسگر، نقشه‌های سه‌بعدی و دقیقی از دنیای واقعی را با سرعتی بی‌سابقه تولید کند. این فناوری که حاصل تجربه سازندگان بازی محبوب «پوکومون گو» است، به ماشین‌ها کمک می‌کند تا محیط پیرامون خود را بهتر درک کرده و در آن ناوبری کنند.",
+      "tags": [
+        "Niantic Spatial",
+        "Vega",
+        "Pokémon Go",
+        "هوش مصنوعی",
+        "نقشه‌برداری سه‌بعدی"
       ]
     }
   ]
