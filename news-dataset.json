@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-11",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2082
+    "total_articles": 2098
   },
   "articles": [
     {
@@ -35279,6 +35279,270 @@
         "Pokémon Go",
         "هوش مصنوعی",
         "نقشه‌برداری سه‌بعدی"
+      ]
+    },
+    {
+      "id": "e9e709dd7903baff",
+      "date": "2026-12-11",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "امنیت سایبری",
+      "title_fa": "موزیلا با کمک هوش مصنوعی ۱۴۶ باگ فایرفاکس را شناسایی کرد",
+      "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary_fa": "موزیلا اعلام کرد که با استفاده از ابزار هوش مصنوعی GPT-6 Cyber موفق شده طی حدود سه هفته، ۱۴۶ آسیب‌پذیری و باگ را در مرورگر فایرفاکس شناسایی کند. مهندسان این شرکت پیش از انتشار اصلاحیه برای کاربران، تمامی این موارد را بررسی و ارزیابی می‌کنند.",
+      "tags": [
+        "Mozilla",
+        "Firefox",
+        "GPT-6 Cyber",
+        "امنیت سایبری",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "6038bf24f14a4bd6",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "سرمایه‌گذاری ۱۰۰ میلیون دلاری OpenAI برای احیای پروژه‌های مسکن سانفرانسیسکو",
+      "title_en": "Investing in San Francisco",
+      "summary_fa": "شرکت OpenAI متعهد شده است تا با اعطای وام‌هایی به ارزش ۱۰۰ میلیون دلار به صندوق شتاب‌دهنده مسکن، به ساخت‌وساز پروژه‌های متوقف‌شده مسکن در سانفرانسیسکو کمک کند. این اقدام با هدف حمایت از توسعه شهری و رفع چالش‌های مسکن در این شهر انجام می‌گیرد.",
+      "tags": [
+        "OpenAI",
+        "Housing Accelerator Fund",
+        "San Francisco",
+        "سرمایه‌گذاری"
+      ]
+    },
+    {
+      "id": "869e6acd58c424da",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/policies/au-privacy-information",
+      "category": "حریم خصوصی",
+      "title_fa": "جزئیات جدید درباره حریم خصوصی و مدیریت داده‌های کاربران استرالیایی در OpenAI",
+      "title_en": "Additional privacy information for Australian users",
+      "summary_fa": "شرکت OpenAI اطلاعات تازه‌ای درباره نحوه استفاده از داده‌های شخصی کاربران استرالیایی برای مدیریت حساب‌های کاربری و شخصی‌سازی خدمات خود منتشر کرد. این اقدام شفاف‌سازی جدید به کاربران کمک می‌کند تا بهتر بدانند برنامه‌های کامپیوتری این شرکت چگونه اطلاعات آن‌ها را پردازش می‌کنند. هدف از این اطلاعیه، تطبیق بیشتر با قوانین حفظ حریم خصوصی و افزایش اعتماد کاربران این منطقه است.",
+      "tags": [
+        "OpenAI",
+        "حریم خصوصی",
+        "استرالیا",
+        "امنیت داده‌ها"
+      ]
+    },
+    {
+      "id": "f21ee4ef23ad2b69",
+      "date": "2026-12-10",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "رکوردشکنی هوش مصنوعی در بازسازی ساختارهای مولکولی با ابزار جدید OpenAI",
+      "title_en": "Reconstructing molecular structures with AI",
+      "summary_fa": "شرکت‌های OpenAI و Ligo Biosciences با توسعه بنچمارک جدید CryoAnalysisBench، توانایی مدل‌های هوش مصنوعی را در حل ۱۰۰ وظیفه میکروسکوپ الکترونی کرایو (cryo-EM) ارزیابی کردند. مدل GPT-6.2 Astra موفق شد در تحلیل برخی ساختارهای مولکولی ساده، نتایجی هم‌سطح با متخصصان انسانی ارائه دهد. این دستاورد گامی مهم در جهت کاربرد پیشرفته هوش مصنوعی در زیست‌شناسی ساختاری و پزشکی محسوب می‌شود.",
+      "tags": [
+        "OpenAI",
+        "Ligo Biosciences",
+        "CryoAnalysisBench",
+        "GPT-6.2 Astra",
+        "هوش مصنوعی در پزشکی"
+      ]
+    },
+    {
+      "id": "cb517d005a384349",
+      "date": "2026-12-09",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "کاربرد هوش مصنوعی در صنعت و مهندسی",
+      "title_fa": "همکاری مزدا و اوپن‌آی برای تحول در طراحی خودرو با هوش مصنوعی Astra",
+      "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary_fa": "شرکت مزدا و اوپن‌آی در حال بررسی قابلیت‌های عامل‌های هوش مصنوعی برای تحول در طراحی خودرو هستند. این همکاری از شبیه‌سازی‌ها برای آزمایش اجزای تصادف، بهبود آیرودینامیک و هدایت پژوهش‌های آینده بهره می‌برد.",
+      "tags": [
+        "Mazda",
+        "OpenAI",
+        "Astra",
+        "طراحی خودرو",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "e76431827bf285ba",
+      "date": "2026-12-09",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "تخمین میزان مصرف آب و برق توسط هوش مصنوعی؛ پاسخ ChatGPT چقدر انرژی می‌برد؟",
+      "title_en": "How much water and electricity does AI use?",
+      "summary_fa": "پژوهش‌های جدید میزان انرژی، آب مصرفی و کربن تولید شده برای پاسخگویی به درخواست‌های کاربران در مدل‌هایی نظیر ChatGPT و Codex را تخمین زده‌اند. این تحقیق به بررسی یافته‌ها، روش‌شناسی پژوهش و محدودیت‌های آن می‌پردازد. این در حالی است که نگرانی‌ها درباره اثرات زیست‌محیطی مراکز داده هوش مصنوعی رو به افزایش است.",
+      "tags": [
+        "ChatGPT",
+        "Codex",
+        "انرژی هوش مصنوعی",
+        "محیط زیست",
+        "مراکز داده"
+      ]
+    },
+    {
+      "id": "cae27a30d7f70750",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "جذب سرمایه ۳۲۰ میلیون دلاری استارتاپ کارمن برای خنک‌سازی مراکز داده با الهام از فناوری اسپیس‌ایکس",
+      "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary_fa": "استارتاپ کارمن (Karman) موفق شده است با جذب ۳۲۰ میلیون دلار سرمایه، پمپ حرارتی جدیدی را توسعه دهد که با الهام از فناوری‌های شرکت اسپیس‌ایکس ساخته شده است. این سیستم قدرتمند می‌تواند ۱۰ مگاوات حرارت را جابه‌جا کرده و جایگزین پنج چیلر معمولی شود، در حالی که ۱۰ درصد برق کمتری مصرف می‌کند.",
+      "tags": [
+        "SpaceX",
+        "Karman",
+        "مراکز داده",
+        "هوش مصنوعی",
+        "سخت‌افزار"
+      ]
+    },
+    {
+      "id": "2d350c2846b78bde",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "چالش‌های «ملی‌سازی نرم» هوش مصنوعی؛ از گذرگاه امنیتی تا سبک زندگی محققان سیلیکون‌ولی",
+      "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary_fa": "مقام‌های آمریکایی در حال بررسی طرح «ملی‌سازی نرم» هوش مصنوعی هستند، اما عواملی چون تابعیت خارجی، سابقه مصرف مواد مخدر و سبک زندگی غیرمتعارف می‌تواند دریافت مجوزهای امنیتی را برای بسیاری از برترین پژوهشگران این حوزه دشوار کند. این چالش‌ها ممکن است تلاش‌های دولت برای جذب و به‌کارگیری نخبگان کلیدی در پروژه‌های ملی هوش مصنوعی را با مانع جدی روبه‌رو سازد.",
+      "tags": [
+        "AI",
+        "Silicon Valley",
+        "National Security",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "4733519b2d2525cd",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "انتقاد شدید نمایندگان کنگره آمریکا از مدیرعامل انویدیا",
+      "title_en": "Jensen Huang had another bad day in Congress",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در جلسه اخیر کنگره آمریکا با انتقادات تند نمایندگان مواجه شد. برخی از قانون‌گذاران با اشاره به عملکردهای مشکوک، این وضعیت را فراتر از یک سهل‌انگاری ساده توصیف کردند. این چالش‌های سیاسی می‌توانند دردسرهای تازه‌ای برای غول تراشه‌سازی جهان ایجاد کنند.",
+      "tags": [
+        "Jensen Huang",
+        "NVIDIA",
+        "کنگره آمریکا",
+        "سخت‌افزار و تراشه"
+      ]
+    },
+    {
+      "id": "63f70c8cec8df998",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "عامل هوش مصنوعی اینستینکت پیش از حذف از واتس‌اپ، اپلیکیشن اختصاصی خود را عرضه کرد",
+      "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary_fa": "عامل هوش مصنوعی Instinct در آستانه حذف از پیام‌رسان واتس‌اپ، اقدام به راه‌اندازی اپلیکیشن مستقل خود کرده است. این روند تنها به این ابزار محدود نمی‌شود و استارتاپ‌های دیگری مانند Twin نیز با چالش‌های مشابهی در واتس‌اپ مواجه شده‌اند. این تحولات نشان‌دهنده تلاش استارتاپ‌های هوش مصنوعی برای استقلال از پلتفرم‌های بزرگ پیام‌رسان است.",
+      "tags": [
+        "Instinct",
+        "WhatsApp",
+        "Twin",
+        "هوش مصنوعی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "55e4423f901062cc",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "افت کامل ارزش سهام انویدیا؛ تمام دستاوردهای سفر جنسن هوانگ از دست رفت",
+      "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، در ۲۳ نوامبر با استقبالی بی‌نظیر روبه‌رو شد و جهشی را در ارزش سهام این شرکت رقم زد. با این حال، کمتر از سه هفته پس از آن رویداد، سهام انویدیا تقریباً تمام رشد ناشی از آن را از دست داد و به نقطه اول بازگشت.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "سهام انویدیا",
+        "بازار مالی"
+      ]
+    },
+    {
+      "id": "7c0c07d53168f8bf",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "نقشه راه جنسن هوانگ برای جلوگیری از قاچاق و انحراف تراشه‌های انویدیا",
+      "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary_fa": "جنسن هوانگ، مدیرعامل انویدیا، برای سومین بار در ماه جاری در کنگره ایالات متحده حضور یافت و شهادت داد. او در این جلسات برنامه‌های جدید شرکت برای جلوگیری از فروش غیرمجاز و انحراف مسیر تراشه‌های پیشرفته را تشریح کرد. این اقدامات در پی فشارهای فزاینده سیاسی و نظارتی بر سر کنترل صادرات فناوری‌های هوش مصنوعی صورت گرفته است.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "تراشه هوش مصنوعی",
+        "کنگره آمریکا"
+      ]
+    },
+    {
+      "id": "31c74951dd08fdcf",
+      "date": "2026-12-11",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "از قمار هوش مصنوعی در لقاح مصنوعی (IVF) تا طرح ضدقاچاق انویدیا",
+      "title_en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary_fa": "خبرنامه امروز فناوری به موضوعات جذابی از جمله ورود سریع هوش مصنوعی به حوزه پزشکی و فرآیند لقاح مصنوعی (IVF) می‌پردازد، هرچند که تاثیر واقعی و قطعی آن هنوز در هاله‌ای از ابهام است. فناوری‌های نوین با امید کمک به فرزندآوری وارد این عرصه شده‌اند. همچنین در این شماره به استراتژی‌های انویدیا برای مقابله با قاچاق تراشه‌ها اشاره شده است.",
+      "tags": [
+        "هوش مصنوعی",
+        "Nvidia",
+        "IVF",
+        "پزشکی",
+        "فناوری"
+      ]
+    },
+    {
+      "id": "007852f6bdfee0cb",
+      "date": "2026-12-11",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "چهار فناوری نوظهور که سال ۲۰۲۷ را شکل خواهند داد",
+      "title_en": "Four not-quite-breakthroughs that will shape 2027",
+      "summary_fa": "دبیرخانه خبری ما هر سال فهرست ده فناوری پیشگامانه را منتشر می‌کند تا مخاطبان را از پیشرفت‌های واقعی آگاه کند. اگرچه این مقاله فهرست اصلی سالانه نیست، اما نگاهی دارد به چهار نوآوری که تاثیر بسزایی بر آینده تکنولوژی در سال ۲۰۲۷ خواهند گذاشت. این روندها نشان‌دهنده جهت‌گیری‌های جدید صنعت فناوری در سال‌های پیش رو هستند.",
+      "tags": [
+        "Breakthrough Technologies",
+        "فناوری‌های نوظهور",
+        "آینده تکنولوژی",
+        "روندهای فناوری"
+      ]
+    },
+    {
+      "id": "2c1b12bc3e93bb9f",
+      "date": "2026-12-11",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "نفوذ هوش مصنوعی به درمان‌های IVF؛ آیا واقعاً کمکی به فرزندآوری می‌کند؟",
+      "title_en": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "summary_fa": "هوش مصنوعی با سرعت در حال ورود به حوزه‌های مختلف پزشکی از جمله غربالگری اسپرم، تحلیل تخمک و بهبود فرآیندهای مرتبط با روش‌های کمک‌باروری یا همان IVF است. با این حال، پزشکان و دانشمندان هنوز به طور قطع نمی‌دانند که آیا این ابزارهای خودکار واقعاً نرخ موفقیت بارداری را افزایش می‌دهند یا خیر. استفاده از فناوری‌های نوین در پزشکی نیازمند ارزیابی دقیق‌تر و اثربخشی بالینی است.",
+      "tags": [
+        "AI",
+        "IVF",
+        "هوش مصنوعی",
+        "پزشکی",
+        "باروری"
+      ]
+    },
+    {
+      "id": "7a285d144a8c9b6e",
+      "date": "2026-12-10",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "نگاهی به تحولات هوش مصنوعی و فناوری‌های اقلیمی؛ دستاوردها و چشم‌انداز ۲۰۲۷",
+      "title_en": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary_fa": "در آستانه پایان سال ۲۰۲۶، دبیر اجرایی و خبرنگاران ارشد «ام‌آی‌تی تکنولوژی ریویو» طی میزگردی به بررسی مهم‌ترین رخدادهای دنیای هوش مصنوعی و فناوری‌های اقلیمی پرداخته‌اند. این نشست به تحلیل روندهای موفق، تغییرات کلیدی و پیش‌بینی آینده این حوزه در سال ۲۰۲۷ اختصاص دارد.",
+      "tags": [
+        "MIT Technology Review",
+        "هوش مصنوعی",
+        "فناوری اقلیمی",
+        "روندهای ۲۰۲۷"
       ]
     }
   ]
