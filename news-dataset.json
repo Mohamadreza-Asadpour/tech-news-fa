@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2098
+    "total_articles": 2111
   },
   "articles": [
     {
@@ -35543,6 +35543,222 @@
         "هوش مصنوعی",
         "فناوری اقلیمی",
         "روندهای ۲۰۲۷"
+      ]
+    },
+    {
+      "id": "a0beaac744c1327e",
+      "date": "2026-12-11",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی GPT-6.3 Astra؛ مدل پرچمدار جدید برای انجام سنگین‌ترین کارها",
+      "title_en": "Introducing GPT‑6.3 Astra",
+      "summary_fa": "شرکت سازنده از مدل هوش مصنوعی جدید خود با نام GPT-6.3 Astra رونمایی کرد. این مدل به عنوان پرچمدار جدید برای حل پیچیده‌ترین و دشوارترین وظایف طراحی شده است. معرفی این مدل گام مهمی در جهت ارتقای توانمندی‌های پردازشی و حل مسئله در نسل جدید هوش مصنوعی محسوب می‌شود.",
+      "tags": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "مدل هوش مصنوعی",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "9d8294588bf0e28a",
+      "date": "2026-12-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/millennium-expands-openai-access",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "گسترش همکاری میلنیوم با اوپن‌آی‌اس برای دسترسی به مدل‌ها و متخصصان هوش مصنوعی",
+      "title_en": "Millennium expands access to OpenAI models and expertise",
+      "summary_fa": "شرکت سرمایه‌گذاری میلنیوم در قالب یک قرارداد چندساله، دسترسی خود را به مدل‌های پیشرفته‌ی ChatGPT و Codex گسترش می‌دهد. بر اساس این توافق، مهندسان اوپن‌آی (OpenAI) همچنان به همکاری نزدیک با تیم‌های مختلف این شرکت سرمایه‌گذاری ادامه خواهند داد.",
+      "tags": [
+        "OpenAI",
+        "Millennium",
+        "ChatGPT",
+        "Codex",
+        "هوش مصنوعی سازمانی"
+      ]
+    },
+    {
+      "id": "982b29288ceb8047",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-helgoland-bite",
+      "category": "امنیت سایبری",
+      "title_fa": "مسدودسازی حساب‌های مرتبط با روسیه توسط OpenAI؛ خنثی‌سازی عملیات نفوذ با محتوای هوش مصنوعی",
+      "title_en": "Operation “Helgoland Bite”: German-language influence activity",
+      "summary_fa": "شرکت OpenAI مجموعه‌ای از حساب‌های کاربری را که از روسیه هدایت می‌شدند، مسدود کرد. این حساب‌ها با استفاده از هوش مصنوعی اقدام به تولید محتوای سیاسی به زبان آلمانی پیرامون اوکراین، ناتو و مسائل داخلی می‌کردند. هدف این عملیات نفوذ که «هلگولاند بایت» نام‌گذاری شده، انتشار اطلاعات جهت‌دار در فضای مجازی بوده است.",
+      "tags": [
+        "OpenAI",
+        "عملیات نفوذ",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "روسیه"
+      ]
+    },
+    {
+      "id": "14a128ef38bf5856",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
+      "category": "امنیت سایبری",
+      "title_fa": "مسدودسازی حساب‌های مرتبط با کلاهبرداری شغلی توسط OpenAI",
+      "title_en": "Deceptive Employment Scheme: IT worker activity",
+      "summary_fa": "شرکت OpenAI حساب‌های کاربری مرتبط با کمپین‌های استخدام فریبکارانه را مسدود کرد. این افراد از هوش مصنوعی برای تولید محتوا در راستای درخواست‌های شغلی ریموت و احتمالاً تقلبی استفاده می‌کردند. این اقدام بخشی از تلاش‌های مستمر OpenAI برای مقابله با سوءاستفاده از ابزارهای هوش مصنوعی است.",
+      "tags": [
+        "OpenAI",
+        "هوش مصنوعی",
+        "کلاهبرداری شغلی",
+        "امنیت سایبری"
+      ]
+    },
+    {
+      "id": "880ce1f1931015c1",
+      "date": "2025-06-01",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-high-five",
+      "category": "امنیت سایبری",
+      "title_fa": "عملیات «های فایو»: مسدودسازی حساب‌های کاربری هوش مصنوعی درگیر در سیاست فیلیپین",
+      "title_en": "Operation “High Five”: Philippines political comments",
+      "summary_fa": "شرکت OpenAI در راستای مقابله با مداخلات دیجیتال، چندین حساب کاربری را که از ابزارهای هوش مصنوعی برای تولید و انتشار نظرات سیاسی درباره مقامات و مسائل فیلیپین در شبکه‌های اجتماعی استفاده می‌کردند، مسدود کرد. این اقدام با هدف جلوگیری از دستکاری افکار عمومی و سوءاستفاده از مدل‌های زبانی صورت گرفته است. شناسایی این شبکه نشان‌دهنده تلاش‌های مستمر شرکت‌های فناوری برای پاکسازی پلتفرم‌ها از محتواهای سیاسی خودکار و فریبکارانه است.",
+      "tags": [
+        "OpenAI",
+        "فیلیپین",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "اطلاعات نادرست"
+      ]
+    },
+    {
+      "id": "e9e9bdd19909c86f",
+      "date": "2025-05-29",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/wix",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "ساخت سریع وب‌سایت با ابزار هوش مصنوعی Wix",
+      "title_en": "Creating websites in minutes with AI Website Builder",
+      "summary_fa": "شرکت Wix با بهره‌گیری از فناوری هوش مصنوعی OpenAI ابزار جدیدی معرفی کرده است که به کاربران اجازه می‌دهد تنها با توصیف ایده خود در قالب یک مکالمه، در عرض چند دقیقه یک وب‌سایت کامل بسازند. این ابزار فرآیند طراحی وب را بسیار ساده‌تر کرده و نیاز به دانش فنی را از بین می‌برد.",
+      "tags": [
+        "Wix",
+        "OpenAI",
+        "AI Website Builder",
+        "هوش مصنوعی",
+        "طراحی وب"
+      ]
+    },
+    {
+      "id": "cc07113791c63917",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "پروژه جدید هم‌بنیان‌گذار Zoox؛ ربات تحویل کالای تغییرشکل‌دهنده بدون هزینه ارسال",
+      "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary_fa": "تیم کنتلی-کلای، هم‌بنیان‌گذار سابق Zoox، از استارتاپ جدید خود به نام Hyprlabs رونمایی کرد که روی توسعه ربات‌های تحویل کالای انعطاف‌پذیر و تغییرشکل‌دهنده تمرکز دارد. این شرکت اعلام کرده که مدل کسب‌وکار خود را بر حذف کامل هزینه‌های ارسال برای مشتریان بنا کرده است. این رویکرد نوآورانه می‌تواند آینده صنعت لجستیک و ارسال شهری را متحول کند.",
+      "tags": [
+        "Hyprlabs",
+        "Tim Kentley-Klay",
+        "Zoox",
+        "ربات تحویل کالا",
+        "هوش مصنوعی و لجستیک"
+      ]
+    },
+    {
+      "id": "258b5fbced178844",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "دیوار ۶۴ پایی اسپیس‌یکس دور مرکز داده؛ تلاشی برای خاموش کردن اعتراضات؟",
+      "title_en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary_fa": "مراکز داده کلوسوس متعلق به اسپیس‌یکس اخیراً به دلیل آلودگی صوتی هدف شکایت‌های حقوقی قرار گرفته‌اند. این شرکت اکنون در تلاش است با ساخت یک دیوار غول‌پیکر ۶۴ فوتی، سر و صدای این تأسیسات را مهار کند. باید دید آیا این اقدام قانونی و مهندسی می‌تواند نارضایتی‌ها و شکایت‌های مردمی را متوقف کند یا خیر.",
+      "tags": [
+        "SpaceX",
+        "Colossus",
+        "مرکز داده",
+        "آلودگی صوتی",
+        "ایلان ماسک"
+      ]
+    },
+    {
+      "id": "8163b3f10519225d",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "استعفای مهندس ارشد گوگل در اعتراض به سرعت سرسام‌آور توسعه هوش مصنوعی",
+      "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary_fa": "جف کلینگر، مهندس باسابقه گوگل پس از ۱۴ سال فعالیت در این شرکت، در اعتراض به تغییر موضع گوگل در قبال ساخت تسلیحات هوش مصنوعی و سرعت بی‌محابای توسعه این فناوری استعفا داد. او این روند را خطرناک توصیف کرده و از رویکرد کنونی شرکت انتقاد کرده است. این استعفا بار دیگر نگرانی‌ها درباره اخلاق در توسعه هوش مصنوعی را برجسته می‌کند.",
+      "tags": [
+        "Google",
+        "Jeff Klingner",
+        "هوش مصنوعی",
+        "اخلاق در فناوری"
+      ]
+    },
+    {
+      "id": "b4e87c7f7e28aee3",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "مرورگر کروم به قابلیت استفاده خودکار از مهارت‌های ذخیره‌شده جمنای مجهز شد",
+      "title_en": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary_fa": "اکنون کاربران گوگل کروم می‌توانند از هوش مصنوعی جمنای بخواهند تا مهارت‌های ذخیره‌شده را به طور خودکار اعمال کند. همچنین امکان چت با جمنای برای خلق مهارت‌های جدید و افزودن فایل‌های مرجع در کنار دستورالعمل‌ها فراهم شده است. این به‌روزرسانی تعامل با ابزارهای هوش مصنوعی را در محیط مرورگر ساده‌تر و کاربردی‌تر می‌کند.",
+      "tags": [
+        "Gemini",
+        "Google Chrome",
+        "هوش مصنوعی",
+        "ابزارهای هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "d484fb054af4e4f2",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "پلتفرم Muse با ابزارهای تجاری کلیدی از جمله ادوبی و هاب‌اسپات یکپارچه شد",
+      "title_en": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary_fa": "پلتفرم Muse که پیش از این با اپلیکیشن‌های تجاری محبوب مانند Shopify و Slack سازگار بود، اکنون اتصال خود را به سرویس‌های بزرگی چون Adobe، HubSpot، Zendesk و چند پلتفرم دیگر گسترش داده است. این توسعه‌ی جدید به کاربران اجازه می‌دهد تا جریان‌های کاری خود را میان ابزارهای بیشتری به صورت یکپارچه مدیریت کنند.",
+      "tags": [
+        "Muse",
+        "Adobe",
+        "HubSpot",
+        "Shopify",
+        "Slack"
+      ]
+    },
+    {
+      "id": "631b2c99e87605d5",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "اپلیکیشن ایمیل سان‌فلاور با قدرت هوش مصنوعی برای آرامش بیشتر صندوق ورودی معرفی شد",
+      "title_en": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary_fa": "استارتاپ Sunflower با جذب ۴.۲ میلیون دلار سرمایه اولیه، اپلیکیشن ایمیل جدیدی مبتنی بر هوش مصنوعی توسعه داده است. این ابزار به کاربران کمک می‌کند تا با شخصی‌سازی صندوق ورودی، کاهش به‌هم‌ریختگی‌ها و پاسخ به ایمیل‌ها با لحن شخصی خود، تجربه آرام‌تری داشته باشند.",
+      "tags": [
+        "Sunflower",
+        "هوش مصنوعی",
+        "مدیریت ایمیل",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "b6eb3b962eace9aa",
+      "date": "2026-12-11",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "چرا کارخانه‌های نرم‌افزاری کم‌نور، آینده‌ی توسعه‌ی فناوری هستند؟",
+      "title_en": "Why dim software factories are the way forward",
+      "summary_fa": "صنعت نرم‌افزار امروزه با رویکردی مشابه تولید خودروهای دهه‌ی ۱۹۸۰ جلو می‌رود که کیفیت را فدای سرعت و حجم تولید می‌کند. با الهام از تحولات کیفیت‌محور در صنعت خودروسازی، اکنون زمان آن رسیده که توسعه‌دهندگان رویکرد «رفع نقص در انتها» را کنار بگذارند. آینده‌ی مهندسی نرم‌افزار در گروی ایجاد محیط‌های هوشمند و بهینه‌سازی‌شده‌ای است که از ابتدا خطاها را به حداقل برسانند.",
+      "tags": [
+        "توسعه نرم‌افزار",
+        "مهندسی نرم‌افزار",
+        "کنترل کیفیت",
+        "Toyota",
+        "Lexus"
       ]
     }
   ]
