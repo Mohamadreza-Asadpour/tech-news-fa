@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2111
+    "total_articles": 2123
   },
   "articles": [
     {
@@ -35759,6 +35759,206 @@
         "کنترل کیفیت",
         "Toyota",
         "Lexus"
+      ]
+    },
+    {
+      "id": "98351ead9546d5bc",
+      "date": "2025-05-23",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "اپن‌آی‌جی مدل هوش مصنوعی Operator را به نسخه‌ای بر پایه o3 ارتقا داد",
+      "title_en": "Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator",
+      "summary_fa": "شرکت اپن‌آی‌جی اعلام کرد که مدل قدیمی‌تر مبتنی بر GPT-4o را در ابزار Operator با نسخه جدیدتری که بر پایه معماری هوش مصنوعی o3 توسعه یافته، جایگزین می‌کند. البته با این تغییر، نسخه API همچنان بر پایه مدل 4o باقی خواهد ماند. این به‌روزرسانی بخشی از کارت سیستم مدل‌های o3 و o4-mini به شمار می‌رود.",
+      "tags": [
+        "OpenAI",
+        "o3",
+        "GPT-4o",
+        "OpenAI Operator",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "c8ce04da54948718",
+      "date": "2025-05-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-deutschland",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "افتتاح دفتر جدید اوپن‌آی‌سی در آلمان؛ گامی تازه برای توسعه در اروپا",
+      "title_en": "OpenAI Deutschland",
+      "summary_fa": "شرکت اوپن‌آی‌سی از راه‌اندازی شعبه جدید خود در کشور آلمان خبر داد. این اقدام با هدف تقویت حضور در بازار اروپا، تعامل بهتر با نهادهای رگولاتوری و ارائه خدمات به مشتریان منطقه‌ای صورت گرفته است. آلمان به عنوان یکی از قطب‌های فناوری اروپا میزبان این دفتر خواهد بود.",
+      "tags": [
+        "OpenAI",
+        "آلمان",
+        "هوش مصنوعی",
+        "اروپا"
+      ]
+    },
+    {
+      "id": "4de88fe3ca16def5",
+      "date": "2025-05-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/coderabbit",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "تحول در بازبینی کد با مدل‌های جدید اوپن‌آی‌ال؛ تسریع توسعه نرم‌افزار با CodeRabbit",
+      "title_en": "Shipping code faster with o3, o4-mini, and GPT-4.1",
+      "summary_fa": "ابزار CodeRabbit با بهره‌گیری از مدل‌های پیشرفته اوپن‌آی‌ال مانند o3، o4-mini و GPT-4.1، فرآیند بازبینی کدهای برنامه‌نویسی را متحول کرده است. این تکنولوژی جدید دقت را افزایش داده، ادغام درخواست‌های پول (PR) را تسریع می‌کند و به توسعه‌دهندگان امکان می‌دهد کدهای خود را سریع‌تر، با باگ‌های کمتر و بازدهی بالاتر عرضه کنند.",
+      "tags": [
+        "OpenAI",
+        "CodeRabbit",
+        "o3",
+        "GPT-4.1",
+        "توسعه نرم‌افزار"
+      ]
+    },
+    {
+      "id": "6571595ba7eb4f9c",
+      "date": "2025-05-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-stargate-uae",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "معرفی استارگیت امارات؛ نخستین پایگاه بین‌المللی زیرساخت هوش مصنوعی OpenAI",
+      "title_en": "Introducing Stargate UAE",
+      "summary_fa": "شرکت OpenAI از راه‌اندازی «استارگیت امارات» به عنوان نخستین پروژه بین‌المللی پلتفرم زیرساختی هوش مصنوعی خود خبر داد. این اقدام گامی بزرگ در جهت توسعه زیرساخت‌های جهانی هوش مصنوعی و همکاری‌های بین‌المللی محسوب می‌شود. با این راه‌اندازی، دسترسی به فناوری‌های پیشرفته پردازشی در منطقه خاورمیانه گسترش می‌یابد.",
+      "tags": [
+        "OpenAI",
+        "Stargate UAE",
+        "هوش مصنوعی",
+        "زیرساخت هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "c40dd41a773bf7a9",
+      "date": "2025-05-21",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/new-tools-and-features-in-the-responses-api",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی ابزارها و قابلیت‌های جدید در Responses API",
+      "title_en": "New tools and features in the Responses API",
+      "summary_fa": "شرکت OpenAI از عرضه به‌روزرسانی‌ها و قابلیت‌های جدیدی برای Responses API خبر داد که توسعه‌دهندگان را در ساخت و بهینه‌سازی تعاملات هوش مصنوعی یاری می‌کند. این ابزار جدید دسترسی به مدل‌ها و مدیریت پاسخ‌دهی را ساده‌تر و دقیق‌تر می‌سازد. با این تغییرات، کارایی و انعطاف‌پذیری برنامه‌های مبتنی بر هوش مصنوعی به‌طور چشمگیری افزایش می‌یابد.",
+      "tags": [
+        "Responses API",
+        "OpenAI",
+        "هوش مصنوعی",
+        "توسعه‌دهندگان",
+        "API"
+      ]
+    },
+    {
+      "id": "a79f54de5c0e3db1",
+      "date": "2025-05-16",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/o3-o4-mini-codex-system-card-addendum",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی مدل Codex؛ ایجنت برنامه‌نویسی ابری جدید OpenAI با قدرت استدلال o3",
+      "title_en": "Addendum to o3 and o4-mini system card: Codex",
+      "summary_fa": "شرکت OpenAI الحاقیه جدیدی بر کارت‌های سیستمی مدل‌های o3 و o4-mini منتشر کرده که از ایجنت برنامه‌نویسی ابری جدیدی به نام Codex پرده برمی‌دارد. این ابزار که با نسخه بهینه‌سازی‌شده‌ای از مدل o3 کار می‌کند، با استفاده از یادگیری تقویتی روی وظایف دنیای واقعی آموزش دیده است. مدل codex-1 قادر است کدهایی با سبک انسانی تولید کند، دستورات را با دقت اجرا کند و تست‌ها را تا رسیدن به نتیجه مطلوب به طور خودکار تکرار نماید.",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "o3",
+        "codex-1",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "4d64bf9561c2cf8d",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "category": "امنیت سایبری",
+      "title_fa": "بازی‌های ویدیویی مثل تتریس؛ راهکاری عجیب برای مقابله با حملات سایبری هوش مصنوعی",
+      "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary_fa": "پژوهشگران ابزار غیرمتعارف و جدیدی را شناسایی کرده‌اند که می‌تواند در مقابله با تهدیدات رو به رشد حملات سایبری مبتنی بر هوش مصنوعی مؤثر باشد. این تحقیق نشان می‌دهد که چگونه سرگرمی‌های ساده‌ای مانند بازی تتریس نقش بازدارنده در برابر این خطرات ایفا می‌کنند. کشف این راهکار می‌تواند رویکردهای سنتی امنیت سایبری را متحول کند.",
+      "tags": [
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "Tetris",
+        "حملات سایبری"
+      ]
+    },
+    {
+      "id": "1092c7a737a34361",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "احتمال توقف همکاری گوگل با استارتاپ برچسب‌گذاری داده «مرکور»",
+      "title_en": "Google may have paused its work with data labeling startup Mercor",
+      "summary_fa": "گزارش‌ها حاکی از آن است که گوگل احتمالاً همکاری خود با استارتاپ برچسب‌گذاری داده «مرکور» را به حالت تعلیق درآورده است. این تصمیم ظاهراً ارتباطی با اجماع‌های مطرح‌شده پیرامون فعالیت‌های تجاری این استارتاپ در چین ندارد.",
+      "tags": [
+        "Google",
+        "Mercor",
+        "هوش مصنوعی",
+        "برچسب‌گذاری داده",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "2f46df91b6db5113",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "افسران ایمنی پیشین اوپن‌آی‌سی و انتروپیک دست به دامن قانون‌گذاران شدند",
+      "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary_fa": "تعدادی از کارشناسان ایمنی که پیش‌تر در شرکت‌های اوپن‌آی و انتروپیک فعالیت می‌کردند، اکنون خواستار تدوین قوانین جدیدی برای کُند کردن روند توسعه هوش مصنوعی پیشرفته شده‌اند. آن‌ها هشدار می‌دهند که فشارهای رقابتی شدید درون این آزمایشگاه‌ها، اولویت‌بندی ایمنی را به حاشیه رانده است. این گروه تلاش می‌کند با کمک قانون‌گذاران، خطرات ناشی از فناوری‌های پیش-لبه (frontier AI) را مهار کند.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "تنظیم‌گری هوش مصنوعی",
+        "ایمنی هوش مصنوعی",
+        "هوش مصنوعی پیشرفته"
+      ]
+    },
+    {
+      "id": "77edadc1211cf3ff",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "افت چشمگیر درآمدهای اوپن‌آای؛ نشانه‌های کند شدن رشد مالی شرکت",
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "summary_fa": "گزارش‌ها حاکی از آن است که شرکت اوپن‌آای در ماه نوامبر نتوانسته به اکثر اهداف درآمدی خود دست پیدا کند. این روند نزولی نشان‌دهنده احتمالی کاهش سرعت رشد مالی این غول هوش مصنوعی است. تحلیلگران این موضوع را نشانه‌ای از چالش‌های پیش‌روی استارتاپ‌های پیشتاز در کسب درآمد پایدار ارزیابی می‌کنند.",
+      "tags": [
+        "OpenAI",
+        "درآمد",
+        "هوش مصنوعی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "e988c2266d7e0bef",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "توقف ساخت مرکز داده انتروپیک توسط Nscale همزمان با سخت‌گیری‌های انویدیا",
+      "title_en": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary_fa": "شرکت Nscale اعلام کرد که ساخت یک مرکز داده جدید برای استارتاپ هوش مصنوعی انتروپیک را متوقف کرده است. به نظر می‌رسد این تصمیم تحت تأثیر رویکرد انقباضی و جدید انویدیا در بازار گرفته شده است. این توقف نشان‌دهنده چالش‌های جدید در تأمین زیرساخت‌های سخت‌افزاری برای توسعه مدل‌های پیشرفته هوش مصنوعی است.",
+      "tags": [
+        "Nscale",
+        "Anthropic",
+        "Nvidia",
+        "مرکز داده",
+        "زیرساخت هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "29a981084ba67e7b",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "جهش ارزش استارتاپ کانداکت به ۱.۳۵ میلیارد دلار با تمرکز بر نوسازی نرم‌افزارها",
+      "title_en": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary_fa": "استارتاپ کانداکت (Conduct) که توسط فارغ‌التحصیلان پالانتیر تأسیس شده، توانسته در کمتر از ۶ ماه ارزش خود را ۴.۵ برابر افزایش دهد. این شرکت با تمرکز بر ابزارهای مدرن‌سازی نرم‌افزارهای سازمانی که ابزارهای کدنویسی هوش مصنوعی معمولاً از آن‌ها غافل می‌شوند، توجه سرمایه‌گذاران را به خود جلب کرده است. این رشد چشمگیر نشان‌دهنده اقبال بازار به راه‌حل‌های پیشرفته هوش مصنوعی در حوزه مهندسی نرم‌افزار است.",
+      "tags": [
+        "Palantir",
+        "Conduct",
+        "هوش مصنوعی",
+        "توسعه نرم‌افزار",
+        "استارتاپ"
       ]
     }
   ]
