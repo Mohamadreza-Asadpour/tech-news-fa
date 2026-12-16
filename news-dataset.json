@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2138
+    "total_articles": 2149
   },
   "articles": [
     {
@@ -36209,6 +36209,192 @@
         "شبیه‌سازی صدا",
         "امنیت",
         "The Algorithm"
+      ]
+    },
+    {
+      "id": "bab42aca1526c7eb",
+      "date": "2026-12-16",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "دویچه تلکام با کمک هوش مصنوعی اوپن‌آی‌سی مکالمات تلفنی را همزمان ترجمه می‌کند",
+      "title_en": "How Deutsche Telekom turns conversation into connection",
+      "summary_fa": "شرکت دویچه تلکام با استفاده از مدل‌های پیشرفته اوپن‌آی و ابزار Codex، قابلیت ترجمه لحظه‌ای هوش مصنوعی را به تماس‌های تلفنی آورده است. این فناوری نوآورانه با هدف از بین بردن موانع زبانی و سرعت بخشیدن به چرخه نوآوری توسعه یافته است. این اقدام گامی مهم در جهت ارتباطات بدون مرز و ارتقای تجربه کاربری به شمار می‌رود.",
+      "tags": [
+        "Deutsche Telekom",
+        "OpenAI",
+        "Codex",
+        "هوش مصنوعی",
+        "ترجمه همزمان"
+      ]
+    },
+    {
+      "id": "4474ad40f1555cd4",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "امنیت سایبری",
+      "title_fa": "کشف آسیب‌پذیری خطرناک در NGINX با استفاده از هوش مصنوعی OpenAI",
+      "title_en": "Dynamic Weird Machine Programming",
+      "summary_fa": "شرکت OpenAI با به‌کارگیری مدل پیشرفته GPT-6 Cyber و برنامه‌نویسی ماشین عجیب پویا، توانست یک آسیب‌پذیری در پروتکل NGINX HTTP/2 را ارزیابی کند. این بررسی‌ها نشان داد که برخی از نقص‌های امنیتی ممکن است بسیار راحت‌تر از آنچه تصور می‌شد، قابل بهره‌برداری باشند. این دستاورد بار دیگر اهمیت و خطرات بالقوه هوش مصنوعی در تحلیل‌های امنیتی را برجسته می‌کند.",
+      "tags": [
+        "OpenAI",
+        "GPT-6 Cyber",
+        "NGINX",
+        "آسیب‌پذیری امنیتی",
+        "امنیت سایبری"
+      ]
+    },
+    {
+      "id": "3234257a61f6ade9",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/the-judgement-bubble",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "حباب قضاوت؛ چرا هوش مصنوعی فوق‌هوشمند هم جایگزین قضاوت انسانی نمی‌شود؟",
+      "title_en": "The judgement bubble",
+      "summary_fa": "در این مقاله، همنت آسیرواتهام و الیوت موکسی بررسی می‌کنند که چگونه هزینه‌ی دریافت مشاوره و تصمیم‌گیری، فضایی را برای قضاوت انسانی باقی می‌گذارد. حتی با ظهور هوش مصنوعی‌های فوق‌هوشمند، ارزش تفکر و تصمیم‌گیری انسانی همچنان به قوت خود باقی است. این تحلیل به بررسی مرزهای میان اتوماسیون هوشمند و خرد انسانی می‌پردازد.",
+      "tags": [
+        "Hemanth Asirvatham",
+        "Elliott Mokski",
+        "هوش مصنوعی",
+        "قضاوت انسانی",
+        "تصمیم‌گیری"
+      ]
+    },
+    {
+      "id": "b998739adf02806a",
+      "date": "2026-12-15",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "استفاده از هوش مصنوعی در Meesho برای بررسی خودکار درخواست‌های کدنویسی کم‌خطر",
+      "title_en": "How Meesho lets AI clear low-risk pull requests",
+      "summary_fa": "پلتفرم Meesho با بهره‌گیری از مدل GPT-6.1 Sol و کیت توسعه نرم‌افزار Codex، سیستم جدیدی برای بازبینی کد راه‌اندازی کرده است. این سیستم با شناسایی باگ‌های اثبات‌شده، کدهای کم‌خطر را به طور خودکار تأیید کرده و تغییرات پرخطر را برای بررسی دقیق‌تر به نیروی انسانی ارجاع می‌دهد.",
+      "tags": [
+        "Meesho",
+        "GPT-6.1 Sol",
+        "Codex SDK",
+        "هوش مصنوعی",
+        "بازبینی کد"
+      ]
+    },
+    {
+      "id": "bdbf3bef21229869",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "متا اپلیکیشن Muse را پس از حذف Instinct به بازار هند آورد",
+      "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary_fa": "شرکت متا تصمیم گرفته است اپلیکیشن Muse را روانه بازار هند کند. این اقدام پس از آن صورت می‌گیرد که اپلیکیشن Instinct از روی پلتفرم واتس‌اپ کنار گذاشته شد. اپلیکیشن جدید Muse در زمان عرضه در هند، تنها برای کاربران سیستم‌عامل iOS در دسترس خواهد بود.",
+      "tags": [
+        "Meta",
+        "Muse",
+        "Instinct",
+        "WhatsApp",
+        "iOS",
+        "India"
+      ]
+    },
+    {
+      "id": "244b9197c2f15eb2",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "category": "امنیت سایبری",
+      "title_fa": "تایید رسمی آلسیت؛ قطعی بزرگ فناوری ناشی از حملات سایبری مبتنی بر هوش مصنوعی بوده است",
+      "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary_fa": "شرکت بیمه غول‌پیکر آلسیت اعتراف کرد که قطعی گسترده فناوری اخیر این شرکت به دلیل حملات سایبری هدایت‌شده با هوش مصنوعی رخ داده است. با این حال، این شرکت اعلام کرده که همچنان در حال بررسی ابعاد این حادثه است اما انتظار نمی‌رود پیامد مالی قابل‌توجهی داشته باشد.",
+      "tags": [
+        "Allstate",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "حمله سایبری"
+      ]
+    },
+    {
+      "id": "7bb051d5bf714afb",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "گودفایر، ناظر ایمنی اوپن‌ای‌آی، با جذب سرمایه ۲۰۰ میلیون دلاری یونیکورن شد",
+      "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary_fa": "استارتاپ Goodfire که در سال ۲۰۲۴ تأسیس شده و وظیفه نظارت و ایمنی مدل‌های هوش مصنوعی اوپن‌ای‌آی را بر عهده دارد، توانست در دور جدید جذب سرمایه، ۲۰۰ میلیون دلار تامین کند. این سرمایه‌گذاری ارزش کلی شرکت را به ۲.۱ میلیارد دلار رساند. این استارتاپ به اوپن‌ای‌آی کمک می‌کند تا مدل‌های قدرتمند خود را بهتر درک کرده و کنترل نماید.",
+      "tags": [
+        "Goodfire",
+        "OpenAI",
+        "هوش مصنوعی",
+        "سرمایه‌گذاری",
+        "ایمنی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "43f118581d7a1387",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "انویدیا با معرفی نخستین مدل تصمیم‌گیری متن‌باز، رقیب جدی «جِو» شد",
+      "title_en": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary_fa": "شرکت انویدیا علی‌رغم حواشی اخیر پیرامون مدیرعامل خود، به توسعه محصولات جدید ادامه داده و از نخستین مدل تصمیم‌گیری متن‌باز خود رونمایی کرد. این اقدام نشان‌دهنده ورود جدی انویدیا به رقابت در حوزه مدل‌های تصمیم‌گیری است. این مدل جدید گامی مهم در جهت تقویت اکوسیستم هوش مصنوعی متن‌باز به شمار می‌رود.",
+      "tags": [
+        "Nvidia",
+        "Open Weight",
+        "Decision Model",
+        "هوش مصنوعی",
+        "مدل متن‌باز"
+      ]
+    },
+    {
+      "id": "98c6b87180fc26fc",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "عامل‌های هوش مصنوعی در گیرودار کارهای فرسایشی و بی‌حاصل",
+      "title_en": "AI agents are running into a busywork problem",
+      "summary_fa": "دسته‌های عوامل هوش مصنوعی دستاوردهای شگفت‌انگیزی داشته‌اند، اما سنجش میزان پیشرفت واقعی و کارآمدی آن‌ها همچنان دشوار است. این ابزارها در انجام کارهای روزمره و تکراری با چالش‌هایی روبه‌رو هستند که ارزیابی عملکردشان را سخت می‌کند.",
+      "tags": [
+        "AI agents",
+        "هوش مصنوعی",
+        "کارایی",
+        "اتوماسیون"
+      ]
+    },
+    {
+      "id": "466db88afb323358",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "امنیت سایبری",
+      "title_fa": "تبدیل امنیت داده‌ها به مزیت رقابتی در عصر هوش مصنوعی",
+      "title_en": "Making data security an advantage in the AI era",
+      "summary_fa": "هوش مصنوعی به شرکت‌ها وعده می‌دهد که ارزش تازه‌ای از داده‌های خود استخراج کنند، اما سازمان‌ها هم‌زمان با گسترش استفاده از هوش مصنوعی با چالشی اساسی روبه‌رو هستند. آن‌ها باید بدون افزایش خطر افشای اطلاعات حساس و در آستانه الزامات رمزنگاری پساکوانتومی، داده‌های بیشتری را قابل دسترس سازند.",
+      "tags": [
+        "AI",
+        "امنیت داده‌ها",
+        "رمزنگاری پساکوانتومی",
+        "امنیت سایبری",
+        "هوش مصنوعی سازمانی"
+      ]
+    },
+    {
+      "id": "8dac99fb3516b556",
+      "date": "2026-12-14",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "استارتاپ‌ها به پزشکان ساعتی ۵۰۰ دلار می‌دهند تا همزاد هوش مصنوعی خود را بسازند",
+      "title_en": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary_fa": "شرکت‌های داروسازی سالانه میلیاردها دلار برای تحقیقات بازار و درک الگوهای تجویزی پزشکان هزینه می‌کنند. اکنون موج جدیدی از استارتاپ‌ها با پرداخت دستمزد به پزشکان برای ساخت همزادهای هوش مصنوعی، به دنبال ارائه روشی ارزان‌تر و سریع‌تر برای انجام این مصاحبه‌ها هستند. این فناوری جایگزین مصاحبه‌های سنتی با پزشکان واقعی در تحقیقات بازار خواهد شد.",
+      "tags": [
+        "هوش مصنوعی",
+        "پزشکی",
+        "تحقیقات بازار",
+        "استارتاپ",
+        "AI clones"
       ]
     }
   ]
