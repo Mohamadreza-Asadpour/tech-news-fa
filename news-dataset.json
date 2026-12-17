@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2149
+    "total_articles": 2162
   },
   "articles": [
     {
@@ -36395,6 +36395,221 @@
         "تحقیقات بازار",
         "استارتاپ",
         "AI clones"
+      ]
+    },
+    {
+      "id": "e7d1442e165695bf",
+      "date": "2026-12-14",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "استارتاپ Ollive AI با ابزارهای جدید به دنبال کنترل و مدیریت خطاهای عوامل هوش مصنوعی است",
+      "title_en": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary_fa": "استارتاپ Ollive AI لایه بیمه‌ای جدیدی برای مسئولیت‌پذیری هوش مصنوعی توسعه داده است. این سیستم با استفاده از رابط برنامه‌نویسی Decisions API تخلفات احتمالی عوامل هوش مصنوعی را شناسایی می‌کند. همچنین از ابزار Codex برای آزمایش و اعمال اصلاحات لازم بهره می‌برد.",
+      "tags": [
+        "Ollive AI",
+        "Decisions API",
+        "Codex",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "b14c2b6f4293d599",
+      "date": "2026-12-14",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "داستان موفقیت MIXI در توسعه نرم‌افزار؛ از تست بازی‌های موبایل تا ساخت ربات با کمک Codex",
+      "title_en": "How teams across MIXI build software with Codex",
+      "summary_fa": "شرکت MIXI با استفاده از ابزار Codex توانسته است فرآیند تست بازی‌های موبایل و توسعه ابزارهای داخلی را در تیم‌های مختلف تسریع بخشد. کارایی این ابزار به قدری بالا بوده که یکی از کارمندان این شرکت بدون داشتن سابقه برنامه‌نویسی، توانست تنها در عرض یک هفته یک ربات را به حسگر متصل کند.",
+      "tags": [
+        "MIXI",
+        "Codex",
+        "هوش مصنوعی",
+        "توسعه نرم‌افزار"
+      ]
+    },
+    {
+      "id": "9c6dcac455d4dd97",
+      "date": "2026-12-14",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "از طراحی تا کدنویسی: چطور یک طراح با استفاده از Codex محصول نهایی را خلق کرد",
+      "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary_fa": "ایزابلا وانگ، طراح شرکت CodeRabbit، توانسته است با بهره‌گیری از ابزار هوش مصنوعی Codex، ایده‌های خلاقانه خود را مستقیماً و بدون نیاز به کدهای پیچیده سنتی به مرحله تولید و اجرا برساند. این فرآیند نشان‌دهنده قدرت ابزارهای هوش مصنوعی در پر کردن فاصله میان طراحی بصری و توسعه نرم‌افزار است.",
+      "tags": [
+        "CodeRabbit",
+        "Codex",
+        "هوش مصنوعی",
+        "توسعه نرم‌افزار",
+        "طراحی محصول"
+      ]
+    },
+    {
+      "id": "8de566fd077c6341",
+      "date": "2025-05-12",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/personalize-chatgpt-with-custom-instructions",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "شخصی‌سازی چت‌جی‌پی‌تی با دستورالعمل‌های سفارشی",
+      "title_en": "Personalize ChatGPT with custom instructions",
+      "summary_fa": "با استفاده از قابلیت دستورالعمل‌های سفارشی (Custom Instructions)، می‌توانید چت‌جی‌پی‌تی را دقیقاً مطابق با نیازها، ترجیحات و نوع کار خود شخصی‌سازی کنید. این ویژگی به هوش مصنوعی اجازه می‌دهد تا در پاسخ‌های آتی، سبک و اهداف شما را به طور خودکار لحاظ کند و نیازی به تکرار مداوم تنظیمات نباشد.",
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "شخصی‌سازی",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "1602d01abd2f81da",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "راز رشد سریع هیگزفیلد در بازار پررقابت ویدیوهای هوش مصنوعی چیست؟",
+      "title_en": "How Higgsfield built a fast-growing business around AI video",
+      "summary_fa": "استارتاپ هیگزفیلد (Higgsfield) توانسته با تمرکز بر تولید ویدیوهای مبتنی بر هوش مصنوعی، رشد سریع و چشمگیری را تجربه کند. یکی از بنیان‌گذاران این شرکت اخیراً دلایل این موفقیت زودهنگام و راهبردهای آن‌ها برای حفظ برتری در برابر رقبا را تشریح کرده است. این استارتاپ به دنبال ارائه ابزارهای سریع‌تر و کارآمدتر برای خلق محتوای ویدیویی است.",
+      "tags": [
+        "Higgsfield",
+        "هوش مصنوعی",
+        "تولید ویدیو",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "624cc6e8f0812054",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "متا با ابزار هوش مصنوعی Muse آماده تولید محتوای تعطیلات می‌شود",
+      "title_en": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary_fa": "متا به کاربران دستیار هوش مصنوعی Muse اجازه می‌دهد تا تصاویر و ویدیوهای ساخته‌شده با هوش مصنوعی را تولید کرده و به‌راحتی در شبکه‌های اجتماعی مختلف این شرکت به اشتراک بگذارند. با این قابلیت جدید، باید منتظر موجی از محتواهای تولید شده توسط هوش مصنوعی در ایام تعطیلات باشیم.",
+      "tags": [
+        "Meta",
+        "Muse",
+        "هوش مصنوعی",
+        "تولید تصویر",
+        "ویدیو"
+      ]
+    },
+    {
+      "id": "d475ccd61a368a39",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "category": "امنیت سایبری",
+      "title_fa": "گوگل از «تیتانیوم»؛ نخستین مدل تخصصی هوش مصنوعی برای امنیت سایبری رونمایی کرد",
+      "title_en": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary_fa": "شرکت گوگل از مدل هوش مصنوعی پیشرفته‌ای به نام «تیتانیوم» رونمایی کرده که به‌طور اختصاصی برای مسائل سایبری توسعه یافته است. بنا بر اعلام گوگل، این مدل قدرتمند تاکنون به محققان در کشف آسیب‌پذیری‌های روز صفر در سیستم‌های حیاتی کمک کرده است. این دستاورد نشان‌دهنده گامی مهم در استفاده از هوش مصنوعی برای شناسایی و رفع تهدیدات پیچیده امنیتی است.",
+      "tags": [
+        "Google",
+        "Titanium",
+        "هوش مصنوعی",
+        "امنیت سایبری",
+        "آسیب‌پذیری روز صفر"
+      ]
+    },
+    {
+      "id": "c958c4d0f87efd4c",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "دادستان‌های آمریکایی: برای مهار هوش مصنوعی پیشرفته نیازی به قوانین جدید نداریم",
+      "title_en": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary_fa": "چهار دادستان کل ایالتی در ایالات متحده تصمیم گرفته‌اند به جای انتظار برای تصویب قوانین جدید ایمنی، از قوانین سنتی مربوط به سهل‌انگاری و مزاحمت عمومی برای متوقف کردن توسعه خطرناک هوش مصنوعی پیشرفته استفاده کنند. این رویکرد جدید نشان‌دهنده استفاده از ابزارهای حقوقی موجود برای نظارت بر غول‌های فناوری است. دادستان‌ها معتقدند چارچوب‌های قانونی فعلی برای مقابله با خطرات احتمالی هوش مصنوعی کارآمد هستند.",
+      "tags": [
+        "هوش مصنوعی",
+        "Frontier AI",
+        "تنظیم‌گری",
+        "حقوق فناوری"
+      ]
+    },
+    {
+      "id": "9762098f81f115f5",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "روند جنجال اخیر جنسن هوانگ؛ از استعفا تا بازگشت به انویدیا",
+      "title_en": "The unfolding Jensen Huang scandal: a timeline",
+      "summary_fa": "این گزارش به بررسی زمانی و دقیق حواشی اخیر پیرامون جنسن هوانگ، هم بنیان‌گذار و مدیرعامل انویدیا، می‌پردازد. این جنجال از زمان استعفای ناگهانی او آغاز شده و تا بازگشت مجددش به سمت مدیریتی ادامه داشته است. رویدادهای کلیدی و تحولات این ماجرا در قالب یک جدول زمانی به‌روزرسانی شده‌اند.",
+      "tags": [
+        "Jensen Huang",
+        "Nvidia",
+        "مدیریت فناوری",
+        "اخبار فناوری"
+      ]
+    },
+    {
+      "id": "a37920c9222531ee",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "تسخیر اینترنت توسط ربات‌ها و معرفی هوش مصنوعی در محیط کار",
+      "title_en": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary_fa": "شماره جدید خبرنامه «د دازنلود» به بررسی وضعیت تکنولوژی می‌پردازد و تأیید می‌کند که ربات‌ها بخش بزرگی از اینترنت را تسخیر کرده‌اند. با وجود اینکه ترافیک اینترنت به شدت افزایش یافته، فضای آن برای کاربران واقعی خلوت‌تر و تنهاتر به نظر می‌رسد. همچنین در این شماره از خبرنامه، مفهوم جدید «هوش مصنوعی در محل کار» معرفی شده است.",
+      "tags": [
+        "Bots",
+        "AI @ Work",
+        "The Download",
+        "اینترنت",
+        "ربات‌ها"
+      ]
+    },
+    {
+      "id": "c2431685fe9b92cf",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "گزارش کلودفلر تأیید کرد: ربات‌ها برای نخستین بار بر اینترنت مسلط شدند",
+      "title_en": "Bots have taken over the internet. The data confirms it",
+      "summary_fa": "بر اساس جدیدترین گزارش سالانه شرکت بین‌المللی کلودفلر، حجم فعالیت‌های اینترنتی به شدت افزایش یافته، اما فضای وب بیش از همیشه خالی از انسان به نظر می‌رسد. آمارهای این گزارش تأیید می‌کنند که برای نخستین بار در تاریخ، تعداد ربات‌ها در اینترنت از کاربران انسانی پیشی گرفته است.",
+      "tags": [
+        "Cloudflare",
+        "اینترنت",
+        "ربات",
+        "امنیت سایبری",
+        "ترافیک وب"
+      ]
+    },
+    {
+      "id": "e5d3209b734851b5",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "چرخش شرکت‌ها از رایانش ابری به زیرساخت ترکیبی برای اجرای هوش مصنوعی",
+      "title_en": "Modernizing enterprise infrastructure for AI",
+      "summary_fa": "پس از سال‌ها تمرکز مطلق بر رایانش ابری، رهبران فناوری اطلاعات در حال بازنگری در استراتژی‌های خود هستند تا سیستم‌های حیاتی کسب‌وکار را به زیرساخت‌های داخلی نزدیک‌تر کنند. شرکت گارتنر اکنون رایانش ترکیبی را به عنوان برترین روند شکل‌دهنده صنعت فناوری معرفی کرده است. این تغییر رویکرد ناشی از نیازهای جدید و سنگین پردازشی برای مدرن‌سازی زیرساخت‌ها در عصر هوش مصنوعی است.",
+      "tags": [
+        "Gartner",
+        "Enterprise IT",
+        "Cloud Computing",
+        "Hybrid Computing",
+        "AI Infrastructure"
+      ]
+    },
+    {
+      "id": "f539c31fd319006b",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "معرفی بخش جدید «هوش مصنوعی در محیط کار»؛ پوشش ژورنالیستی تحولات فناوری",
+      "title_en": "Introducing AI @ Work",
+      "summary_fa": "این رسانه با بیش از ۱۲۵ سال سابقه در پوشش تغییرات جهان توسط فناوری، تمرکزژورنالیستی خود را معطوف به بررسی ابعاد مختلف هوش مصنوعی کرده است. در این پوشش ویژه، نحوه توسعه فناوری، سازندگان آن، مکانیسم عملکرد و تأثیرات گسترده‌اش بر جهان مورد واکاوی قرار می‌گیرد.",
+      "tags": [
+        "AI @ Work",
+        "هوش مصنوعی",
+        "روزنامه‌نگاری فناوری",
+        "تأثیر هوش مصنوعی"
       ]
     }
   ]
