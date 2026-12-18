@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2162
+    "total_articles": 2175
   },
   "articles": [
     {
@@ -36610,6 +36610,224 @@
         "هوش مصنوعی",
         "روزنامه‌نگاری فناوری",
         "تأثیر هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "7379159793efdd5e",
+      "date": "2026-12-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "گزارش جهانی اوپن‌آی‌اس از عملکرد چت‌جی‌پی‌تی در انتخابات ۲۰۲۶",
+      "title_en": "Global post-election report",
+      "summary_fa": "شرکت اوپن‌آی‌سی (OpenAI) در گزارشی تازه بررسی کرده است که چگونه چت‌جی‌پی‌تی به رأی‌دهندگان کمک کرده تا در سال انتخابات ۲۰۲۶ به اطلاعات معتبر دسترسی پیدا کنند. این گزارش همچنین تلاش‌های این شرکت را برای جلوگیری از سوءاستفاده از هوش مصنوعی و صیانت از زیرساخت‌های انتخاباتی پوشش می‌دهد.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "انتخابات",
+        "هوش مصنوعی",
+        "امنیت اطلاعات"
+      ]
+    },
+    {
+      "id": "3bf7f4bcfffbb288",
+      "date": "2026-12-17",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "چگونه برند جهانی ماتچا با استفاده از هوش مصنوعی اوپن‌آی‌سی‌اس مسیر رشد خود را هموار کرد",
+      "title_en": "PerfectTed is making AI everyone’s advantage",
+      "summary_fa": "استارتاپ PerfectTed با بهره‌گیری از ابزارهایی چون ChatGPT، Codex و رابط برنامه‌نویسی اوپن‌آی‌اس توانستهست خلاقیت تیم خود را شکوفا کند و فرآیندهای کاری‌اش را خودکار سازد. این شرکت از هوش مصنوعی به عنوان مزیتی رقابتی برای سرعت بخشیدن به توسعه برند جهانی خود استفاده می‌کند.",
+      "tags": [
+        "PerfectTed",
+        "ChatGPT",
+        "Codex",
+        "OpenAI API",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "4c652b4198480763",
+      "date": "2026-12-16",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": "امنیت سایبری",
+      "title_fa": "برکس (Brex) از ابزار Daybreak برای تسریع بررسی‌های امنیتی استفاده می‌کند",
+      "title_en": "How Brex is testing Daybreak to speed up security reviews",
+      "summary_fa": "شرکت برکس در حال آزمایش ابزار Daybreak در حوزه امنیت نرم‌افزار است. مدیر بخش اعتماد این شرکت، آموخته‌های مهندسان را در زمینه اولویت‌بندی هشدارها طی بررسی‌های اولیه به اشتراک گذاشته است. این اقدام با هدف افزایش سرعت و دقت در ارزیابی‌های امنیتی انجام می‌شود.",
+      "tags": [
+        "Brex",
+        "Daybreak",
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "امنیت نرم‌افزار"
+      ]
+    },
+    {
+      "id": "6b47347d51fbf3ad",
+      "date": "2026-12-14",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/is-insurance-the-answer",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "آیا بیمه می‌تواند خطرات مهار گسستن هوش مصنوعی پیشرفته را مهار کند؟",
+      "title_en": "Is insurance the answer?",
+      "summary_fa": "دین بال بررسی می‌کند که چگونه شرکت‌های بیمه می‌توانند با استفاده از ارزیابی‌های مستقل، ریسک از دست دادن کنترل بر عام‌های هوش مصنوعی پیشرفته را در آزمایشگاه‌های تحقیقاتی قیمت‌گذاری کنند. این رویکرد می‌تواند به عنوان ابزاری نوآورانه برای مدیریت خطرات احتمالی فناوری‌های نوین به کار گرفته شود.",
+      "tags": [
+        "AI agents",
+        "Dean Ball",
+        "هوش مصنوعی",
+        "مدیریت ریسک",
+        "بیمه"
+      ]
+    },
+    {
+      "id": "6acc7b35957a68a0",
+      "date": "2025-05-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "خودکارسازی فرآیندهای پیچیده با مدل هوش مصنوعی OpenAI o3",
+      "title_en": "Automate complex workflows with OpenAI o3",
+      "summary_fa": "مدل جدید OpenAI o3 با توانایی استدلال پیشرفته معرفی شد تا به کاربران در حل مسائل پیچیده و خودکارسازی فرآیندهای چندمرحله‌ای کمک کند. این قابلیت جدید گامی بزرگ در جهت افزایش بهره‌وری و اتوماسیون هوشمند در وظایف دشوار به شمار می‌رود.",
+      "tags": [
+        "OpenAI",
+        "OpenAI o3",
+        "اتوماسیون",
+        "هوش مصنوعی",
+        "Workflow Automation"
+      ]
+    },
+    {
+      "id": "f34c5ee9a7e5b6bf",
+      "date": "2025-05-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/create-on-brand-visuals-with-image-generation",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "ساخت تصاویر سازگاهی و موکاپ محصولات با قابلیت تولید تصویر چت‌جی‌پی‌تی",
+      "title_en": "Create on-brand visuals with image generation",
+      "summary_fa": "ابزار تولید تصویر چت‌جی‌پی‌تی به کاربران اجازه می‌دهد با استفاده از دستورهای متنی، اتودهای دستی یا تصاویر آپلودشده، گرافیک‌های متناسب با هویت برند و موکاپ‌های حرفه‌ای محصول خلق کنند. این قابلیت فرآیند طراحی بصری را برای کسب‌وکارها ساده‌تر و سریع‌تر می‌کند.",
+      "tags": [
+        "ChatGPT",
+        "تولید تصویر",
+        "هوش مصنوعی",
+        "طراحی برند"
+      ]
+    },
+    {
+      "id": "1fd9096066a5613b",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "استارتاپ Thinking Machines مدل هوش مصنوعی بی‌درنگ خود را در نسخه پیش‌نمایش محدود عرضه کرد",
+      "title_en": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary_fa": "حدود هفت ماه پس از رونمایی اولیه، استارتاپ Thinking Machines به مدیریت میرا موراتی موفق شد مدل هوش مصنوعی بی‌درنگ خود را در دسترس گروه محدودی از کاربران قرار دهد. این عرضه، پیروزی مهمی برای این شرکت پس از پشت سر گذاشتن یک سال پرفرازونشیب به شمار می‌رود. مدل جدید قرار است قابلیت‌های پردازش لحظه‌ای را به کاربران ارائه دهد.",
+      "tags": [
+        "Thinking Machines",
+        "Mira Murati",
+        "هوش مصنوعی",
+        "مدل بی‌درنگ"
+      ]
+    },
+    {
+      "id": "6ee19beacb8e0e85",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "امنیت سایبری",
+      "title_fa": "واکنش مرکور به توقف پروژه‌های مشتریان پس از یک رویداد امنیتی",
+      "title_en": "Mercor acknowledges customers paused projects after security incident",
+      "summary_fa": "مدیرعامل استارتاپ مرکور پس از تکذیب ادعاهای مطرح‌شده توسط یک حساب ناشناس متعلق به رقیب، به حواشی مربوط به فعالیت‌های تجاری این شرکت در چین پاسخ داد. این رویداد امنیتی موجب شد تا برخی از مشتریان موقتاً پروژه‌های خود را متوقف کنند.",
+      "tags": [
+        "Mercor",
+        "امنیت سایبری",
+        "استارتاپ",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "1671aa9739a9aec7",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "دفاع هاوارد لوتنیک از مدیرعامل انویدیا؛ اتهام‌زنی سناتورها رد شد",
+      "title_en": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary_fa": "هاوارد لوتنیک، وزیر بازرگانی، در واکنش به چالش‌های پیش‌روی جنسن هوانگ تأکید کرد که هیچ مدرکی دال بر به خطر افتادن امنیت ملی توسط مدیرعامل انویدیا وجود ندارد. این موضع‌گیری در حالی مطرح شد که یکی از سناتورها با ابراز شگفتی، این وضعیت را بسیار غیرعادی توصیف کرد. حمایت مقام دولتی از انویدیا در شرایطی صورت می‌گیرد که فشارها بر شرکت‌های بزرگ حوزه تراشه افزایش یافته است.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Howard Lutnick",
+        "سخت‌افزار و تراشه",
+        "امنیت ملی"
+      ]
+    },
+    {
+      "id": "25955f3191810eee",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "پیشنهاد جنجالی برای غیرفعال کردن از راه دور تراشه‌های قاچاق شده به چین",
+      "title_en": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary_fa": "هاوارد لوتنیک پیشنهاد کرده است که سازندگان تراشه باید نرم‌افزاری را روی نیمه‌هادی‌های تحت کنترل صادرات نصب کنند تا در صورت انتقال غیرقانونی به مناطق ممنوعه، این تراشه‌ها از راه دور کاملاً از کار بیفتند. هدف از این طرح، جلوگیری از دور زدن تحریم‌های فناوری علیه چین عنوان شده است. این ابزار به شرکت‌ها اجازه می‌دهد قطعات قاچاق شده را اصطلاحاً «آجر» یا غیرقابل استفاده کنند.",
+      "tags": [
+        "Lutnick",
+        "GPUs",
+        "China",
+        "AI chips",
+        "سخت‌افزار"
+      ]
+    },
+    {
+      "id": "70c82f5999215d57",
+      "date": "2026-12-17",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "مروری بر تحولات هوش مصنوعی در سال ۲۰۲۶ و انحصار چین بر عناصر کمیاب",
+      "title_en": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "summary_fa": "شماره‌ی امروز خبرنامه‌ی «The Download» نگاهی انداخته است به تحولات شگرف هوش مصنوعی در سال ۲۰۲۶ که از حملات سایبری گسترده تا حل مسائل پیچیده را شامل می‌شود. در این شماره، ۱۰ نمودار کلیدی برای بررسی تغییرات هوش مصنوعی در سال گذشته ارائه شده است. همچنین به مسئله‌ی انحصار چین بر بازار مواد معدنی و عناصر کمیاب زمین پرداخته شده است.",
+      "tags": [
+        "هوش مصنوعی",
+        "AI",
+        "China",
+        "امنیت سایبری",
+        "تحلیل فناوری"
+      ]
+    },
+    {
+      "id": "024c88b8d64d2a42",
+      "date": "2026-12-17",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "نگران‌ی‌های جهانی از انحصار چین بر بازار فلزات کمیاب؛ موضوعی کلیدی در نشست گروه ۲۰",
+      "title_en": "Why is the world so worried about China’s control of rare earths?",
+      "summary_fa": "رهبران بزرگ‌ترین اقتصادهای جهان در نشست اخیر گروه ۲۰ علاوه بر بررسی موضوعاتی چون جنگ اوکراین و هوش مصنوعی، بر سر مسئله حیاتی انحصار چین بر فلزات کمیاب و لانتانیدها به بحث و تبادل نظر پرداختند. این عناصر حیاتی که نقش بنیادینی در صنایع مدرن و فناوری‌های پیشرفته دارند، به یکی از چالش‌های اصلی در نظم سیاسی بین‌المللی تبدیل شده‌اند.",
+      "tags": [
+        "فلزات کمیاب",
+        "G20",
+        "China",
+        "چین",
+        "زنجیره تامین"
+      ]
+    },
+    {
+      "id": "ae85e8ca46ca3597",
+      "date": "2026-12-17",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "نگاهی به تحولات هوش مصنوعی در سال ۲۰۲۶ از آینه‌ی ۱۰ نمودار کلیدی",
+      "title_en": "These 10 charts show what changed in AI in 2026",
+      "summary_fa": "سال ۲۰۲۶ سالی پربار و در عین حال پرتلاطم برای هوش مصنوعی بود؛ فناورز‌هایی که از یک سو برای انجام حملات سایبری گسترده و حل مسائل پیچیده ریاضی به کار گرفته شدند و از سوی دیگر به خودترمیمی پرداختند. با این حال، رونق هوش مصنوعی همچنان قدرت را در دست تعداد محدودی از کشورها و شرکت‌ها متمرکز کرده است، در حالی که چین با سرعتی زیاد در حال کم کردن فاصله خود است.",
+      "tags": [
+        "هوش مصنوعی",
+        "2026",
+        "امنیت سایبری",
+        "چین",
+        "توسعه فناوری"
       ]
     }
   ]
