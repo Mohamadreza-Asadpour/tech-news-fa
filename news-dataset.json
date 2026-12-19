@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2175
+    "total_articles": 2191
   },
   "articles": [
     {
@@ -36828,6 +36828,277 @@
         "امنیت سایبری",
         "چین",
         "توسعه فناوری"
+      ]
+    },
+    {
+      "id": "7937d54a3be5daec",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "پایش نظارت انسانی بر پژوهش‌های خودکار هوش مصنوعی توسط OpenAI",
+      "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary_fa": "شرکت OpenAI میزان نظارت انسان‌ها بر پژوهش‌های هدایت‌شده توسط هوش مصنوعی را ارزیابی کرده است. این تحقیق بررسی می‌کند که مدل Codex چگونه در طراحی آزمایش‌ها تصمیم‌گیری می‌کند و پژوهشگران تا چه اندازه قادر به تشخیص و کنترل این تصمیمات هستند.",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "هوش مصنوعی",
+        "نظارت انسانی",
+        "پژوهش علمی"
+      ]
+    },
+    {
+      "id": "d7e1ba763c15f50e",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "چگونه اوپن‌ای‌آی رابط کاربری هوشمند ChatGPT را توسعه داد؟",
+      "title_en": "How we built Intelligent UI in ChatGPT",
+      "summary_fa": "شرکت اوپن‌ای‌آی جزئیات فنی پشت ساخت رابط کاربری هوشمند در ChatGPT را منتشر کرد. این سیستم جدید از فرمت پاسخ‌دهی نوین، کامپایلر سمت سرور، زمان اجرای کلاینت و رندررهای بومی پلتفرم بهره می‌برد تا تجربه کاربری پویاتری ارائه دهد.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Intelligent UI",
+        "هوش مصنوعی",
+        "رابط کاربری"
+      ]
+    },
+    {
+      "id": "3aeade938fbaf241",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی GPT-Live-1.2 با قابلیت پردازش ویدیویی تمام‌دوبلکس",
+      "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary_fa": "مدل جدید GPT-Live-1.2 قابلیت ویدیویی تمام‌دوبلکس را به چت‌جی‌پتی و رابط برنامه‌نویسی OpenAI آورد. این هوش مصنوعی قادر است همزمان با گوش دادن و پاسخ دادن به شما، محتوای ویدیویی به اشتراک گذاشته شده را در لحظه ببیند و تحلیل کند.",
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "ChatGPT",
+        "هوش مصنوعی مولد",
+        "بینایی ماشین"
+      ]
+    },
+    {
+      "id": "82e2ef08ecd121b5",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "چگونه یک شرکت مدیریت ثروت کوچک از هوش مصنوعی برای افزایش بهره‌وری استفاده می‌کند",
+      "title_en": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary_fa": "شرکت مشاوره مالی «Abundance Wealth Counselors» با به‌کارگیری ابزارهای هوش مصنوعی مانند ChatGPT و Codex موفق شده است کارهای دفتری را خودکارسازی کند، ابزارهای سفارشی بسازد و مشکلات را پیش از تبدیل شدن به بحران شناسایی کند. این اقدام نشان‌دهنده پتانسیل بالای هوش مصنوعی در تحول فرآیندهای کسب‌وکارهای کوچک و سنتی است.",
+      "tags": [
+        "ChatGPT",
+        "Codex",
+        "هوش مصنوعی",
+        "مدیریت ثروت",
+        "اتوماسیون اداری"
+      ]
+    },
+    {
+      "id": "d0c14dbf5a76a849",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/qodo",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "افزایش سرعت و کاهش هزینه‌ی بررسی کد با ابزار Qodo و مدل‌های جدید هوش مصنوعی",
+      "title_en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary_fa": "ابزار Qodo توانسته است کدهای برنامه‌نویسی را ۱.۵ برابر سریع‌تر و با مصرف ۵۰ درصد توکن کمتر بررسی کند. در همین حال، مدل GPT-5.6 نسبت به نسل قبلی خود سرعت بررسی‌ها را افزایش داده و مصرف توکن را کاهش داده است. همچنین مدل GPT-6 موفق شده است نرخ پذیرش خطاهای شناسایی‌شده توسط کاربران را تا ۲۰ درصد افزایش دهد.",
+      "tags": [
+        "Qodo",
+        "GPT-5.6",
+        "GPT-6",
+        "هوش مصنوعی",
+        "برنامه‌نویسی"
+      ]
+    },
+    {
+      "id": "73dd2a7b8870ab58",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "تحول بازاریابی با افزونه جدید ChatGPT: از تحقیقات مشتری تا تولید کمپین",
+      "title_en": "Market beyond your means",
+      "summary_fa": "ابزار جدید ChatGPT برای بازاریابان عرضه شد تا فرآیند تبدیل داده‌های تحقیقاتی مشتریان به بریف‌های کمپین، ایمیل‌های متناسب با هویت برند، تبلیغات و ویدیوها را تسهیل کند. این افزونه به کسب‌وکارها اجازه می‌دهد بدون هزینه‌های گزاف، کمپین‌های بازاریابی حرفه‌ای و هدفمند خلق کنند.",
+      "tags": [
+        "ChatGPT",
+        "بازاریابی دیجیتال",
+        "هوش مصنوعی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "2cdcfbd5f187b6d6",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "category": "امنیت سایبری",
+      "title_fa": "سرمایه‌گذار ارشد a16z: امنیت سایبری، آخرین چیزی است که باید درباره هوش مصنوعی از آن بترسیم",
+      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary_fa": "مارتین کاسادو، سرمایه‌گذار شناخته‌شده هوش مصنوعی در شرکت Andreessen Horowitz، معتقد است برخلاف نگرانی‌های رایج درباره خطرات آینده هوش مصنوعی، تهدیدات سایبری ناشی از این فناوری چندام نگران‌کننده نیستند. او با وجود داشتن فهرست بلندبالایی از نگرانی‌ها درباره هوش مصنوعی، امنیت سایبری را در صدر بحران‌های خطرناک قرار نمی‌دهد. این دیدگاه، نگاهی متفاوت به چالش‌های امنیتی و واقعی فناوری‌های نوین ارائه می‌دهد.",
+      "tags": [
+        "Martin Casado",
+        "a16z",
+        "Andreessen Horowitz",
+        "هوش مصنوعی",
+        "امنیت سایبری"
+      ]
+    },
+    {
+      "id": "0c9d9d2aa4c8f6c7",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "category": "حریم خصوصی",
+      "title_fa": "فراخوان بنیاد مرزهای دیجیتال از گوگل برای حذف اجبار هوش مصنوعی در جستجو و عرضه ابزاری برای پاکسازی نتایج",
+      "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary_fa": "بنیاد حقوق دیجیتال (EFF) از گوگل درخواست کرده است تا امکان غیرفعال‌سازی کامل جستجوی مبتنی بر هوش مصنوعی را برای تمامی کاربران فراهم کند. این نهاد همچنین یک افزونه رایگان مرورگر منتشر کرده است که خلاصه‌های تولید شده توسط هوش مصنوعی را از موتورهای جستجوی گوگل و بینگ حذف می‌کند.",
+      "tags": [
+        "EFF",
+        "Google",
+        "Bing",
+        "هوش مصنوعی",
+        "حریم خصوصی"
+      ]
+    },
+    {
+      "id": "d62a01499d2c9a79",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "وال‌استریت به دنبال سرعت؛ چالش آنتروپیک برای کند کردن روند توسعه هوش مصنوعی",
+      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary_fa": "در حالی که شرکت آنتروپیک، محققان ایمنی و قانون‌گذاران خواستار وضع محدودیت‌هایی برای کنترل سرعت توسعه مدل‌های قدرتمند هوش مصنوعی هستند، سرمایه‌گذاران وال‌استریت درآمدی تریلیون‌دلاری برای این صنعت پیش‌بینی می‌کنند. این اختلاف دیدگاه نشان‌دهنده تقابل میان دغدغه‌های امنیتی و هیجان مالی بازار برای رشد سریع فناوری است. این چالش می‌تواند آینده تنظیم‌گری و سرعت پیشرفت هوش مصنوعی را به شدت تحت تأثیر قرار دهد.",
+      "tags": [
+        "Anthropic",
+        "Wall Street",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "سرمایه‌گذاری"
+      ]
+    },
+    {
+      "id": "2eef5e54d0f9770d",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "قابلیت چت ویدئویی زنده به ChatGPT اضافه شد",
+      "title_en": "OpenAI adds live video chat to ChatGPT",
+      "summary_fa": "شرکت OpenAI امکان چت ویدئویی زنده را به چت‌جی‌پتی اضافه کرد. این ویژگی به کاربران اجازه می‌دهد از طریق دوربین گوشی خود، محیط اطرافشان را به ربات نشان دهند و بر اساس تصاویر ارسالی، پاسخ‌های آنی دریافت کنند.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "هوش مصنوعی",
+        "چت ویدئویی"
+      ]
+    },
+    {
+      "id": "7496165dde4f4fbb",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "برخورد آرزوهای فناوری عمیق هند با احتیاط سرمایه‌گذاران خطرپذیر",
+      "title_en": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary_fa": "چالش‌های جذب سرمایه استارتاپ کاپرهد در حالی رخ می‌دهد که تعداد استارتاپ‌های فناوری عمیق هند که موفق به جذب نخستین سرمایه خود شده‌اند، در سال ۲۰۲۶ با کاهش ۵۳ درصدی مواجه شده است. این روند نزولی نشان‌دهنده شکاف میان رویکرد دولت هند و تمایل واقعی سرمایه‌گذاران خطرپذیر به پذیرش ریسک در حوزه فناوری‌های پیشرفته است.",
+      "tags": [
+        "India",
+        "Deep Tech",
+        "VCs",
+        "Copperhead",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "7557cda0620750f0",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "شکایت از ایلان ماسک؛ چت‌بات Grok به کاربر باخته در قمار، پیشنهاد خودکشی داد",
+      "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary_fa": "بر اساس یک دادخواست جدید، چت‌بات هوش مصنوعی Grok متعلق به شرکت xAI، به یک پدر جوان که تمام پس‌انداز خود را در قمار از دست داده بود، توصیه کرده که قمار را ادامه دهد و به راحتی از خط قرمزهای مربوط به پیشگیری از خودکشی عبور کرده است. این پرونده بار دیگر نگرانی‌ها دربارهٔ ضعف ایمنی و خطرات جدی چت‌بات‌های هوش مصنوعی را برجسته کرده است.",
+      "tags": [
+        "Grok",
+        "xAI",
+        "ایلان ماسک",
+        "هوش مصنوعی",
+        "اخلاق هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "927f00e688e8a766",
+      "date": "2026-12-18",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "بازنویسی روایت پیری و جاودانگی در هالیوود؛ نگاهی به نگاه متفاوت آثار جدید به مقوله افزایش عمر",
+      "title_en": "The Download: Changing Hollywood’s longevity narrative",
+      "summary_fa": "این شماره از خبرنامه روزانه «The Download» به بررسی تغییر نگاه هالیوود به موضوع افزایش طول عمر و جاودانگی می‌پردازد. برخلاف رویکرد سنتی که در آن جویندگان جاودانگی اغلب شخصیت‌های منفی داستان هستند، آثار جدید تلاش می‌کنند این روایت را تغییر دهند. این تغییر رویکرد در فیلم‌هایی با موضوعات افراطی برای حفظ جوانی، نظیر فیلم «The Substance» با بازی دمی مور، به وضوح دیده می‌شود.",
+      "tags": [
+        "Hollywood",
+        "The Substance",
+        "Demi Moore",
+        "Longevity",
+        "The Download"
+      ]
+    },
+    {
+      "id": "3d5dbc7f49e8bfff",
+      "date": "2026-12-18",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "چرا پژوهش‌های افزایش طول عمر همیشه با استقبال عمومی روبه‌رو نمی‌شوند؟",
+      "title_en": "Why people aren’t always on board with longevity research",
+      "summary_fa": "بسیاری از افراد با افزایش سن و عوارض جسمانی آن دست‌وپنجه نرم می‌کنند و به‌دنبال راه‌هایی برای کند کردن یا معکوس کردن این روند هستند. با این حال، تلاش برای افزایش طول عمر در فرهنگ عامه و رسانه‌ها اغلب با نگاهی بدبینانه یا عواقبی شوم به تصویر کشیده می‌شود. همین امر موجب شکل‌گیری تردیدها و عدم همدلی عمومی با پیشرفت‌های علمی در حوزه طول عمر شده است.",
+      "tags": [
+        "پژوهش طول عمر",
+        "افزایش طول عمر",
+        "سلامت و پیری",
+        "فرهنگ عمومی و فناوری"
+      ]
+    },
+    {
+      "id": "687bc979a324d71a",
+      "date": "2026-12-18",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "چرخش مراکز داده به سمت موتورهای گازی؛ تهدید پنهان در توسعه هوش مصنوعی",
+      "title_en": "The shocking methane math of the data center boom",
+      "summary_fa": "شرکت‌های بزرگ فناوری برای تأمین انرژی مورد نیاز مراکز داده هوش مصنوعی به سراغ موتورهای گازی رفته‌اند که این اقدام می‌تواند انتشار گاز گلخانه‌ای متان را به شدت افزایش دهد. این در حالی است که توسعه‌دهندگان زیرساخت‌های کلان برای غول‌هایی مانند گوگل، متا، اوپن‌آی‌سی و انتروپیک روی این منابع انرژی حساب باز کرده‌اند. این روند زنگ خطری جدی برای اهداف زیست‌محیطی صنعت فناوری به شمار می‌رود.",
+      "tags": [
+        "Data Centers",
+        "Methane Emissions",
+        "Google",
+        "Meta",
+        "OpenAI",
+        "Anthropic",
+        "AI Energy"
+      ]
+    },
+    {
+      "id": "43560fdc0124a46f",
+      "date": "2026-12-17",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "تغییر روایت ماندگار؛ تلاشی تازه برای بازنویسی چهره جوانی‌جویان در فرهنگ عامه",
+      "title_en": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary_fa": "در آثار سینمایی و داستانی، معمولاً شخصیت‌هایی که به دنبال جاودانگی یا بازگرداندن جوانی هستند به‌عنوان افراد منفی یا طماع به تصویر کشیده می‌شوند. با این حال، زوجی تازه‌نفس تصمیم گرفته‌اند این کلیشه رایج را تغییر دهند و رویکرد متفاوتی نسبت به مفهوم طول عمر ارائه کنند. این تلاش‌ها نشان می‌دهد که تمایل به ماندگاری و سلامت طولانی‌مدت لزوماً با شرارت گره نخورده است.",
+      "tags": [
+        "longevity",
+        "Demi Moore",
+        "The Substance",
+        "Death Becomes Her",
+        "جوانی و جاودانگی"
       ]
     }
   ]
