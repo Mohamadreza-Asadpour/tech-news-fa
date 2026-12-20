@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2191
+    "total_articles": 2203
   },
   "articles": [
     {
@@ -37099,6 +37099,203 @@
         "The Substance",
         "Death Becomes Her",
         "جوانی و جاودانگی"
+      ]
+    },
+    {
+      "id": "d89c0cd582d77935",
+      "date": "2026-12-18",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "رکوردشکنی تراشه‌های Etched در سرعت پردازش مدل‌های هوش مصنوعی",
+      "title_en": "From better models to faster inference with Etched",
+      "summary_fa": "استارتاپ سخت‌افزاری Etched توانست در مدت زمان کوتاه ۲۸ ساعت، هسته پردازشی مدل Kimi-K3 را روی تراشه‌های خود پیاده‌سازی و بهینه‌سازی کند. این دستاورد به مدل‌های OpenAI اجازه داده است تا فرآیند استنتاج (inference) را با سرعت بسیار بالایی اجرا کنند و به ۹۷ درصد از سقف کارایی پیش‌بینی‌شده دست یابند.",
+      "tags": [
+        "Etched",
+        "OpenAI",
+        "Kimi-K3",
+        "تراشه هوش مصنوعی",
+        "سخت‌افزار"
+      ]
+    },
+    {
+      "id": "833d355880d31c09",
+      "date": "2025-05-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/connect-internal-knowledge-from-google-drive",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "اتصال چت‌جی‌پتی به گوگل درایو برای دسترسی به دانش درون‌سازمانی",
+      "title_en": "Connect internal knowledge from Google Drive",
+      "summary_fa": "ابزار هوش مصنوعی چت‌جی‌پتی اکنون توانایی اتصال به گوگل درایو را پیدا کرده است. این قابلیت به کاربران اجازه می‌دهد تا به اسناد و اطلاعات داخلی خود دسترسی داشته باشند و به کمک متن‌های مرتبط، پاسخ‌های دقیق‌تری دریافت کنند. اینپارچه‌سازی به بهبود بهره‌وری و جستجوی هوشمند در فایل‌های شخصی و کاری کمک شایانی می‌کند.",
+      "tags": [
+        "ChatGPT",
+        "Google Drive",
+        "هوش مصنوعی",
+        "مدیریت دانش"
+      ]
+    },
+    {
+      "id": "040145814426707b",
+      "date": "2025-05-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "نگارش و همکاری تیمی روان‌تر با مدل هوش مصنوعی GPT-4o",
+      "title_en": "Collaborate and write with GPT-4o",
+      "summary_fa": "مدل پیشرفته GPT-4o ابزاری قدرتمند برای بهبود فرآیند نگارش و همکاری تیمی فراهم کرده است. این فناوری به تیم‌ها کمک می‌کند تا پیش‌نویس‌های خود را سریع‌تر آماده کرده، متن‌ها را ویرایش و بازنویسی کنند و لحن نوشتار را مطابق نیاز خود تنظیم نمایند.",
+      "tags": [
+        "GPT-4o",
+        "OpenAI",
+        "هوش مصنوعی",
+        "ابزار نگارش",
+        "همکاری تیمی"
+      ]
+    },
+    {
+      "id": "223cbb76c9bbafde",
+      "date": "2025-05-07",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/leadership-expansion-with-fidji-simo",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "فیدجی سیمو به تیم رهبری OpenAI پیوست",
+      "title_en": "OpenAI Expands Leadership with Fidji Simo",
+      "summary_fa": "شرکت OpenAI در راستای تقویت ساختار مدیریتی خود، فیدجی سیمو را به عنوان عضو جدید تیم رهبری معرفی کرد. این خبر در پیامی از سوی سم اولتمن، مدیرعامل شرکت، به کارکنان اعلام شد. حضور سیمو می‌تواند به پیشبرد اهداف استراتژیک این شرکت پیشرو در حوزه هوش مصنوعی کمک کند.",
+      "tags": [
+        "OpenAI",
+        "Fidji Simo",
+        "Sam Altman",
+        "رهبری و مدیریت"
+      ]
+    },
+    {
+      "id": "0faa617b838403bd",
+      "date": "2025-05-07",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/response-to-department-of-energy",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "پاسخ اوپن‌آی به وزارت انرژی آمریکا درباره زیرساخت‌های هوش مصنوعی",
+      "title_en": "OpenAI’s response to the Department of Energy on AI infrastructure",
+      "summary_fa": "شرکت اوپن‌آی در پاسخی رسمی به وزارت انرژی ایالات متحده، دیدگاه خود را درباره اهمیت حیاتی زیرساخت‌ها در توسعه هوش مصنوعی مطرح کرد. این متن به بررسی این موضوع می‌پردازد که چرا زیرساخت، سرنوشت‌ساز است و ایالات متحده چگونه می‌تواند رهبری این حوزه را به دست بگیرد.",
+      "tags": [
+        "OpenAI",
+        "Department of Energy",
+        "AI Infrastructure",
+        "هوش مصنوعی",
+        "زیرساخت"
+      ]
+    },
+    {
+      "id": "f502b6eaec539ec3",
+      "date": "2025-05-07",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-data-residency-in-asia",
+      "category": "امنیت سایبری",
+      "title_fa": "راه‌اندازی قابلیت اقامت داده‌ها در آسیا توسط OpenAI",
+      "title_en": "Introducing data residency in Asia",
+      "summary_fa": "شرکت OpenAI قابلیت جدید اقامت داده‌ها را در منطقه آسیا معرفی کرد. این ویژگی بر پایه برنامه‌های امنیت، حریم خصوصی و انطباق سازمانی این شرکت توسعه یافته است تا به نیازهای مشتریان در سراسر جهان پاسخ دهد.",
+      "tags": [
+        "OpenAI",
+        "Data Residency",
+        "حریم خصوصی",
+        "امنیت داده‌ها"
+      ]
+    },
+    {
+      "id": "ec58ed4a7e9cc211",
+      "date": "2026-12-19",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "هشدار افشاگر سازمان هوانوردی آمریکا: ورود شتاب‌زده هوش مصنوعی کنترلرها را کلافه کرده است",
+      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary_fa": "یکی از کنترلرهای ترافیک هوایی در اداره هوانوردی فدرال آمریکا (FAA) هشدار داد که پیاده‌سازی شتاب‌زده یک ابزار هوش مصنوعی به نام سیستم SMART، همکاران او را سردرگم و ناامید کرده است. این افشاگری نگرانی‌ها درباره ایمنی و نحوه ادغام فناوری‌های جدید در سیستم‌های حساس هوانوردی را افزایش داده است. کارشناسان معتقدند عدم آمادگی کافی می‌تواند خطرات جدی به همراه داشته باشد.",
+      "tags": [
+        "FAA",
+        "SMART system",
+        "هوش مصنوعی",
+        "امنیت پرواز",
+        "کنترل ترافیک هوایی"
+      ]
+    },
+    {
+      "id": "a064e7997338f178",
+      "date": "2026-12-19",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "محدودیت‌های پژوهشی آنتروپیک؛ تلاشی برای ایمنی هوش مصنوعی یا ضربه به رقبا؟",
+      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary_fa": "شرکت آنتروپیک قوانین جدید و سخت‌گیرانه‌ای را برای محدود کردن دسترسی به پژوهش‌های هوش مصنوعی خود اعمال کرده است. این تصمیم جنجالی که با انتقادهایی مواجه شده، با واکنش مدیران این شرکت روبرو شده که اذعان کرده‌اند انتظار ندارند این رویکرد محبوبیت زیادی داشته باشد. آیا هدف اصلی حفاظت از امنیت است یا عقب راندن رقبا در بازار؟",
+      "tags": [
+        "Anthropic",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "پژوهش AI"
+      ]
+    },
+    {
+      "id": "4dbfecb42e160048",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "category": "سرمایه‌گذاری و استارتاپ",
+      "title_fa": "وقتی لوله‌کشی صنعتی هم هوشمند می‌شود؛ جذب سرمایه استارتاپ Autofac برای اتوماسیون تولید",
+      "title_en": "Small pipes could be a big business — if Autofac can automate it",
+      "summary_fa": "سرمایه‌گذاران خطرپذیر این بار به سراغ یک بخش کمتر شناخته‌شده اما حیاتی در صنعت یعنی ساخت خطوط انتقال سیالات و لوله‌کشی صنعتی رفته‌اند. استارتاپ Autofac با هدف اتوماسیون این فرآیند پیچیده و سنتی تلاش می‌کند تا تولید لوله‌های صنعتی را دگرگون کند. این حوزه که معمولاً از دید عمومی پنهان می‌ماند، اکنون به لطف فناوری‌های جدید به بازاری جذاب برای نوآوری تبدیل شده است.",
+      "tags": [
+        "Autofac",
+        "اتوماسیون صنعتی",
+        "سرمایه‌گذاری خطرپذیر",
+        "سخت‌افزار"
+      ]
+    },
+    {
+      "id": "76c0668f7fa6f655",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "مایسترال با عرضه‌ی دو مدل هوش مصنوعی جدید به رقابت با مدل‌های متن‌باز چین رفت",
+      "title_en": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "summary_fa": "استارتاپ فرانسوی هوش مصنوعی «مایسترال» دو مدل متن‌باز کوچک‌تر اما بسیار کارآمد را روانه بازار کرده است. این مدل‌های جدید از نظر عملکرد و بهره‌وری با رقبای قدرتمند چینی برابری می‌کنند. هدف این شرکت، تثبیت جایگاه خود به عنوان یکی از پیشتازان مرزهای فناوری هوش مصنوعی است.",
+      "tags": [
+        "Mistral",
+        "هوش مصنوعی",
+        "مدل متن‌باز",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "c202a2d7eca8cf87",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "پلتفرم Lovable امکان ساخت اپلیکیشن‌های موبایل بومی را با هوش مصنوعی فراهم کرد",
+      "title_en": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary_fa": "ابزار هوش مصنوعی Lovable که پیش از این بر توسعه وب‌اپلیکیشن‌ها تمرکز داشت، حالا به کاربران اجازه می‌دهد اپلیکیشن‌های بومی اندروید و iOS بسازند. این پلتفرم فرآیند ساخت، تست و حتی ارسال برنامه‌ها به اپ‌استور اپل و گوگل‌پلی را برای کاربران ساده‌تر می‌کند.",
+      "tags": [
+        "Lovable",
+        "هوش مصنوعی",
+        "توسعه اپلیکیشن",
+        "iOS",
+        "Android"
+      ]
+    },
+    {
+      "id": "c8730a398a65be67",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "متا مدل هوش مصنوعی صوتی Muse را در اختیار توسعه‌دهندگان قرار داد",
+      "title_en": "Meta’s Muse wants to be the voice of your app",
+      "summary_fa": "شرکت متا مدل هوش مصنوعی Muse را که پیش‌تر ارائه‌دهنده تعاملات صوتی در محصولاتش بود، اکنون برای استفاده توسعه‌دهندگان منتشر کرده است. این مدل به توسعه‌دهندگان امکان می‌دهد تا قابلیت‌های صوتی پیشرفته را به اپلیکیشن‌های خود اضافه کنند. با این اقدام، متا به دنبال گسترش کاربردهای هوش مصنوعی صوتی در اکوسیستم نرم‌افزاری است.",
+      "tags": [
+        "Meta",
+        "Muse",
+        "هوش مصنوعی صوتی",
+        "توسعه‌دهندگان"
       ]
     }
   ]
