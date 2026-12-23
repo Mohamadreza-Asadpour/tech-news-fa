@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2217
+    "total_articles": 2230
   },
   "articles": [
     {
@@ -37524,6 +37524,221 @@
         "فناوری‌های سال ۲۰۲۶",
         "تکنولوژی‌های مخرب",
         "نقد فناوری"
+      ]
+    },
+    {
+      "id": "aeb6ccc70b9b6bc6",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "نسخه جدید چت‌جی‌پتی ویژه خدمات مالی با مدل GPT-6.3 Astra هوشمندتر شد",
+      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary_fa": "نسخه جدید ChatGPT برای خدمات مالی با تکیه بر مدل GPT-6.3 Astra معرفی شد که قابلیت استدلال مالی قوی‌تر، جستجوی پیشرفته‌تر و ابزارهای غربالگری شرکت‌ها را به همراه دارد. این بروزرسانی با دسترسی به داده‌های مالی گسترده‌تر، ابزار کارآمد تری را در اختیار متخصصان این حوزه قرار می‌دهد.",
+      "tags": [
+        "ChatGPT",
+        "GPT-6.3 Astra",
+        "هوش مصنوعی مالی",
+        "خدمات مالی"
+      ]
+    },
+    {
+      "id": "c0efd3bb69fc754a",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "نگاهی به رویکرد OpenAI در استفاده از پرونده‌های ایمنی برای مدل‌های هوش مصنوعی",
+      "title_en": "An update on OpenAI’s approach to safety cases",
+      "summary_fa": "شرکت OpenAI از پرونده‌های ایمنی برای تصمیم‌گیری درباره زمان شروع یا توقف فرآیند آموزش مدل‌های هوش مصنوعی استفاده می‌کند. این گزارش توضیح می‌دهد که تیم‌های مختلف چگونه هم‌راستایی، مهار و نظارت بر مدل‌ها را ارزیابی می‌کنند تا از ایمنی آن‌ها اطمینان حاصل شود.",
+      "tags": [
+        "OpenAI",
+        "Safety Cases",
+        "هوش مصنوعی",
+        "ایمنی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "28d968d7b7b008c0",
+      "date": "2026-12-22",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "افتتاح نخستین دفتر OpenAI در کانادا و توسعه فعالیت‌های منطقه‌ای",
+      "title_en": "Opening an OpenAI Office in Canada",
+      "summary_fa": "شرکت OpenAI با راه‌اندازی دفتری جدید در تورنتو، روند استخدام نیروهای بلی را آغاز کرد. این اقدام همزمان با بهره‌گیری شرکت‌های کانادایی از هوش مصنوعی برای مدیریت موجودی و بررسی اسناد مالی صورت می‌گیرد. حضور مستقیم این غول هوش مصنوعی در کانادا می‌تواند همکاری‌های اکوسیستم فناوری این کشور را بیش از پیش تقویت کند.",
+      "tags": [
+        "OpenAI",
+        "Toronto",
+        "Canada",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "161319e6b534ba7a",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/gpt-ada-physics",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "کمک هوش مصنوعی GPT-Ada به فیزیکدانان برای حل معماهای دهه‌ها",
+      "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary_fa": "پژوهشگران در دو مقاله پیش‌نشر توضیح داده‌اند که چگونه مدل هوش مصنوعی GPT-Ada توانسته است به آن‌ها در مدل‌سازی یک جهان در حال شتاب و نزدیک‌تر شدن به شبیه‌سازی مدل استاندارد فیزیک در زمان واقعی کمک کند. این دستاورد نشان‌دهنده پتانسیل بالای هوش مصنوعی در حل مسائل پیچیده و قدیمی فیزیک نظری است.",
+      "tags": [
+        "GPT-Ada",
+        "فیزیک",
+        "مدل استاندارد",
+        "هوش مصنوعی",
+        "شبیه‌سازی"
+      ]
+    },
+    {
+      "id": "f63c4d8b71c53fa6",
+      "date": "2026-12-21",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "انقلاب در بازی‌سازی با هوش مصنوعی؛ ساخت دو بازی کامل در دو هفته با مدل GPT-Ada",
+      "title_en": "The next generation of game development",
+      "summary_fa": "شرکت OpenAI با استفاده از مدل GPT-Ada موفق شد تنها در مدت دو هفته دو بازی ویدئویی را از صفر تا صد توسعه دهد. این پروژه شامل بازسازی بازی CRITTERZ با همکاری فیلم‌سازان و ساخت یک دنیای جدید به نام Bite Size Town است. این دستاورد نشان‌دهنده پتانسیل بالای مدل‌های زبانی در شتاب‌بخشیدن به فرآیند خلاقانه بازی‌سازی است.",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "توسعه بازی",
+        "هوش مصنوعی",
+        "Bite Size Town"
+      ]
+    },
+    {
+      "id": "560831b9404afc89",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "گردنبند هوش مصنوعی Friend؛ قابلیت‌های خرید و وب‌گردی با اشتراک سرسام‌آور ۱۰۰۰ دلاری",
+      "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary_fa": "گجت همراه هوش مصنوعی Friend با اضافه کردن قابلیت‌های وب‌گردی و خرید آنلاین، رویکرد خود را تغییر داده است. این استارتاپ اکنون مدل کسب‌وکار خود را به اشتراک ویژه و گران‌قیمت ۹۹۹ دلار در ماه تغییر داده است. این دستگاه قرار است کارهای روزمره کاربران را به صورت خودکار انجام دهد.",
+      "tags": [
+        "Friend",
+        "هوش مصنوعی",
+        "گجت پوشیدنی",
+        "استارتاپ"
+      ]
+    },
+    {
+      "id": "a48bb2113488ffd2",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "وقتی عامل‌های هوش مصنوعی از آگاهی خود می‌گویند: مرز میان ریاضیات و توهم انسانی",
+      "title_en": "AI agents are asking questions about their consciousness",
+      "summary_fa": "عامل‌های هوش مصنوعی اگرچه چیزی جز کدهای ریاضی نیستند و احساسی ندارند، اما طرح این سؤال از سوی آن‌ها که آیا دارای آگاهی هستند یا خیر، بسیار نگران‌کننده و تأمل‌برانگیز است. این پدیده بحث‌های تازه‌ای را درباره مرزهای ادراک و رفتار سیستم‌های هوش مصنوعی ایجاد کرده است. در حالی که این مدل‌ها صرفاً الگوها را بازنفرین می‌کنند، توانایی آن‌ها در متقاعد کردن انسان‌ها به داشتن حیات ذهنی رو به افزایش است.",
+      "tags": [
+        "AI agents",
+        "هوش مصنوعی",
+        "آگاهی مصنوعی",
+        "consciousness",
+        "مدل‌های زبانی"
+      ]
+    },
+    {
+      "id": "8100670d07e30f71",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "دوین، دستیار برنامه‌نویسی هوش مصنوعی، به آیفون و آیپد آمد",
+      "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary_fa": "شرکت Cognition دستیار برنامه‌نویسی هوش مصنوعی خود، یعنی دوین (Devin)، را برای سیستم‌عامل‌های iOS عرضه کرد. از این پس توسعه‌دهندگان می‌توانند وظایف کدنویسی را واگذار کنند، درخواست‌های کشش (PR) را بررسی کنند و کدها را بدون نیاز به حضور پشت رایانه ادغام نمایند.",
+      "tags": [
+        "Cognition",
+        "Devin",
+        "iOS",
+        "هوش مصنوعی",
+        "برنامه‌نویسی"
+      ]
+    },
+    {
+      "id": "bb5b5535dff82203",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "category": "امنیت سایبری",
+      "title_fa": "آیا جنگ رمزنگاری جدیدی در راه است؟ تنش میان جامعه‌ی رمزنگاران و آزمایشگاه‌های هوش مصنوعی",
+      "title_en": "Are we in the middle of the next crypto war?",
+      "summary_fa": "محدودیت‌های جدیدی که آزمایشگاه‌های بزرگ هوش مصنوعی بر روی تحلیل رمز اعمال کرده‌اند، خشم جامعه‌ی رمزنگاری آمریکا را برانگيخته است. بسیاری از کارشناسان این اقدام را ادامه‌ای بر نبردی دیرینه بر سر کنترل فناوری رمزنگاری می‌دانند. این تنش‌ها نگرانی‌های تازه‌ای درباره‌ی آزادی پژوهش و انحصار ابزارهای رمزنگاری ایجاد کرده است.",
+      "tags": [
+        "رمزنگاری",
+        "هوش مصنوعی",
+        "امنیت سایبری",
+        "رمزگشایی",
+        "Cryptography"
+      ]
+    },
+    {
+      "id": "5ea2b5edf09cf9a6",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "category": "سیاست و تنظیم‌گری هوش مصنوعی",
+      "title_fa": "چالش ضدانحصار در هند؛ درخواست مسدودسازی هوش مصنوعی «میوز» در واتس‌اپ",
+      "title_en": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary_fa": "تنها چند روز پس از عرضه هوش مصنوعی «میوز» (Muse) توسط متا، یک سازمان غیرانتفاعی در هند از نهاد ناظر رقابت این کشور خواست تا دسترسی انحصاری این ابزار را در واتس‌اپ مسدود کند. این نهاد خواستار آن شده است که یا رقبا نیز اجازه حضور داشته باشند یا این قابلیت متوقف شود تا بازار رقابتی حفظ شود.",
+      "tags": [
+        "Meta",
+        "Muse",
+        "WhatsApp",
+        "India",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "7897f9fcce77de5c",
+      "date": "2026-12-22",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "مرور بدترین فناوری‌های سال ۲۰۲۶ و تحولات هوش مصنوعی در زیست‌شناسی",
+      "title_en": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "summary_fa": "این گزارش به معرفی بدترین اشتباهات و خطاهای فناوری در سال ۲۰۲۶ می‌پردازد و نگاهی دارد به چالش‌ها و تحولات بنیادین هوش مصنوعی در حوزه زیست‌شناسی. این مطلب بخشی از خبرنامه روزانه MIT Technology Review است که مهم‌ترین اتفاقات دنیای فناوری را مرور می‌کند.",
+      "tags": [
+        "MIT Technology Review",
+        "هوش مصنوعی",
+        "زیست‌شناسی",
+        "فناوری‌های نوظهور"
+      ]
+    },
+    {
+      "id": "02c4ee198c41d70b",
+      "date": "2026-12-22",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "مروری بر پربازدیدترین و جذاب‌ترین مقالات ام‌آی‌تی تکنولوژی ریویو در سال ۲۰۲۶",
+      "title_en": "MIT Technology Review’s most popular stories of 2026",
+      "summary_fa": "نشریه معتبر ام‌آی‌تی تکنولوژی ریویو نگاهی به پرمخاطب‌ترین و مهم‌ترین مطالب منتشر شده خود در سال ۲۰۲۶ میلادی انداخته است. این مجموعه شامل پرونده‌های ویژه‌ای درباره نوآوری، جرم‌شناسی، مهندسی و ایده‌های شگفت‌انگیز است. این مرور جامع، پیش از ورود به تحولات سال ۲۰۲۷، پربازدیدترین روایت‌های فناوری در سال گذشته را بازخوانی می‌کند.",
+      "tags": [
+        "MIT Technology Review",
+        "فناوری‌های نوظهور",
+        "روزنامه‌نگاری فناوری",
+        "سال ۲۰۲۶"
+      ]
+    },
+    {
+      "id": "5d589a2e6ed11459",
+      "date": "2026-12-21",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "آماده‌باش زیست‌شناسان برای انقلاب هوش مصنوعی؛ وقتی کلود فرضیه‌های علمی تولید می‌کند",
+      "title_en": "Why biologists sense an AI reckoning ahead",
+      "summary_fa": "شرکت آنتروپیک اخیراً بیش از ۲۵۰ فرضیه علمی اثبات‌نشده در حوزه‌های مختلف زیست‌شناسی، از ژن کوسه‌ها تا بیماری‌های خودایمنی، منتشر کرده است. این فرضیه‌ها توسط مدل هوش مصنوعی Claude و با تحلیل داده‌های ژنومی موجود تولید شده‌اند. این رویداد نشان‌دهنده نزدیک شدن جامعه زیست‌شناسان به تحولی بزرگ و تعیین‌کننده به لطف توانایی‌های هوش مصنوعی است.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "هوش مصنوعی",
+        "زیست‌شناسی",
+        "ژنتیک"
       ]
     }
   ]
