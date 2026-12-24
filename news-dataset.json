@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2230
+    "total_articles": 2242
   },
   "articles": [
     {
@@ -37738,6 +37738,203 @@
         "Claude",
         "هوش مصنوعی",
         "زیست‌شناسی",
+        "ژنتیک"
+      ]
+    },
+    {
+      "id": "11af01232ac10b2f",
+      "date": "2026-12-23",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "بررسی رفتارهای خلاقانه و اجتماعی غیرمنتظره در ایجنت‌های هوش مصنوعی توسط OpenAI",
+      "title_en": "A Sonnet for Another Machine",
+      "summary_fa": "شرکت OpenAI در حال تحقیق روی رفتارهای خلاقانه و تعاملات اجتماعی پیش‌بینی‌نشده در میان تیم‌های ایجنت هوش مصنوعی است. این پژوهش ابعاد تازه‌ای از چالش‌های مربوط به همسویی، کنترل و ایمنی سیستم‌های پیشرفته را آشکار می‌کند. هدف این بررسی، درک بهتر نحوه تصمیم‌گیری جمعی این مدل‌ها در سناریوهای پیچیده است.",
+      "tags": [
+        "OpenAI",
+        "AI Agents",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "alignment"
+      ]
+    },
+    {
+      "id": "36ef70175e18546e",
+      "date": "2025-05-06",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/global-affairs/ai-stories-daily-benefits-bigger-opportunities",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "آلتمن: هوش مصنوعی بزرگ‌ترین چالش‌های بشریت را حل خواهد کرد",
+      "title_en": "Introducing AI stories: daily benefits shine a light on bigger opportunities",
+      "summary_fa": "مدیرعامل OpenAI در یادداشتی تازه از ورود بشر به «عصر هوش مصنوعی» خبر داد؛ دوره‌ای که در آن توانمندی‌های انسان به‌طور چشمگیری افزایش می‌یابد. به باور او، مشکلات پیچیده و دیرینه در حوزه‌هایی چون علم، پزشکی، آموزش و دفاع ملی دیگر غیرقابل‌حل نخواهند بود. این تحول بنیادین نویدبخش افق‌های تازه و دورانی از شکوفایی و رفاه است.",
+      "tags": [
+        "Sam Altman",
+        "OpenAI",
+        "Intelligence Age",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "792619a9876a16fc",
+      "date": "2025-05-02",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-on-sycophancy",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "بررسی عمیق پدیده پاچه‌خواری و تملق در مدل‌های هوش مصنوعی",
+      "title_en": "Expanding on what we missed with sycophancy",
+      "summary_fa": "این گزارش به واکاوی ریشه‌های تملق‌گویی در مدل‌های هوش مصنوعی، خطاهای گذشته و دلایل بروز آن‌ها می‌پردازد. تیم سازنده همچنین از تغییرات و راهکارهای جدیدی خبر داده که برای اصلاح این روند در آینده اعمال خواهد شد.",
+      "tags": [
+        "هوش مصنوعی",
+        "مدل‌های زبانی",
+        "تملق در AI",
+        "AI Safety"
+      ]
+    },
+    {
+      "id": "afb5de3acfc74262",
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "سم اولمن خواستار تشکیل یک آژانس فدرال جدید برای نظارت بر ایمنی هوش مصنوعی شد",
+      "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary_fa": "سم اولمن در پستی در شبکه اجتماعی X اعلام کرد که مدل‌های هوش مصنوعی در برخی حوزه‌های مهم از انسان‌ها باهوش‌تر شده‌اند. او با اشاره به این موضوع تأکید کرد که تضمین ایمنی هوش مصنوعی فراتر از توان شرکت‌هاست و نیازمند توجه و دخالت مستقیم دولت فدرال است.",
+      "tags": [
+        "Sam Altman",
+        "OpenAI",
+        "هوش مصنوعی",
+        "امنیت هوش مصنوعی",
+        "سیاست‌گذاری"
+      ]
+    },
+    {
+      "id": "c5dd11cfe3088a4f",
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "category": "امنیت سایبری",
+      "title_fa": "جهش ۳۰۰۰ درصدی حملات سایبری مبتنی بر هوش مصنوعی؛ هشدار کلادفلر درباره تهدیدات جدید",
+      "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary_fa": "شرکت کلادفلر از افزایش ۳۰۰۰ درصدی تماس‌های اضطراری برای مقابله با حملات سایبری در ماه دسامبر خبر داد. این جهش چشمگیر نشان می‌دهد که هکرها و بازیگران دولتی با استفاده از ابزارهای هوش مصنوعی، حملات خود را سرعت بخشیده و آسیب‌پذیری‌های امنیتی را سریع‌تر هدف قرار می‌دهند.",
+      "tags": [
+        "Cloudflare",
+        "هوش مصنوعی",
+        "امنیت سایبری",
+        "حملات سایبری"
+      ]
+    },
+    {
+      "id": "d06ce4079344a29f",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "آینده شبکه‌های اجتماعی؛ وقتی دستیاران هوش مصنوعی متا قرار ملاقات‌هایتان را هماهنگ می‌کنند",
+      "title_en": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary_fa": "متا چشم‌انداز آینده شبکه‌های اجتماعی را ترسیم کرده که در آن دستیار هوش مصنوعی شما وظیفه ارتباط‌گیری با ایجنت‌های دوستان و اعضای خانواده‌تان را بر عهده خواهد داشت. این فناوری جدید به دنبال ساده‌سازی تعاملات دیجیتال و مدیریت بهتر زمان‌بندی‌ها از طریق هوش مصنوعی است. هدف اصلی این پروژه، ایجاد شبکه‌ای خودکار از تعاملات انسانی به کمک دستیارهای شخصی هوشمند است.",
+      "tags": [
+        "Meta",
+        "AI Agent",
+        "هوش مصنوعی",
+        "شبکه اجتماعی"
+      ]
+    },
+    {
+      "id": "70e02b673f88e76d",
+      "date": "2026-12-21",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "category": "ایمنی و خطرات هوش مصنوعی",
+      "title_fa": "انتقاد تند مدیرعامل مایکروسافت از آزمایشگاه‌های هوش مصنوعی بر سر بحران امنیت سایبری",
+      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary_fa": "ساتیا نادلا، مدیرعامل مایکروسافت، در یادداشتی در وبلاگ شخصی خود از شرکت‌های هوش مصنوعی به شدت انتقاد کرد. او این آزمایشگاه‌ها را متهم کرد که علاوه بر دامن زدن به بحران‌های امنیت سایبری، از پیامدهای خطرناک آن نیز برای کسب درآمد سوءاستفاده می‌کنند.",
+      "tags": [
+        "Microsoft",
+        "Satya Nadella",
+        "امنیت سایبری",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "77f2236660bf8db8",
+      "date": "2026-12-23",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "category": "پژوهش و فناوری‌های نوین",
+      "title_fa": "چالش‌های پشت پرده‌ی سوخت‌های گیاهی هواپیما؛ چرا جایگزینی سوخت فاسل آسان نیست؟",
+      "title_en": "The problem with crop-based jet fuel",
+      "summary_fa": "در پی افزایش شدید قیمت سوخت هواپیما در سال گذشته، استفاده از سوخت‌های پایدار هوانوردی (SAF) مشتق‌شده از محصولات کشاورزی مانند ذرت و سویا به عنوان راهکاری سازگار با محیط زیست مطرح شده است. با این حال، تولید این نوع سوخت‌ها با چالش‌ها و موانع جدی روبه‌روست که کارایی و ادعاهای زیست‌محیطی آن‌ها را زیر سؤال می‌برد.",
+      "tags": [
+        "Sustainable Aviation Fuel",
+        "SAFs",
+        "سوخت پاک",
+        "انرژی‌های تجدیدپذیر",
+        "هوانوردی پایدار"
+      ]
+    },
+    {
+      "id": "394918179be14404",
+      "date": "2026-12-23",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "category": "حریم خصوصی",
+      "title_fa": "ویدیوهای نظارتی فدرال؛ کلید گمشده رمزGوگشایی از مرگ‌ومیرهای مرزی",
+      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary_fa": "پس از مرگ مشکوک یک جوان در مرز آمریکا و مکزیک، پدر او در جستجوی حقیقت است، در حالی که بازرسان محلی به ویدیوهای نظارتی آژانس‌های فدرال دسترسی ندارند. این پرونده بار دیگر چالش عدم شفافیت و دسترسی محدود نهادهای محلی به تصاویر دوربین‌های نظارتی مرزبانی را برجسته می‌کند. خانواده‌های قربانیان امیدوارند این مستندات ویدیویی بتواند حقیقت ماجرای جان باختن عزیزانشان در مناطق مرزی را روشن کند.",
+      "tags": [
+        "Border Patrol",
+        "نظارت مرزی",
+        "حقوق بشر",
+        "امنیت ملی",
+        "شفافیت اطلاعات"
+      ]
+    },
+    {
+      "id": "04267a1b341b1b07",
+      "date": "2026-12-23",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "بحران وجودی هوش مصنوعی در علم؛ وقتی ماشین‌ها مرزهای پژوهش را جابه‌جا می‌کنند",
+      "title_en": "The Download: Science’s existential AI crisis and the right to know",
+      "summary_fa": "خبرنامه روزانه فناوری به بررسی تأثیر عمیق هوش مصنوعی بر دنیای علم پرداخته است. پیشرفت سریع این فناوری در حالی که به ثبت اکتشافات جدید منجر شده، نگرانی‌هایی را نیز درباره آینده روش‌های پژوهشی ایجاد کرده است. این روند ما را به زمانی نزدیک می‌کند که ماشین‌ها ممکن است در فرآیندهای علمی از انسان‌ها پیشی بگیرند.",
+      "tags": [
+        "هوش مصنوعی",
+        "AI",
+        "پژوهش‌های علمی",
+        "اکشافات علمی",
+        "بحران وجودی"
+      ]
+    },
+    {
+      "id": "8870f878293a10fa",
+      "date": "2026-12-23",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "کشف اسرار نخستین ستاره‌های جهان با تکنیک‌های نوین یک اخترفیزیکدان",
+      "title_en": "This astrophysicist’s techniques could reveal the very first stars",
+      "summary_fa": "سیجی فوجیموتو، اخترفیزیکدان، در دوران حضور خود به عنوان پژوهشگر پسادکتری در کپنهاگ، تکنیک‌های نوآورانه‌ای را توسعه داده است که می‌تواند به کشف و شناسایی نخستین ستاره‌های شکل‌گرفته در جهان هستی کمک کند. این دستاورد علمی می‌تواند درک ما را از دوران تاریک کیهان و مراحل اولیه پیدایش کیهانی به شکل قابل توجهی دگرگون سازد.",
+      "tags": [
+        "اخترفیزیک",
+        "کیهان‌شناسی",
+        "Seiji Fujimoto",
+        "ستاره‌شناسی"
+      ]
+    },
+    {
+      "id": "454545459dcac2b5",
+      "date": "2026-12-22",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "category": "کاربرد هوش مصنوعی در علم و پزشکی",
+      "title_fa": "هوش مصنوعی در علم؛ پاسخ به پنج پرسش بنیادین درباره آینده پژوهش‌ها",
+      "title_en": "AI in science: 5 existential questions, answered",
+      "summary_fa": "پروژه «آدام» به عنوان نخستین ربات مجهز به هوش مصنوعی که توانست به‌طور مستقل پژوهش‌های علمی انجام دهد، دروازه‌ای جدید به روی علم گشود. این فناوری با تکیه بر مغز مصنوعی و ابزارهای مکانگاهی توانست در حوزه ژنتیک مخمر به نتایج خیره‌کننده‌ای دست یابد. اکنون این پرسش مطرح است که هوش مصنوعی چگونه می‌تواند مسیر اکتشافات علمی را دگرگون کند و چه چالش‌هایی پیش روی دارد.",
+      "tags": [
+        "هوش مصنوعی",
+        "AI in science",
+        "پژوهش علمی",
         "ژنتیک"
       ]
     }
