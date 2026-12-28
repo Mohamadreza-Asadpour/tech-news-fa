@@ -3,7 +3,7 @@
     "name": "آرشیو اخبار تکنولوژی و هوش مصنوعی",
     "description": "دیتاست خبرهای روزانه‌ی تکنولوژی و هوش مصنوعی، استخراج‌شده و ترجمه‌شده به فارسی، برای استفاده در تحلیل روند آینده‌ی فناوری",
     "created_at": "2026-06-27",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "schema_version": 1,
     "sources": [
       "openai.com/news",
@@ -11,7 +11,7 @@
       "technologyreview.com",
       "theverge.com / techmeme.com"
     ],
-    "total_articles": 2273
+    "total_articles": 2281
   },
   "articles": [
     {
@@ -38447,6 +38447,139 @@
         "هوش مصنوعی",
         "سلامت و پزشکی",
         "ایمنی هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "16b1986b7bbc77db",
+      "date": "2025-04-10",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/browsecomp",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "معرفی BrowseComp؛ بنچمارکی جدید برای ارزیابی ایجنت‌های وب‌گرد",
+      "title_en": "BrowseComp: a benchmark for browsing agents",
+      "summary_fa": "ابزار جدیدی به نام BrowseComp معرفی شده است که به عنوان یک بنچمارک استاندارد برای ارزیابی و مقایسه عملکرد ایجنت‌های وب‌گرد و هوش مصنوعی عمل می‌کند. این بنچمارک به پژوهشگران کمک می‌کند تا توانایی مدل‌ها را در جستجو، درک و تعامل با صفحات وب به طور دقیق‌تری بسنجند.",
+      "tags": [
+        "BrowseComp",
+        "AI Agents",
+        "بنچمارک",
+        "هوش مصنوعی",
+        "Web Browsing"
+      ]
+    },
+    {
+      "id": "49e301a600aa86d1",
+      "date": "2025-04-09",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-pioneers-program",
+      "category": "تحلیل صنعت هوش مصنوعی",
+      "title_fa": "برنامه پیشگامان OpenAI برای گسترش دسترسی به هوش مصنوعی",
+      "title_en": "OpenAI Pioneers Program",
+      "summary_fa": "شرکت OpenAI برنامه‌ای جدید با نام «پیشگامان» را معرفی کرده است تا دسترسی به فناوری‌های پیشرفته هوش مصنوعی را برای سازمان‌ها و افراد بیشتری تسهیل کند. این طرح با هدف توانمندسازی کاربران و توسعه‌دهندگان برای حل چالش‌های دنیای واقعی طراحی شده است. از طریق این برنامه، شرکت‌ها می‌توانند از ابزارها و مدل‌های نوین برای نوآوری در صنایع مختلف بهره‌مند شوند.",
+      "tags": [
+        "OpenAI",
+        "OpenAI Pioneers Program",
+        "هوش مصنوعی",
+        "توسعه‌دهندگان"
+      ]
+    },
+    {
+      "id": "b2f23be4e4da8025",
+      "date": "2025-04-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "قدرت‌نمایی چت‌جی‌پی‌تی با قابلیت‌های بینایی و صدا برای همکاری تیمی",
+      "title_en": "Vision and voice in ChatGPT",
+      "summary_fa": "قابلیت‌های بینایی و صوتی در چت‌جی‌پی‌تی به تیم‌ها اجازه می‌دهد تا با ورودی‌های چندوجهی کار کرده و ارتباطات طبیعی‌تری را تجربه کنند. این ویژگی‌های پیشرفته، تعامل با هوش مصنوعی را به سطح جدیدی از کارایی و اثربخشی ارتقا می‌دهند.",
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "چندوجهی",
+        "هوش مصنوعی",
+        "بینایی ماشین"
+      ]
+    },
+    {
+      "id": "06af876095c68fdf",
+      "date": "2025-04-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/writing-with-canvas-in-chatgpt",
+      "category": "پژوهش و مدل‌های هوش مصنوعی",
+      "title_fa": "نگارش حرفه‌ای و ویرایش متون در ChatGPT با قابلیت Canvas",
+      "title_en": "Writing with canvas in ChatGPT",
+      "summary_fa": "قابلیت جدید Canvas در ChatGPT به کاربران کمک می‌کند تا یادداشت‌ها، فایل‌های پیاده‌سازی شده و پیش‌نویس‌های خام خود را به متونی صیقلی و حرفه‌ای تبدیل کنند. این ابزار تعاملی روند ویرایش و بهبود محتوا را به شکل چشمگیری ساده‌تر و دقیق‌تر می‌سازد.",
+      "tags": [
+        "ChatGPT",
+        "Canvas",
+        "OpenAI",
+        "هوش مصنوعی",
+        "ابزار نگارش"
+      ]
+    },
+    {
+      "id": "574267a6595ec8a1",
+      "date": "2025-04-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/strategic-planning-with-chatgpt",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "نقشه‌راه استراتژیک با ChatGPT: از تحلیل تا اجرا",
+      "title_en": "Strategic planning with ChatGPT",
+      "summary_fa": "ابزار هوش مصنوعی ChatGPT می‌تواند با تحلیل زمینه‌های مختلف، ارائه گزینه‌های متنوع و تبدیل تصمیمات به گام‌های اجرایی، به فرآیند برنامه‌ریزی استراتژیک کمک کند. این فناوری به سازمان‌ها و افراد اجازه می‌دهد تا با پردازش دقیق اطلاعات، تصمیم‌گیری‌های هوشمندانه‌تری داشته باشند. در نتیجه، مسیر رسیدن به اهداف کلان هموارتر و سریع‌تر خواهد شد.",
+      "tags": [
+        "ChatGPT",
+        "برنامه‌ریزی استراتژیک",
+        "هوش مصنوعی",
+        "مدیریت کسب‌وکار"
+      ]
+    },
+    {
+      "id": "52823765ea8bac9c",
+      "date": "2025-04-08",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
+      "category": "پذیرش سازمانی هوش مصنوعی",
+      "title_fa": "انتقال آسان کدهای تولیدشده توسط چت‌جی‌پی‌تی به محیط توسعه",
+      "title_en": "Shipping code to your IDE with ChatGPT",
+      "summary_fa": "این خبر به بررسی نحوه استفاده از ChatGPT برای انتقال سریع‌تر کدهای تولید شده به محیط توسعه (IDE) می‌پردازد. این قابلیت جدید به برنامه‌نویسان کمک می‌کند تا جریان کاری خود را تسریع بخشیده و با بهره‌وری بیشتری کدنویسی کنند.",
+      "tags": [
+        "ChatGPT",
+        "IDE",
+        "برنامه‌نویسی",
+        "هوش مصنوعی"
+      ]
+    },
+    {
+      "id": "9c96e181c4914d1d",
+      "date": "2026-12-27",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "category": "سخت‌افزار و تراشه",
+      "title_fa": "هشدار ترامپ به جمهوری‌خواهان: لایحه کنترل صادرات تراشه، حمله به تایوان را اجتناب‌ناپذیر می‌کند",
+      "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary_fa": "گزارش‌ها حاکی از آن است که دونالد ترامپ در پیامی به جمهوری‌خواهان کنگره هشدار داده است اعمال محدودیت‌های جدید بر صادرات تراشه می‌تواند زمینه‌ساز درگیری‌های بزرگ و حتی جنگ جهانی سوم شود. او معتقد است این سناریو احتمال حمله به تایوان را به شدت افزایش می‌دهد.",
+      "tags": [
+        "Donald Trump",
+        "Taiwan",
+        "Semiconductors",
+        "Chip Export Controls",
+        "US Politics"
+      ]
+    },
+    {
+      "id": "27efa4f483e1f51d",
+      "date": "2026-12-27",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "category": "امنیت سایبری",
+      "title_fa": "هشدار سایبری در آسیا-اقیانوسیه؛ پایان سال ۲۰۲۶ با حملات هوش مصنوعی و افشای داده‌ها",
+      "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary_fa": "منطقه آسیا-اقیانوسیه سال ۲۰۲۶ را با آماده‌باش کامل سایبری به پایان برد. این وضعیت بحرانی پس از آن ایجاد شد که یک حمله احتمالی مبتنی بر هوش مصنوعی صنعت پرداخت چین را هدف قرار داد و موجی از افشای داده‌ها، اطلاعات شخصی میلیون‌ها نفر را در سراسر منطقه در معرض خطر جدی قرار داد.",
+      "tags": [
+        "امنیت سایبری",
+        "هوش مصنوعی",
+        "حمله سایبری",
+        "افشای داده",
+        "Asia-Pacific"
       ]
     }
   ]
